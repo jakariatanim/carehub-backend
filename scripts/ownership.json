@@ -41,34 +41,11 @@
   ]
  },
  "frontend": {
-  "zakaria": [
-   "src/app/page.tsx",
-   "src/i18n/zakaria.ts",
-   "tests/zakaria/",
-   "public/sounds/",
-   "src/app/login/",
-   "src/app/register/",
-   "src/app/patient/today/",
-   "src/app/patient/prescriptions/",
-   "src/app/patient/history/",
-   "src/app/patient/summary-card/",
-   "src/app/settings/",
-   "src/components/prescription/",
-   "src/components/vitals/",
-   "src/components/patient/"
-  ],
+  "zakaria": [],
   "sagor": [
-   "src/i18n/sagor.ts",
-   "tests/sagor/",
-   "src/lib/sse/",
-   "src/app/caregiver/",
-   "src/app/medicines/",
-   "src/app/notifications/",
-   "src/app/admin/",
-   "src/components/caregiver/",
-   "src/components/medicines/",
-   "src/components/alerts/",
-   "src/components/admin/"
+   "src/",
+   "public/",
+   "tests/"
   ]
  }
 }
