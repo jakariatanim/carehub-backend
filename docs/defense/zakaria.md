@@ -41,3 +41,9 @@
 - `summary-card` API (`GET /patients/:id/summary-card?days=30`) বানিয়েছি যেখানে রোগীর তথ্য, অ্যালার্জি, সক্রিয় ওষুধ, Adherence %, `skip_reason` অ্যাগ্রিগেশন ও গত ১৪ দিনের Vitals ট্রেন্ড একসাথে আসে।
 - পুনর্ব্যবহারযোগ্য `<VitalsPanel />` (`src/components/vitals/`), `/patient/history` পেজ (`7d`/`30d` ফিল্টার) ও A4 প্রিন্ট-বান্ধব `/patient/summary-card` পেজ তৈরি করেছি।
 - Test #7a, `gate.mjs`, এবং উভয় পেজের Desktop/Mobile/Tablet ব্রাউজার QA (`0` scroll, `0` console error) PASS করেছে।
+
+
+## Phase 6: Live sync & final polish
+- `/patient/today`, `/patient/history` ও `/patient/prescriptions` পেজে শেয়ার্ড `useLiveEvents` হুক (`dose_updated`, `vitals_updated`) যুক্ত করেছি; ফলে কেয়ারগিভার কোনো ডোজ বা Vitals আপডেট করলে রোগীর স্ক্রিন সাথে সাথেই রিফ্রেশ হবে।
+- দুই repo-তেই `gate.mjs` (typecheck, lint, test, build ও XSS/LF/secret scan) পুনরায় **PASS** করেছে।
+- বাকি দুটি ম্যানুয়াল আইটেম (`live frontend re-check after all merges` ও `clean-PC local run test`) সাগরের সব মার্জ ও লাইভ ডিপ্লয়ের পর করার জন্য `[ ]` অবস্থায় রাখা হয়েছে।
