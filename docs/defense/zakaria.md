@@ -13,3 +13,10 @@
 - বাংলাদেশি (`01XXXXXXXXX`) ও আন্তর্জাতিক E.164 ফোন নরমালাইজেশন, `token_version` সেশন বাতিল এবং `must_change_password` সুরক্ষা চালু করেছি।
 - ১৫টি generic ও ৩৩টি demo দামসহ brand-এর (`last_verified_at = null`) idempotent seed তৈরি করেছি (`packages/db/seed/zakaria/index.ts`)।
 - `/`, `/login` ও `/register` পেজ বানিয়ে Test #1 (RBAC, lockout, `token_version`, `mustChangePassword`) ও `gate.mjs` PASS করিয়েছি।
+
+
+## Phase 2: Care circle & settings
+- `settings` (`GET/PATCH`), `patients` (`assisted-create`, `reset-pin`), `links` (`invites/generate`, `invites/redeem` ৫/১৫ মি. rate limit, `GET/PATCH/DELETE`), ও `allergies` (`GET/POST/DELETE`) API তৈরি করেছি।
+- রোগীর `reset-pin`-এ `must_change_password = true`, `token_version++`, audit log ও `SECURITY_NOTICE` অ্যালার্ট যোগ করেছি এবং `ADMIN`-কে স্বাস্থ্যতথ্যে `403` রেখেছি।
+- `/settings` পেজে প্রোফাইল, অ্যালার্ম সাউন্ড, জরুরি ফোন, ইনভাইট কোড তৈরি/যুক্ত, কেয়ার সার্কেল অনুমোদন, পাসওয়ার্ড পরিবর্তন ও লগআউট যুক্ত করেছি।
+- Test #2 (E.164, assisted-create, reset-pin, invite rate limit) এবং `gate.mjs` (Test #1, #2, ও সাগরের #3 সহ) PASS করিয়েছি।

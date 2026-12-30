@@ -37,17 +37,17 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 2: Care circle & settings (দিন ২)
-- [ ] [P0] assisted-create, reset-pin, invites, links, allergies, settings API
-- [ ] [P0] /settings page
-- [ ] [P1] Test #2 (E.164 + invite rate limit)
-- [ ] [P0] First live frontend deploy (DEPLOY_GUIDE step 4)
-- [ ] `/settings` Desktop
-- [ ] `/settings` Mobile
-- [ ] `/settings` Tablet
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] [P0] assisted-create, reset-pin, invites, links, allergies, settings API
+- [x] [P0] /settings page
+- [x] [P1] Test #2 (E.164 + invite rate limit)
+- [~] [P0] First live frontend deploy (DEPLOY_GUIDE step 4)
+- [x] `/settings` Desktop
+- [x] `/settings` Mobile
+- [x] `/settings` Tablet
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 3: Prescriptions & schedules (দিন ২)
 - [ ] [P0] prescriptions + image API; client compression
