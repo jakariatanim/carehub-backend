@@ -55,13 +55,13 @@ Tick only verified items.
 - [x] [P0] Prescription wizard in src/components/prescription (reused by Sagor)
 - [x] [P0] /patient/prescriptions page
 - [x] [P0] Test #4
-- [ ] `/patient/prescriptions` Desktop
-- [ ] `/patient/prescriptions` Mobile
-- [ ] `/patient/prescriptions` Tablet
+- [x] `/patient/prescriptions` Desktop
+- [x] `/patient/prescriptions` Mobile
+- [x] `/patient/prescriptions` Tablet
 - [x] Gate: gate.mjs PASS
 - [x] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 4: Doses & today (দিন ৩)
 - [ ] [P0] doses API (taken/late/skipped/undo/PRN, 20-min guard)
