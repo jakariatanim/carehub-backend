@@ -1,0 +1,63 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: carehub
+      POSTGRES_PASSWORD: carehub
+      POSTGRES_DB: carehub
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/postgres-init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U carehub -d carehub"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  migrate-seed:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgresql://carehub:carehub@postgres:5432/carehub
+    command: ["bash", "-c", "npx --no-install prisma migrate deploy --schema packages/db/prisma/schema.prisma && npx --no-install tsx packages/db/seed/index.ts"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgresql://carehub:carehub@postgres:5432/carehub?connection_limit=3
+      JWT_SECRET: ${JWT_SECRET:-dev-only-jwt-secret-change-in-env-32chars}
+      INVITE_HMAC_SECRET: ${INVITE_HMAC_SECRET:-dev-only-invite-secret-change-in-env}
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:3000}
+      PORT: "4000"
+      APP_ENV: local
+    command: ["node", "backend/dist/index.js"]
+    ports:
+      - "4000:4000"
+    depends_on:
+      migrate-seed:
+        condition: service_completed_successfully
+
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgresql://carehub:carehub@postgres:5432/carehub?connection_limit=2
+      APP_ENV: local
+    command: ["node", "worker/dist/index.js"]
+    depends_on:
+      migrate-seed:
+        condition: service_completed_successfully
+
+volumes:
+  pgdata:
