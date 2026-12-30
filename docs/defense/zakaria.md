@@ -20,3 +20,10 @@
 - রোগীর `reset-pin`-এ `must_change_password = true`, `token_version++`, audit log ও `SECURITY_NOTICE` অ্যালার্ট যোগ করেছি এবং `ADMIN`-কে স্বাস্থ্যতথ্যে `403` রেখেছি।
 - `/settings` পেজে প্রোফাইল, অ্যালার্ম সাউন্ড, জরুরি ফোন, ইনভাইট কোড তৈরি/যুক্ত, কেয়ার সার্কেল অনুমোদন, পাসওয়ার্ড পরিবর্তন ও লগআউট যুক্ত করেছি।
 - Test #2 (E.164, assisted-create, reset-pin, invite rate limit) এবং `gate.mjs` (Test #1, #2, ও সাগরের #3 সহ) PASS করিয়েছি।
+
+
+## Phase 3: Prescriptions & schedules
+- `prescriptions` (`POST/GET/PATCH` ও `POST/GET /:id/image`) API বানিয়েছি; সার্ভারে `<= 500KB` সীমা, JPEG/PNG/WebP magic-bytes যাচাই ও `Cache-Control: private, no-store` চালু করেছি, এবং `ADMIN`-কে স্বাস্থ্যতথ্যে `403` রেখেছি।
+- `schedules` (`GET/POST/PATCH`, `switch-brand`, `restock`) API ও `patient.timezone`-ভিত্তিক `dose-generator.ts` তৈরি করেছি; `PRN` আইসোলেশন, `version` অপ্টিমিস্টিক লক (`409 VERSION_CONFLICT`), এবং `confirmed: true` ও `stock_count`-সহ নিরাপদ ব্র্যান্ড সুইচ (পুরনো অ্যালার্ট `resolve` + কেবল `> now` ডোজ তৈরি) যুক্ত করেছি।
+- ফ্রন্টএন্ডে ক্লায়েন্ট-সাইড `<= 300KB` ক্যানভাস ইমেজ কমপ্রেশন, পুনর্ব্যবহারযোগ্য `PrescriptionWizard` (`src/components/prescription/`), এবং `/patient/prescriptions` পেজ (`<AuthImage/>`, রিস্টক, স্টপ/চালু ও ব্র্যান্ড বদলানোর মডাল) তৈরি করেছি।
+- Test #4 (প্রেসক্রিপশন/ছবি সিকিউরিটি, PRN আইসোলেশন, `409` লক, নিরাপদ ব্র্যান্ড সুইচ ও রিস্টক) এবং `gate.mjs` PASS করিয়েছি।
