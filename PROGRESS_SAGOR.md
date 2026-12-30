@@ -2,17 +2,17 @@
 Tick only verified items.
 
 ## Phase 1: Medicines (দিন ১)
-- [ ] [P0] next 15 generics + brands + 27 rules seed (draft); seed_production, seed_dev, purge_test_data in packages/db/seed/sagor
-- [ ] [P1] search + alternatives API (is_nti)
-- [ ] [P1] /medicines page
-- [ ] [P1] Test #3
-- [ ] `/medicines` Desktop
-- [ ] `/medicines` Mobile
-- [ ] `/medicines` Tablet
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] [P0] next 15 generics + brands + 27 rules seed (draft); seed_production, seed_dev, purge_test_data in packages/db/seed/sagor
+- [x] [P1] search + alternatives API (is_nti)
+- [x] [P1] /medicines page
+- [x] [P1] Test #3
+- [x] `/medicines` Desktop
+- [x] `/medicines` Mobile
+- [x] `/medicines` Tablet
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 2: First deploy & admin catalog (দিন ২)
 - [ ] [P0] /health (and ?probe=live) + first live backend deploy + Supabase + UptimeRobot
