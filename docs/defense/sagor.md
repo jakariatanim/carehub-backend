@@ -21,3 +21,32 @@
 - `/notifications` পেজে live `useLiveEvents` সহ `RED`/`YELLOW`/`INFO` অ্যালার্ট, `সব পড়া হয়েছে`, `বুঝেছি` ও `সমাধান হয়েছে` অ্যাকশন যুক্ত হয়েছে।
 - `/caregiver/dashboard` পেজে সংযুক্ত রোগীর তালিকা, মাসিক সাশ্রয় (`is_nti` হলুদ সতর্কতাসহ), ৭ দিনের রিফিল তালিকা ও রিস্টক, এবং নিরাপদ `switch-brand` মডাল (`stock_count` + `confirmed: true`) তৈরি হয়েছে।
 - `/caregiver/patients/[id]` পেজে আজকের ডোজ ও জাকারিয়ার `PrescriptionWizard` ও `VitalsPanel` reusable component ব্যবহার করা হয়েছে (`FAMILY_VIEWER` শুধু পড়তে পারবে)।
+
+## Phase 5: Admin ops & final
+- `/admin/overview`, `/admin/data-quality`, `/admin/jobs` (strict whitelist — `result_json` বা `patient_id` নেই), `/admin/jobs/:id/retry`, `/admin/jobs/retry-failed`, `/admin/audit-logs` API ও `/admin` পেজ (KPI, Data Quality, Jobs Queue, Interaction Simulator, Audit Logs) বানানো হয়েছে; **Test #10** পাস করেছে।
+
+## System Architecture Diagram
+```mermaid
+flowchart LR
+  Browser["Next.js Frontend (Render Free)"] -->|"REST + Bearer JWT"| API["Express API (:4000)"]
+  Browser -->|"SSE /events (30s one-time token)"| API
+  API -->|"LISTEN/NOTIFY + Prisma"| DB[("PostgreSQL (Supabase :5432 Session Pooler)")]
+  Worker["Worker Process (SKIP LOCKED + advisory lock)"] -->|"Prisma + Heartbeat"| DB
+  Uptime["UptimeRobot (5 min)"] -->|"GET /api/v1/health"| API
+```
+
+## Core ER Diagram (Catalog, Alerts & Safety)
+```mermaid
+erDiagram
+  User ||--o{ CaregiverLink : links
+  User ||--o{ Schedule : owns
+  User ||--o{ Alert : receives
+  User ||--o{ PatientAllergy : has
+  Generic ||--o{ BrandIngredient : composes
+  Generic ||--o{ DrugInteraction : pairs
+  Brand ||--o{ BrandIngredient : contains
+  Brand ||--o{ Schedule : scheduled
+  Schedule ||--o{ DoseLog : generates
+  Schedule ||--o{ InteractionCheckJob : triggers
+  DoseLog ||--o{ Alert : escalates
+```

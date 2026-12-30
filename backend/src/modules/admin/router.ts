@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import { requireAuth, requireRole } from '../../shared/auth.js';
-import { notImplemented, sendError } from '../../shared/errors.js';
+import { sendError } from '../../shared/errors.js';
+import { z } from 'zod';
 import {
   createBrandSchema,
   createGenericSchema,
@@ -19,12 +20,18 @@ import {
   createGeneric,
   createInteraction,
   deleteInteraction,
+  getAdminDataQuality,
+  getAdminOverview,
+  listAdminAuditLogs,
+  listAdminJobs,
   listAdminUsers,
   listBrands,
   listGenerics,
   listInteractions,
   previewCompositionHash,
   resetUserPassword,
+  retryAdminJob,
+  retryAllFailedJobs,
   simulateInteractions,
   unlockUser,
   updateBrand,
@@ -37,9 +44,24 @@ export const adminRouter = Router();
 
 adminRouter.use('/admin', requireAuth, requireRole('ADMIN'));
 
-// 47-48: Phase 5 stubs
-adminRouter.get('/admin/overview', notImplemented('GET /api/v1/admin/overview'));
-adminRouter.get('/admin/data-quality', notImplemented('GET /api/v1/admin/data-quality'));
+// 47-48: Admin Overview & Data Quality (privacy-safe aggregates only)
+adminRouter.get('/admin/overview', async (_req, res, next) => {
+  try {
+    const data = await getAdminOverview();
+    return res.json({ success: true, data });
+  } catch (err) {
+    next(err);
+  }
+});
+
+adminRouter.get('/admin/data-quality', async (_req, res, next) => {
+  try {
+    const data = await getAdminDataQuality();
+    return res.json({ success: true, data });
+  } catch (err) {
+    next(err);
+  }
+});
 
 // 49-51: Generics
 adminRouter.get('/admin/generics', async (_req, res, next) => {
@@ -244,8 +266,51 @@ adminRouter.post('/admin/users/:id/reset-password', async (req, res, next) => {
   }
 });
 
-// 65-68: Phase 5 stubs
-adminRouter.get('/admin/jobs', notImplemented('GET /api/v1/admin/jobs'));
-adminRouter.post('/admin/jobs/:id/retry', notImplemented('POST /api/v1/admin/jobs/:id/retry'));
-adminRouter.post('/admin/jobs/retry-failed', notImplemented('POST /api/v1/admin/jobs/retry-failed'));
-adminRouter.get('/admin/audit-logs', notImplemented('GET /api/v1/admin/audit-logs'));
+// 65-68: Jobs Queue, Retry, Bulk Retry & Audit Logs (privacy-safe whitelist)
+const jobStatusQuerySchema = z.object({
+  status: z.enum(['pending', 'processing', 'done', 'failed']).optional(),
+});
+
+adminRouter.get('/admin/jobs', async (req, res, next) => {
+  try {
+    const parsed = jobStatusQuerySchema.safeParse(req.query);
+    if (!parsed.success) {
+      return sendError(res, 400, 'VALIDATION_ERROR', 'ভুল status ফিল্টার।', 'Invalid status filter.');
+    }
+    const items = await listAdminJobs(parsed.data.status);
+    return res.json({ success: true, data: { items } });
+  } catch (err) {
+    next(err);
+  }
+});
+
+adminRouter.post('/admin/jobs/retry-failed', async (req, res, next) => {
+  try {
+    const data = await retryAllFailedJobs(req.user!.id);
+    return res.json({ success: true, data });
+  } catch (err) {
+    next(err);
+  }
+});
+
+adminRouter.post('/admin/jobs/:id/retry', async (req, res, next) => {
+  try {
+    const params = uuidParamSchema.safeParse(req.params);
+    if (!params.success) {
+      return sendError(res, 400, 'VALIDATION_ERROR', 'সঠিক job ID দিন।', 'Invalid job ID.');
+    }
+    const data = await retryAdminJob(req.user!.id, params.data.id);
+    return res.json({ success: true, data });
+  } catch (err) {
+    next(err);
+  }
+});
+
+adminRouter.get('/admin/audit-logs', async (_req, res, next) => {
+  try {
+    const items = await listAdminAuditLogs();
+    return res.json({ success: true, data: { items } });
+  } catch (err) {
+    next(err);
+  }
+});

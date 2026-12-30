@@ -717,3 +717,190 @@ export async function resetUserPassword(actorId: string, targetId: string, tempo
     return { id: targetId, must_change_password: true };
   });
 }
+
+// ---------------- Phase 5: Admin Ops (strictly privacy-safe) ----------------
+export async function getAdminOverview() {
+  const [
+    totalUsers,
+    activePatients,
+    activeCaregivers,
+    activeAdmins,
+    totalGenerics,
+    totalBrands,
+    verifiedBrands,
+    totalInteractions,
+    draftInteractions,
+    verifiedInteractions,
+    jobsPending,
+    jobsProcessing,
+    jobsDone,
+    jobsFailed,
+    heartbeat,
+  ] = await Promise.all([
+    prisma.user.count(),
+    prisma.user.count({ where: { role: 'PATIENT', isActive: true } }),
+    prisma.user.count({ where: { role: 'CAREGIVER', isActive: true } }),
+    prisma.user.count({ where: { role: 'ADMIN', isActive: true } }),
+    prisma.generic.count(),
+    prisma.brand.count(),
+    prisma.brand.count({ where: { lastVerifiedAt: { not: null } } }),
+    prisma.drugInteraction.count(),
+    prisma.drugInteraction.count({ where: { reviewStatus: 'draft' } }),
+    prisma.drugInteraction.count({ where: { reviewStatus: 'verified' } }),
+    prisma.interactionCheckJob.count({ where: { status: 'pending' } }),
+    prisma.interactionCheckJob.count({ where: { status: 'processing' } }),
+    prisma.interactionCheckJob.count({ where: { status: 'done' } }),
+    prisma.interactionCheckJob.count({ where: { status: 'failed' } }),
+    prisma.workerHeartbeat.findFirst({ orderBy: { lastHeartbeatAt: 'desc' } }),
+  ]);
+
+  const heartbeatAgeSeconds = heartbeat
+    ? Math.max(0, Math.floor((Date.now() - heartbeat.lastHeartbeatAt.getTime()) / 1000))
+    : null;
+
+  return {
+    users: {
+      total: totalUsers,
+      active_patients: activePatients,
+      active_caregivers: activeCaregivers,
+      active_admins: activeAdmins,
+    },
+    catalog: {
+      generics: totalGenerics,
+      brands: totalBrands,
+      verified_brands: verifiedBrands,
+      interactions: totalInteractions,
+      draft_interactions: draftInteractions,
+      verified_interactions: verifiedInteractions,
+    },
+    jobs: {
+      pending: jobsPending,
+      processing: jobsProcessing,
+      done: jobsDone,
+      failed: jobsFailed,
+    },
+    worker_heartbeat_age_seconds: heartbeatAgeSeconds,
+  };
+}
+
+export async function getAdminDataQuality() {
+  const [unverifiedBrands, draftInteractions, missingPillInfo, genericsWithoutBrands] =
+    await Promise.all([
+      prisma.brand.count({ where: { lastVerifiedAt: null, isActive: true } }),
+      prisma.drugInteraction.count({ where: { reviewStatus: 'draft', isActive: true } }),
+      prisma.brand.count({
+        where: {
+          isActive: true,
+          OR: [{ pillColor: null }, { pillShape: null }],
+        },
+      }),
+      prisma.generic.count({ where: { ingredients: { none: {} } } }),
+    ]);
+
+  return {
+    unverified_brands_count: unverifiedBrands,
+    draft_interactions_count: draftInteractions,
+    brands_missing_pill_info_count: missingPillInfo,
+    generics_without_brands_count: genericsWithoutBrands,
+  };
+}
+
+export async function listAdminJobs(statusFilter?: 'pending' | 'processing' | 'done' | 'failed') {
+  // Strictly field-whitelisted per AUDIT_FIXES.md: NO resultJson, NO patientId, NO health data.
+  const rows = await prisma.interactionCheckJob.findMany({
+    where: statusFilter ? { status: statusFilter } : undefined,
+    orderBy: { createdAt: 'desc' },
+    take: 100,
+    select: {
+      id: true,
+      trigger: true,
+      status: true,
+      attempts: true,
+      durationMs: true,
+      lastError: true,
+      processedAt: true,
+      createdAt: true,
+    },
+  });
+
+  return rows.map((j) => ({
+    id: j.id,
+    trigger: j.trigger,
+    status: j.status,
+    attempts: j.attempts,
+    duration_ms: j.durationMs,
+    last_error: j.lastError,
+    processed_at: j.processedAt ? j.processedAt.toISOString() : null,
+    created_at: j.createdAt.toISOString(),
+  }));
+}
+
+export async function retryAdminJob(actorId: string, jobId: string) {
+  return prisma.$transaction(async (tx) => {
+    const job = await tx.interactionCheckJob.findUnique({
+      where: { id: jobId },
+      select: { id: true, status: true },
+    });
+    if (!job) {
+      throw new AppError(404, 'JOB_NOT_FOUND', 'জবটি পাওয়া যায়নি।', 'Job not found.');
+    }
+
+    await tx.interactionCheckJob.update({
+      where: { id: jobId },
+      data: { status: 'pending', lastError: null },
+    });
+
+    await tx.$executeRaw`SELECT pg_notify('carehub_events', ${JSON.stringify({ event: 'interaction_job_created', jobId })})`;
+
+    await writeAudit(tx, actorId, 'JOB_RETRIED', 'InteractionCheckJob', jobId, {
+      previous_status: job.status,
+    });
+
+    return { id: jobId, status: 'pending' };
+  });
+}
+
+export async function retryAllFailedJobs(actorId: string) {
+  return prisma.$transaction(async (tx) => {
+    const result = await tx.interactionCheckJob.updateMany({
+      where: { status: 'failed' },
+      data: { status: 'pending', lastError: null },
+    });
+
+    if (result.count > 0) {
+      await tx.$executeRaw`SELECT pg_notify('carehub_events', ${JSON.stringify({ event: 'interaction_job_created', bulk: true })})`;
+    }
+
+    await writeAudit(tx, actorId, 'JOBS_BULK_RETRIED', 'InteractionCheckJob', 'bulk', {
+      retried_count: result.count,
+    });
+
+    return { retried: result.count };
+  });
+}
+
+export async function listAdminAuditLogs() {
+  const rows = await prisma.auditLog.findMany({
+    orderBy: { createdAt: 'desc' },
+    take: 100,
+    select: {
+      id: true,
+      action: true,
+      entityType: true,
+      entityId: true,
+      diffJson: true,
+      createdAt: true,
+      actor: { select: { id: true, name: true, role: true } },
+    },
+  });
+
+  return rows.map((l) => ({
+    id: l.id,
+    action: l.action,
+    entity_type: l.entityType,
+    entity_id: l.entityId,
+    diff_json: l.diffJson,
+    actor: l.actor,
+    created_at: l.createdAt.toISOString(),
+  }));
+}
