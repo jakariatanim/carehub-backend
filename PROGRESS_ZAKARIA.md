@@ -22,18 +22,18 @@ Tick only verified items.
 - [x] [P0] /, /login, /register pages
 - [x] [P0] 15 generics + brands seed in packages/db/seed/zakaria (demo prices)
 - [x] [P0] Test #1 (RBAC/IDOR/token_version)
-- [ ] `/` Desktop
-- [ ] `/` Mobile
-- [ ] `/` Tablet
-- [ ] `/login` Desktop
-- [ ] `/login` Mobile
-- [ ] `/login` Tablet
-- [ ] `/register` Desktop
-- [ ] `/register` Mobile
-- [ ] `/register` Tablet
+- [x] `/` Desktop
+- [x] `/` Mobile
+- [x] `/` Tablet
+- [x] `/login` Desktop
+- [x] `/login` Mobile
+- [x] `/login` Tablet
+- [x] `/register` Desktop
+- [x] `/register` Mobile
+- [x] `/register` Tablet
 - [x] Gate: gate.mjs PASS
 - [x] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 2: Care circle & settings (দিন ২)
