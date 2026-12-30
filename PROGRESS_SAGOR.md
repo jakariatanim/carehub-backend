@@ -6,13 +6,13 @@ Tick only verified items.
 - [x] [P1] search + alternatives API (is_nti)
 - [x] [P1] /medicines page
 - [x] [P1] Test #3
-- [ ] `/medicines` Desktop
-- [ ] `/medicines` Mobile
-- [ ] `/medicines` Tablet
+- [x] `/medicines` Desktop
+- [x] `/medicines` Mobile
+- [x] `/medicines` Tablet
 - [x] Gate: gate.mjs PASS
 - [x] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 2: First deploy & admin catalog (দিন ২)
 - [ ] [P0] /health (and ?probe=live) + first live backend deploy + Supabase + UptimeRobot
