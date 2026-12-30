@@ -93,10 +93,10 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 6: Live sync & final polish (দিন ৪–৫)
-- [ ] [P1] patient pages use useLiveEvents (dose_updated)
+- [x] [P1] patient pages use useLiveEvents (dose_updated)
 - [ ] [P0] live frontend re-check after all merges
 - [ ] [P0] clean-PC local run test (Docker and non-Docker), README, disclaimers
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
