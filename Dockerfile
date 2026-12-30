@@ -1,4 +1,5 @@
 FROM node:22-bookworm-slim AS build
+RUN apt-get update -y && apt-get install -y --no-install-recommends openssl && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 
 COPY package.json package-lock.json ./
@@ -16,6 +17,7 @@ COPY entrypoint.sh ./
 RUN npm run build && chmod +x entrypoint.sh
 
 FROM node:22-bookworm-slim AS runtime
+RUN apt-get update -y && apt-get install -y --no-install-recommends openssl && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 ENV NODE_ENV=production
 
