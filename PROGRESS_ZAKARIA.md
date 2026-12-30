@@ -64,17 +64,17 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 4: Doses & today (দিন ৩)
-- [ ] [P0] doses API (taken/late/skipped/undo/PRN, 20-min guard)
-- [ ] [P0] worker dose-generator, end_date completion, outage, cleanup
-- [ ] [P0] /patient/today (alarm, emergency card, streak); chime sounds (team records 2 Bangla voice mp3)
-- [ ] [P0] Test #5, #6, #8b
-- [ ] `/patient/today` Desktop
-- [ ] `/patient/today` Mobile
-- [ ] `/patient/today` Tablet
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] [P0] doses API (taken/late/skipped/undo/PRN, 20-min guard)
+- [x] [P0] worker dose-generator, end_date completion, outage, cleanup
+- [x] [P0] /patient/today (alarm, emergency card, streak); chime sounds (team records 2 Bangla voice mp3)
+- [x] [P0] Test #5, #6, #8b
+- [x] `/patient/today` Desktop
+- [x] `/patient/today` Mobile
+- [x] `/patient/today` Tablet
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 5: Vitals, history, summary card (দিন ৪)
 - [ ] [P1] vitals API + VITAL_ALERT via createAlert; components in src/components/vitals
