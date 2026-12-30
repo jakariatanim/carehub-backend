@@ -1,0 +1,74 @@
+{
+ "backend": {
+  "zakaria": [
+   "backend/src/modules/auth/",
+   "backend/src/modules/links/",
+   "backend/src/modules/allergies/",
+   "backend/src/modules/settings/",
+   "backend/src/modules/patients/",
+   "backend/src/modules/prescriptions/",
+   "backend/src/modules/schedules/",
+   "backend/src/modules/doses/",
+   "backend/src/modules/vitals/",
+   "backend/src/modules/summary-card/",
+   "worker/src/jobs/dose-generator/",
+   "worker/src/jobs/outage/",
+   "worker/src/jobs/cleanup/",
+   "backend/tests/zakaria/",
+   "worker/tests/zakaria/",
+   "packages/db/seed/zakaria/",
+   "PROGRESS_ZAKARIA.md",
+   "PROJECT_PROGRESS.md",
+   "docs/defense/zakaria.md"
+  ],
+  "sagor": [
+   "backend/src/modules/health/",
+   "backend/src/modules/sse/",
+   "backend/src/modules/medicines/",
+   "backend/src/modules/savings/",
+   "backend/src/modules/refill/",
+   "backend/src/modules/alerts/",
+   "backend/src/modules/admin/",
+   "worker/src/jobs/interaction/",
+   "worker/src/jobs/escalation/",
+   "worker/src/jobs/refill/",
+   "worker/src/jobs/heartbeat/",
+   "backend/tests/sagor/",
+   "worker/tests/sagor/",
+   "packages/db/seed/sagor/",
+   "PROGRESS_SAGOR.md",
+   "docs/defense/sagor.md"
+  ]
+ },
+ "frontend": {
+  "zakaria": [
+   "src/app/page.tsx",
+   "src/i18n/zakaria.ts",
+   "tests/zakaria/",
+   "public/sounds/",
+   "src/app/login/",
+   "src/app/register/",
+   "src/app/patient/today/",
+   "src/app/patient/prescriptions/",
+   "src/app/patient/history/",
+   "src/app/patient/summary-card/",
+   "src/app/settings/",
+   "src/components/prescription/",
+   "src/components/vitals/",
+   "src/components/patient/"
+  ],
+  "sagor": [
+   "src/i18n/sagor.ts",
+   "tests/sagor/",
+   "src/lib/sse/",
+   "src/app/caregiver/",
+   "src/app/medicines/",
+   "src/app/notifications/",
+   "src/app/admin/",
+   "src/components/caregiver/",
+   "src/components/medicines/",
+   "src/components/alerts/",
+   "src/components/admin/"
+  ]
+ }
+}
