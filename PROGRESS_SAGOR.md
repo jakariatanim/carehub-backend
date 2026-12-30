@@ -39,22 +39,22 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 4: Caregiver hub (দিন ৪)
-- [ ] [P0] /notifications page
-- [ ] [P0] /caregiver/dashboard (savings, refill list, switch modal)
-- [ ] [P0] /caregiver/patients/[id] (imports Zakaria components)
-- [ ] `/notifications` Desktop
-- [ ] `/notifications` Mobile
-- [ ] `/notifications` Tablet
-- [ ] `/caregiver/dashboard` Desktop
-- [ ] `/caregiver/dashboard` Mobile
-- [ ] `/caregiver/dashboard` Tablet
-- [ ] `/caregiver/patients/[id]` Desktop
-- [ ] `/caregiver/patients/[id]` Mobile
-- [ ] `/caregiver/patients/[id]` Tablet
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] [P0] /notifications page
+- [x] [P0] /caregiver/dashboard (savings, refill list, switch modal)
+- [x] [P0] /caregiver/patients/[id] (imports Zakaria components)
+- [x] `/notifications` Desktop
+- [x] `/notifications` Mobile
+- [x] `/notifications` Tablet
+- [x] `/caregiver/dashboard` Desktop
+- [x] `/caregiver/dashboard` Mobile
+- [x] `/caregiver/dashboard` Tablet
+- [x] `/caregiver/patients/[id]` Desktop
+- [x] `/caregiver/patients/[id]` Mobile
+- [x] `/caregiver/patients/[id]` Tablet
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 5: Admin ops & final (দিন ৪–৫)
 - [ ] [P1] overview, jobs, retry API + /admin page

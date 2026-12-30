@@ -16,3 +16,8 @@
 - Worker `interaction` job (`FOR UPDATE SKIP LOCKED` + `pg_try_advisory_xact_lock`) তৈরি হয়েছে: drug-drug interaction (`draft` ট্যাগসহ), ডুপ্লিকেট জেনেরিক (`Napa`+`Ace`), অ্যালার্জি, `end_date` অটো-কমপ্লিশন (`#7b`), এবং শিডিউল বন্ধ হলে অ্যালার্ট অটো-রিজলভ।
 - ২-স্তরের এস্কেলেশন (`ATTENDANT` থাকলে `MISSED_L1` + `PRIMARY`-কে তাৎক্ষণিক `MISSED_INFO_PRIMARY` → সময় শেষে `MISSED_L2`) ও `REFILL` চেক (`refill_cycle` অনুযায়ী ১ বার) বানানো হয়েছে।
 - `/api/v1/events` (one-time SSE token + ২৫ সেকেন্ড `: ping` + `LISTEN carehub_events`), ফ্রন্টএন্ড `useLiveEvents` (নতুন টোকেন দিয়ে backoff reconnect + ৩০ সেকেন্ড polling fallback), এবং Alerts API (`#41–#45`, revoked link-এ পুরোনো রোগীর অ্যালার্ট হাইড) বানানো হয়েছে; **Test #7b, #8a, #9** পাস করেছে।
+
+## Phase 4: Caregiver hub
+- `/notifications` পেজে live `useLiveEvents` সহ `RED`/`YELLOW`/`INFO` অ্যালার্ট, `সব পড়া হয়েছে`, `বুঝেছি` ও `সমাধান হয়েছে` অ্যাকশন যুক্ত হয়েছে।
+- `/caregiver/dashboard` পেজে সংযুক্ত রোগীর তালিকা, মাসিক সাশ্রয় (`is_nti` হলুদ সতর্কতাসহ), ৭ দিনের রিফিল তালিকা ও রিস্টক, এবং নিরাপদ `switch-brand` মডাল (`stock_count` + `confirmed: true`) তৈরি হয়েছে।
+- `/caregiver/patients/[id]` পেজে আজকের ডোজ ও জাকারিয়ার `PrescriptionWizard` ও `VitalsPanel` reusable component ব্যবহার করা হয়েছে (`FAMILY_VIEWER` শুধু পড়তে পারবে)।
