@@ -27,3 +27,10 @@
 - `schedules` (`GET/POST/PATCH`, `switch-brand`, `restock`) API ও `patient.timezone`-ভিত্তিক `dose-generator.ts` তৈরি করেছি; `PRN` আইসোলেশন, `version` অপ্টিমিস্টিক লক (`409 VERSION_CONFLICT`), এবং `confirmed: true` ও `stock_count`-সহ নিরাপদ ব্র্যান্ড সুইচ (পুরনো অ্যালার্ট `resolve` + কেবল `> now` ডোজ তৈরি) যুক্ত করেছি।
 - ফ্রন্টএন্ডে ক্লায়েন্ট-সাইড `<= 300KB` ক্যানভাস ইমেজ কমপ্রেশন, পুনর্ব্যবহারযোগ্য `PrescriptionWizard` (`src/components/prescription/`), এবং `/patient/prescriptions` পেজ (`<AuthImage/>`, রিস্টক, স্টপ/চালু ও ব্র্যান্ড বদলানোর মডাল) তৈরি করেছি।
 - Test #4 (প্রেসক্রিপশন/ছবি সিকিউরিটি, PRN আইসোলেশন, `409` লক, নিরাপদ ব্র্যান্ড সুইচ ও রিস্টক) এবং `gate.mjs` PASS করিয়েছি।
+
+
+## Phase 4: Doses & today
+- `doses` API (`GET /patients/:id/doses/today`, `PATCH /doses/:id/status`, `POST /doses/prn`, `GET /patients/:id/doses/history`) বানিয়েছি; ২০-মিনিটের ডাবল-ট্যাপ গার্ড (`409 DOUBLE_TAP_GUARD`), `taken`/`taken_late`/`skipped`/`undo` স্টেট মেশিন, `stockDeducted` নির্ভুল রিফান্ড (no free-pill bug), ও `dose_updated` SSE ইভেন্ট যুক্ত করেছি।
+- Worker-এর তিনটি জব তৈরি করেছি: `dose-generator` (`pg_try_advisory_xact_lock`, `end_date` অটো-কমপ্লিশন ও `patient.timezone`-ভিত্তিক রোলিং ডোজ), `outage` (>২ ঘণ্টা পর `missed` + রোগীপ্রতি একটি `OUTAGE_SUMMARY`), এবং `cleanup` (মেয়াদোত্তীর্ণ `rate_limits` ডিলিট)।
+- `/patient/today` পেজে আজকের অগ্রগতি, স্ট্রিক, `জরুরি কার্ড` মডাল, `PRN` রেকর্ড, ২০-মিনিট গার্ড মডাল, স্কিপ-কারণ মডাল ও অফলাইন Web Audio অ্যালার্ম (`carehub_ringed_doses`) যুক্ত করেছি।
+- Tests #5, #6, #8b, `gate.mjs` এবং `/patient/today`-এর Desktop/Mobile/Tablet ব্রাউজার QA সবই PASS করেছে।
