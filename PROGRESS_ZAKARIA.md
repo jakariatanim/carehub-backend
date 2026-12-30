@@ -18,10 +18,10 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 1: Auth & access (দিন ১)
-- [ ] [P0] register, login, logout, me, change-password; lockout + rate_limits
-- [ ] [P0] /, /login, /register pages
-- [ ] [P0] 15 generics + brands seed in packages/db/seed/zakaria (demo prices)
-- [ ] [P0] Test #1 (RBAC/IDOR/token_version)
+- [x] [P0] register, login, logout, me, change-password; lockout + rate_limits
+- [x] [P0] /, /login, /register pages
+- [x] [P0] 15 generics + brands seed in packages/db/seed/zakaria (demo prices)
+- [x] [P0] Test #1 (RBAC/IDOR/token_version)
 - [ ] `/` Desktop
 - [ ] `/` Mobile
 - [ ] `/` Tablet
@@ -31,10 +31,10 @@ Tick only verified items.
 - [ ] `/register` Desktop
 - [ ] `/register` Mobile
 - [ ] `/register` Tablet
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
 - [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 2: Care circle & settings (দিন ২)
 - [ ] [P0] assisted-create, reset-pin, invites, links, allergies, settings API
