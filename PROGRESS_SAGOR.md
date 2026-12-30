@@ -28,15 +28,15 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 3: Worker engine & SSE (দিন ৩)
-- [ ] [P0] interaction/duplicate/allergy job (SKIP LOCKED + xact advisory lock)
-- [ ] [P0] two-level escalation, refill check, heartbeat
-- [ ] [P0] sse-token, /events, polling fallback, useLiveEvents
-- [ ] [P0] alerts API
-- [ ] [P0] Test #8a, #7b, #9 (needs Zakaria Z3)
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] [P0] interaction/duplicate/allergy job (SKIP LOCKED + xact advisory lock)
+- [x] [P0] two-level escalation, refill check, heartbeat
+- [x] [P0] sse-token, /events, polling fallback, useLiveEvents
+- [x] [P0] alerts API
+- [x] [P0] Test #8a, #7b, #9 (needs Zakaria Z3)
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 4: Caregiver hub (দিন ৪)
 - [ ] [P0] /notifications page

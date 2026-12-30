@@ -11,3 +11,8 @@
 - `/patients/:id/savings-summary` ও `/refill-list` API বানানো হয়েছে — এতে `patient.timezone` ধরে তারিখ ও `intervalDays` অনুযায়ী দৈনিক ডোজ হিসাব হয়, Admin `403` পায়, এবং `is_nti` ওষুধ মোট সাশ্রয় থেকে বাদ যায়।
 - Admin catalog (`generics`, `brands`, `interactions`, `users`) API ও `/admin/catalog` পেজ বানানো হয়েছে: সক্রিয় শিডিউলের ব্র্যান্ড এডিটে `409 BRAND_IN_USE`, সেলফ/লাস্ট-অ্যাডমিন ডিঅ্যাক্টিভেশনে `400`, এবং পাসওয়ার্ড রিসেটে `token_version++` + `SECURITY_NOTICE` অ্যালার্ট তৈরি হয় (কোনো `passwordHash` বা রোগীর স্বাস্থ্যতথ্য অ্যাডমিন রেসপন্সে যায় না)।
 - প্রথম live backend deploy সফল (`https://carehub-backend-feyd.onrender.com`): Supabase Session Pooler (`5432`), Render Free Docker (`openssl` fix সহ), `seed-live.mjs` (৩০ generics, ৭৯ brands, ২৭ draft rules, initial ADMIN) এবং UptimeRobot (`5 min`) যাচাইকৃত — `/api/v1/health` → `200 ok`, `db: ok`, `workerHeartbeatAgeSeconds: 2`।
+
+## Phase 3: Worker engine & SSE
+- Worker `interaction` job (`FOR UPDATE SKIP LOCKED` + `pg_try_advisory_xact_lock`) তৈরি হয়েছে: drug-drug interaction (`draft` ট্যাগসহ), ডুপ্লিকেট জেনেরিক (`Napa`+`Ace`), অ্যালার্জি, `end_date` অটো-কমপ্লিশন (`#7b`), এবং শিডিউল বন্ধ হলে অ্যালার্ট অটো-রিজলভ।
+- ২-স্তরের এস্কেলেশন (`ATTENDANT` থাকলে `MISSED_L1` + `PRIMARY`-কে তাৎক্ষণিক `MISSED_INFO_PRIMARY` → সময় শেষে `MISSED_L2`) ও `REFILL` চেক (`refill_cycle` অনুযায়ী ১ বার) বানানো হয়েছে।
+- `/api/v1/events` (one-time SSE token + ২৫ সেকেন্ড `: ping` + `LISTEN carehub_events`), ফ্রন্টএন্ড `useLiveEvents` (নতুন টোকেন দিয়ে backoff reconnect + ৩০ সেকেন্ড polling fallback), এবং Alerts API (`#41–#45`, revoked link-এ পুরোনো রোগীর অ্যালার্ট হাইড) বানানো হয়েছে; **Test #7b, #8a, #9** পাস করেছে।
