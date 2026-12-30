@@ -57,14 +57,14 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 5: Admin ops & final (দিন ৪–৫)
-- [ ] [P1] overview, jobs, retry API + /admin page
-- [ ] [P1] Test #10
-- [ ] [P2] data quality, audit log UI, bulk retry, simulator UI
-- [ ] [P0] live demo script check (spec/11), ER + architecture diagram
-- [ ] `/admin` Desktop
-- [ ] `/admin` Mobile
-- [ ] `/admin` Tablet
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] [P1] overview, jobs, retry API + /admin page
+- [x] [P1] Test #10
+- [x] [P2] data quality, audit log UI, bulk retry, simulator UI
+- [x] [P0] live demo script check (spec/11), ER + architecture diagram
+- [x] `/admin` Desktop
+- [x] `/admin` Mobile
+- [x] `/admin` Tablet
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
