@@ -1,0 +1,541 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  PATIENT
+  CAREGIVER
+  ADMIN
+}
+
+enum Language {
+  bn
+  en
+}
+
+enum CaregiverPermission {
+  PRIMARY
+  ATTENDANT
+  FAMILY_VIEWER
+}
+
+enum LinkStatus {
+  pending
+  approved
+  rejected
+  revoked
+}
+
+enum DosageForm {
+  tablet
+  capsule
+  sachet
+  syrup
+  inhaler
+  injection
+  drops
+}
+
+enum ReleaseType {
+  IR
+  SR
+  XR
+  MR
+  ER
+  DR
+}
+
+enum PriceUnit {
+  piece
+  sachet
+  bottle
+  device
+}
+
+enum StrengthUnit {
+  mg
+  mcg
+  g
+  IU
+  ml
+}
+
+enum InteractionSeverity {
+  YELLOW
+  RED
+}
+
+enum ReviewStatus {
+  draft
+  verified
+}
+
+enum PrescriptionStatus {
+  active
+  completed
+  archived
+}
+
+enum ScheduleType {
+  fixed_time
+  meal_relative
+  prn
+}
+
+enum ScheduleStatus {
+  active
+  completed
+  stopped
+}
+
+enum DoseStatus {
+  pending
+  taken
+  taken_late
+  skipped
+  missed
+  cancelled
+}
+
+enum JobTrigger {
+  create
+  edit
+  switch
+  stop
+  reactivate
+  rule_change
+}
+
+enum JobStatus {
+  pending
+  processing
+  done
+  failed
+}
+
+enum AlertType {
+  MISSED_L1
+  MISSED_L2
+  MISSED_INFO_PRIMARY
+  TAKEN_LATE
+  INTERACTION
+  DUPLICATE_GENERIC
+  ALLERGY
+  REFILL
+  VITAL_ALERT
+  OUTAGE_SUMMARY
+  SECURITY_NOTICE
+  SYSTEM
+}
+
+enum AlertSeverity {
+  RED
+  YELLOW
+  INFO
+}
+
+enum MeasurementContext {
+  FASTING
+  AFTER_MEAL
+  RANDOM
+}
+
+model User {
+  id                         String   @id @default(uuid()) @db.Uuid
+  name                       String
+  phone                      String   @unique
+  email                      String?  @unique
+  passwordHash               String   @map("password_hash")
+  role                       UserRole @default(PATIENT)
+  timezone                   String   @default("Asia/Dhaka")
+  language                   Language @default(bn)
+  isActive                   Boolean  @default(true) @map("is_active")
+  isTestData                 Boolean  @default(false) @map("is_test_data")
+  mustChangePassword         Boolean  @default(false) @map("must_change_password")
+  tokenVersion               Int      @default(1) @map("token_version")
+  failedLoginCount           Int      @default(0) @map("failed_login_count")
+  lockedUntil                DateTime? @map("locked_until") @db.Timestamptz(6)
+  consentVersion             String?  @map("consent_version")
+  consentAcceptedAt          DateTime? @map("consent_accepted_at") @db.Timestamptz(6)
+  birthYear                  Int?     @map("birth_year")
+  bloodGroup                 String?  @map("blood_group")
+  chronicConditions          String[] @default([]) @map("chronic_conditions")
+  inviteCodeHash             String?  @map("invite_code_hash")
+  inviteExpiresAt            DateTime? @map("invite_expires_at") @db.Timestamptz(6)
+  alarmSound                 String   @default("soft_chime") @map("alarm_sound")
+  defaultMealTimes           Json?    @map("default_meal_times")
+  emergencyContactPhone      String?  @map("emergency_contact_phone")
+  missedAlertAfterMinutes    Int      @default(30) @map("missed_alert_after_minutes")
+  defaultRefillThresholdDays Int      @default(3) @map("default_refill_threshold_days")
+  reduceMotion               Boolean  @default(false) @map("reduce_motion")
+  createdAt                  DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt                  DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  allergies            PatientAllergy[]
+  patientLinks         CaregiverLink[]       @relation("PatientLinks")
+  caregiverLinks       CaregiverLink[]       @relation("CaregiverLinks")
+  prescriptions        Prescription[]        @relation("PatientPrescriptions")
+  createdPrescriptions Prescription[]        @relation("CreatedPrescriptions")
+  schedules            Schedule[]
+  doseLogs             DoseLog[]             @relation("PatientDoseLogs")
+  takenDoseLogs        DoseLog[]             @relation("TakenByUserDoseLogs")
+  interactionJobs      InteractionCheckJob[]
+  receivedAlerts       Alert[]               @relation("RecipientAlerts")
+  patientAlerts        Alert[]               @relation("PatientAlerts")
+  vitalsLogs           VitalsLog[]           @relation("PatientVitalsLogs")
+  loggedVitals         VitalsLog[]           @relation("LoggedByVitalsLogs")
+  auditLogs            AuditLog[]
+
+  @@map("users")
+}
+
+model PatientAllergy {
+  id           String   @id @default(uuid()) @db.Uuid
+  patientId    String   @map("patient_id") @db.Uuid
+  genericId    String   @map("generic_id") @db.Uuid
+  reactionNote String?  @map("reaction_note")
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  patient User    @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  generic Generic @relation(fields: [genericId], references: [id], onDelete: Restrict)
+
+  @@unique([patientId, genericId])
+  @@map("patient_allergies")
+}
+
+model CaregiverLink {
+  id          String              @id @default(uuid()) @db.Uuid
+  patientId   String              @map("patient_id") @db.Uuid
+  caregiverId String              @map("caregiver_id") @db.Uuid
+  relation    String?
+  permission  CaregiverPermission @default(FAMILY_VIEWER)
+  status      LinkStatus          @default(pending)
+  createdAt   DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt   DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  patient   User @relation("PatientLinks", fields: [patientId], references: [id], onDelete: Cascade)
+  caregiver User @relation("CaregiverLinks", fields: [caregiverId], references: [id], onDelete: Cascade)
+
+  @@unique([patientId, caregiverId])
+  @@map("caregiver_links")
+}
+
+model Generic {
+  id        String   @id @default(uuid()) @db.Uuid
+  nameEn    String   @unique @map("name_en")
+  nameBn    String   @map("name_bn")
+  category  String
+  isNti     Boolean  @default(false) @map("is_nti")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  allergies       PatientAllergy[]
+  ingredients     BrandIngredient[]
+  interactionsAsA DrugInteraction[] @relation("GenericA")
+  interactionsAsB DrugInteraction[] @relation("GenericB")
+
+  @@map("generics")
+}
+
+model Brand {
+  id              String      @id @default(uuid()) @db.Uuid
+  medicineCode    String      @unique @map("medicine_code")
+  nameEn          String      @map("name_en")
+  nameBn          String      @map("name_bn")
+  company         String
+  dosageForm      DosageForm  @map("dosage_form")
+  releaseType     ReleaseType @default(IR) @map("release_type")
+  unitPrice       Decimal     @map("unit_price") @db.Decimal(10, 2)
+  priceUnit       PriceUnit   @default(piece) @map("price_unit")
+  packSize        Int?        @map("pack_size")
+  pillColor       String?     @map("pill_color")
+  pillShape       String?     @map("pill_shape")
+  compositionHash String      @map("composition_hash")
+  dataSource      String      @default("DGDA / MedEx") @map("data_source")
+  lastVerifiedAt  DateTime?   @map("last_verified_at") @db.Timestamptz(6)
+  isActive        Boolean     @default(true) @map("is_active")
+  createdAt       DateTime    @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt       DateTime    @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  ingredients BrandIngredient[]
+  schedules   Schedule[]
+
+  @@index([compositionHash])
+  @@map("brands")
+}
+
+model BrandIngredient {
+  id            String       @id @default(uuid()) @db.Uuid
+  brandId       String       @map("brand_id") @db.Uuid
+  genericId     String       @map("generic_id") @db.Uuid
+  strengthValue Decimal      @map("strength_value") @db.Decimal(10, 3)
+  strengthUnit  StrengthUnit @map("strength_unit")
+  createdAt     DateTime     @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt     DateTime     @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  brand   Brand   @relation(fields: [brandId], references: [id], onDelete: Cascade)
+  generic Generic @relation(fields: [genericId], references: [id], onDelete: Restrict)
+
+  @@unique([brandId, genericId])
+  @@map("brand_ingredients")
+}
+
+model DrugInteraction {
+  id               String              @id @default(uuid()) @db.Uuid
+  genericAId       String              @map("generic_a_id") @db.Uuid
+  genericBId       String              @map("generic_b_id") @db.Uuid
+  severity         InteractionSeverity
+  warningBn        String              @map("warning_bn")
+  warningEn        String?             @map("warning_en")
+  recommendationBn String              @map("recommendation_bn")
+  ruleVersion      Int                 @default(1) @map("rule_version")
+  reviewStatus     ReviewStatus        @default(draft) @map("review_status")
+  dataSource       String              @default("BNF / Drugs.com") @map("data_source")
+  lastVerifiedAt   DateTime?           @map("last_verified_at") @db.Timestamptz(6)
+  isActive         Boolean             @default(true) @map("is_active")
+  createdAt        DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt        DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  genericA Generic @relation("GenericA", fields: [genericAId], references: [id], onDelete: Restrict)
+  genericB Generic @relation("GenericB", fields: [genericBId], references: [id], onDelete: Restrict)
+
+  @@unique([genericAId, genericBId])
+  @@map("drug_interactions")
+}
+
+model Prescription {
+  id             String             @id @default(uuid()) @db.Uuid
+  patientId      String             @map("patient_id") @db.Uuid
+  createdBy      String             @map("created_by") @db.Uuid
+  doctorName     String             @map("doctor_name")
+  diagnosis      String?
+  prescribedDate DateTime           @map("prescribed_date") @db.Date
+  notes          String?
+  hasFile        Boolean            @default(false) @map("has_file")
+  status         PrescriptionStatus @default(active)
+  createdAt      DateTime           @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime           @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  patient         User                  @relation("PatientPrescriptions", fields: [patientId], references: [id], onDelete: Cascade)
+  creator         User                  @relation("CreatedPrescriptions", fields: [createdBy], references: [id], onDelete: Restrict)
+  file            PrescriptionFile?
+  schedules       Schedule[]
+  interactionJobs InteractionCheckJob[]
+
+  @@map("prescriptions")
+}
+
+model PrescriptionFile {
+  id             String   @id @default(uuid()) @db.Uuid
+  prescriptionId String   @unique @map("prescription_id") @db.Uuid
+  mimeType       String   @map("mime_type")
+  sizeBytes      Int      @map("size_bytes")
+  data           Bytes
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  prescription Prescription @relation(fields: [prescriptionId], references: [id], onDelete: Cascade)
+
+  @@map("prescription_files")
+}
+
+model Schedule {
+  id                  String         @id @default(uuid()) @db.Uuid
+  prescriptionId      String?        @map("prescription_id") @db.Uuid
+  patientId           String         @map("patient_id") @db.Uuid
+  brandId             String?        @map("brand_id") @db.Uuid
+  customName          String?        @map("custom_name")
+  dosageQty           Decimal        @map("dosage_qty") @db.Decimal(10, 2)
+  dosageUnit          String         @map("dosage_unit")
+  scheduleType        ScheduleType   @map("schedule_type")
+  timeSlots           Json           @map("time_slots")
+  daysOfWeek          Int[]          @default([]) @map("days_of_week")
+  intervalDays        Int?           @map("interval_days")
+  pillColor           String?        @map("pill_color")
+  startDate           DateTime       @map("start_date") @db.Date
+  endDate             DateTime?      @map("end_date") @db.Date
+  scheduleEffectiveAt DateTime       @default(now()) @map("schedule_effective_at") @db.Timestamptz(6)
+  scheduleVersion     Int            @default(1) @map("schedule_version")
+  version             Int            @default(1)
+  stockCount          Decimal?       @map("stock_count") @db.Decimal(10, 2)
+  refillThresholdDays Int?           @map("refill_threshold_days")
+  refillCycle         Int            @default(1) @map("refill_cycle")
+  refillAlertedAt     DateTime?      @map("refill_alerted_at") @db.Timestamptz(6)
+  graceMinutes        Int            @default(30) @map("grace_minutes")
+  status              ScheduleStatus @default(active)
+  stoppedAt           DateTime?      @map("stopped_at") @db.Timestamptz(6)
+  createdAt           DateTime       @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt           DateTime       @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  prescription    Prescription?         @relation(fields: [prescriptionId], references: [id], onDelete: SetNull)
+  patient         User                  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  brand           Brand?                @relation(fields: [brandId], references: [id], onDelete: Restrict)
+  doseLogs        DoseLog[]
+  interactionJobs InteractionCheckJob[]
+  primaryAlerts   Alert[]               @relation("PrimaryScheduleAlerts")
+  secondaryAlerts Alert[]               @relation("SecondaryScheduleAlerts")
+
+  @@index([patientId, status])
+  @@map("schedules")
+}
+
+model DoseLog {
+  id                 String     @id @default(uuid()) @db.Uuid
+  scheduleId         String     @map("schedule_id") @db.Uuid
+  scheduleVersion    Int        @map("schedule_version")
+  patientId          String     @map("patient_id") @db.Uuid
+  localScheduledDate DateTime   @map("local_scheduled_date") @db.Date
+  slotKey            String?    @map("slot_key")
+  scheduledAt        DateTime   @map("scheduled_at") @db.Timestamptz(6)
+  status             DoseStatus @default(pending)
+  previousStatus     DoseStatus? @map("previous_status")
+  skipReason         String?    @map("skip_reason")
+  takenAt            DateTime?  @map("taken_at") @db.Timestamptz(6)
+  takenByUserId      String?    @map("taken_by_user_id") @db.Uuid
+  stockDeducted      Decimal    @default(0) @map("stock_deducted") @db.Decimal(10, 2)
+  idempotencyKey     String?    @unique @map("idempotency_key")
+  remindedAt         DateTime?  @map("reminded_at") @db.Timestamptz(6)
+  missedAlertedAt    DateTime?  @map("missed_alerted_at") @db.Timestamptz(6)
+  escalatedAt        DateTime?  @map("escalated_at") @db.Timestamptz(6)
+  escalationLevel    Int        @default(0) @map("escalation_level")
+  createdAt          DateTime   @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime   @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  schedule    Schedule @relation(fields: [scheduleId], references: [id], onDelete: Cascade)
+  patient     User     @relation("PatientDoseLogs", fields: [patientId], references: [id], onDelete: Cascade)
+  takenByUser User?    @relation("TakenByUserDoseLogs", fields: [takenByUserId], references: [id], onDelete: SetNull)
+  alerts      Alert[]
+
+  @@index([patientId, localScheduledDate])
+  @@index([status, scheduledAt])
+  @@map("dose_logs")
+}
+
+model InteractionCheckJob {
+  id             String     @id @default(uuid()) @db.Uuid
+  patientId      String     @map("patient_id") @db.Uuid
+  scheduleId     String?    @map("schedule_id") @db.Uuid
+  prescriptionId String?    @map("prescription_id") @db.Uuid
+  trigger        JobTrigger
+  status         JobStatus  @default(pending)
+  attempts       Int        @default(0)
+  durationMs     Int?       @map("duration_ms")
+  resultJson     Json?      @map("result_json")
+  lastError      String?    @map("last_error")
+  processedAt    DateTime?  @map("processed_at") @db.Timestamptz(6)
+  createdAt      DateTime   @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt      DateTime   @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  patient      User          @relation(fields: [patientId], references: [id], onDelete: Cascade)
+  schedule     Schedule?     @relation(fields: [scheduleId], references: [id], onDelete: SetNull)
+  prescription Prescription? @relation(fields: [prescriptionId], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+  @@map("interaction_check_jobs")
+}
+
+model Alert {
+  id                  String        @id @default(uuid()) @db.Uuid
+  recipientId         String        @map("recipient_id") @db.Uuid
+  patientId           String        @map("patient_id") @db.Uuid
+  doseLogId           String?       @map("dose_log_id") @db.Uuid
+  scheduleId          String?       @map("schedule_id") @db.Uuid
+  secondaryScheduleId String?       @map("secondary_schedule_id") @db.Uuid
+  type                AlertType
+  severity            AlertSeverity
+  dedupeKey           String        @map("dedupe_key")
+  titleBn             String        @map("title_bn")
+  titleEn             String        @map("title_en")
+  messageBn           String        @map("message_bn")
+  messageEn           String        @map("message_en")
+  isRead              Boolean       @default(false) @map("is_read")
+  acknowledgedAt      DateTime?     @map("acknowledged_at") @db.Timestamptz(6)
+  resolvedAt          DateTime?     @map("resolved_at") @db.Timestamptz(6)
+  resolvedNote        String?       @map("resolved_note")
+  createdAt           DateTime      @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt           DateTime      @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  recipient         User      @relation("RecipientAlerts", fields: [recipientId], references: [id], onDelete: Cascade)
+  patient           User      @relation("PatientAlerts", fields: [patientId], references: [id], onDelete: Cascade)
+  doseLog           DoseLog?  @relation(fields: [doseLogId], references: [id], onDelete: SetNull)
+  schedule          Schedule? @relation("PrimaryScheduleAlerts", fields: [scheduleId], references: [id], onDelete: SetNull)
+  secondarySchedule Schedule? @relation("SecondaryScheduleAlerts", fields: [secondaryScheduleId], references: [id], onDelete: SetNull)
+
+  @@unique([recipientId, type, dedupeKey])
+  @@index([scheduleId])
+  @@index([secondaryScheduleId])
+  @@index([recipientId, isRead])
+  @@map("alerts")
+}
+
+model VitalsLog {
+  id                 String              @id @default(uuid()) @db.Uuid
+  patientId          String              @map("patient_id") @db.Uuid
+  loggedBy           String              @map("logged_by") @db.Uuid
+  systolicBp         Int?                @map("systolic_bp")
+  diastolicBp        Int?                @map("diastolic_bp")
+  bloodSugarMmol     Decimal?            @map("blood_sugar_mmol") @db.Decimal(4, 1)
+  measurementContext MeasurementContext? @map("measurement_context")
+  weightKg           Decimal?            @map("weight_kg") @db.Decimal(5, 2)
+  pulseBpm           Int?                @map("pulse_bpm")
+  isAbnormal         Boolean             @default(false) @map("is_abnormal")
+  note               String?
+  measuredAt         DateTime            @default(now()) @map("measured_at") @db.Timestamptz(6)
+  createdAt          DateTime            @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt          DateTime            @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  patient  User @relation("PatientVitalsLogs", fields: [patientId], references: [id], onDelete: Cascade)
+  recorder User @relation("LoggedByVitalsLogs", fields: [loggedBy], references: [id], onDelete: Restrict)
+
+  @@index([patientId, measuredAt])
+  @@map("vitals_logs")
+}
+
+model WorkerHeartbeat {
+  id                  String    @id @default(uuid()) @db.Uuid
+  workerName          String    @unique @map("worker_name")
+  lastHeartbeatAt     DateTime  @default(now()) @map("last_heartbeat_at") @db.Timestamptz(6)
+  lastSuccessAt       DateTime? @map("last_success_at") @db.Timestamptz(6)
+  jobsProcessed       Int       @default(0) @map("jobs_processed")
+  consecutiveFailures Int       @default(0) @map("consecutive_failures")
+  lastError           String?   @map("last_error")
+  createdAt           DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt           DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("worker_heartbeats")
+}
+
+model AuditLog {
+  id         String   @id @default(uuid()) @db.Uuid
+  actorId    String   @map("actor_id") @db.Uuid
+  action     String
+  entityType String   @map("entity_type")
+  entityId   String   @map("entity_id")
+  diffJson   Json?    @map("diff_json")
+  createdAt  DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt  DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  actor User @relation(fields: [actorId], references: [id], onDelete: Restrict)
+
+  @@index([entityType, entityId])
+  @@index([createdAt])
+  @@map("audit_logs")
+}
+
+model RateLimit {
+  id           String    @id @default(uuid()) @db.Uuid
+  keyHash      String    @unique @map("key_hash")
+  windowStart  DateTime  @default(now()) @map("window_start") @db.Timestamptz(6)
+  attemptCount Int       @default(0) @map("attempt_count")
+  blockedUntil DateTime? @map("blocked_until") @db.Timestamptz(6)
+  createdAt    DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt    DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  @@map("rate_limits")
+}

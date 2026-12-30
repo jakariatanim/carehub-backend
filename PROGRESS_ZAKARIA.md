@@ -2,20 +2,20 @@
 Tick only verified items.
 
 ## Phase 0: Shared foundation (দিন ১)
-- [ ] [P0] Exact-version package.json in both repos (no create-next-app: folder not empty); ALL deps now; npm scripts typecheck, lint, test (vitest run --passWithNoTests), build
-- [ ] [P0] npm workspaces: packages/db, backend, worker
-- [ ] [P0] Prisma 6 schema: 17 tables + migration with raw-SQL CHECK and partial unique index; composition_hash helper + unit test
-- [ ] [P0] docker-compose.yml (postgres + carehub_test db, migrate-seed, backend, worker), Dockerfile (debian slim, uses entrypoint.sh), non-Docker run steps in README
-- [ ] [P0] app.ts with ALL module routers as stubs (68 routes per API_CONTRACT); working requireAuth/requireRole; error format; Helmet/CORS; Vitest+Supertest setup on TEST_DATABASE_URL
-- [ ] [P0] worker index (LISTEN reconnect + 30s cron) with job stubs; shared helpers: createAlert, resolveAlerts, publishEvent, enqueueInteractionCheck, generateDoses
-- [ ] [P0] Frontend: import theme.css, Tailwind tokens, local font from @fontsource (check ৳ glyph), layout, 4-button bottom nav per role, ui kit (button, card, input, modal, toast, skeleton, empty, error, disclaimer), <AuthImage/>, API client, CSP header
-- [ ] [P0] folder layout exactly as docs/STRUCTURE.md; `node carehub-backend/scripts/local.mjs` works
-- [ ] [P0] 14 page stubs; src/i18n/{index,zakaria,sagor}.ts; বাং|EN and A+ toggles; useLiveEvents stub in src/lib/sse
-- [ ] [P0] gate.mjs passes and everything saved (then merge both PRs and tell Sagor: sync করো)
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] [P0] Exact-version package.json in both repos (no create-next-app: folder not empty); ALL deps now; npm scripts typecheck, lint, test (vitest run --passWithNoTests), build
+- [x] [P0] npm workspaces: packages/db, backend, worker
+- [x] [P0] Prisma 6 schema: 17 tables + migration with raw-SQL CHECK and partial unique index; composition_hash helper + unit test
+- [x] [P0] docker-compose.yml (postgres + carehub_test db, migrate-seed, backend, worker), Dockerfile (debian slim, uses entrypoint.sh), non-Docker run steps in README
+- [x] [P0] app.ts with ALL module routers as stubs (68 routes per API_CONTRACT); working requireAuth/requireRole; error format; Helmet/CORS; Vitest+Supertest setup on TEST_DATABASE_URL
+- [x] [P0] worker index (LISTEN reconnect + 30s cron) with job stubs; shared helpers: createAlert, resolveAlerts, publishEvent, enqueueInteractionCheck, generateDoses
+- [x] [P0] Frontend: import theme.css, Tailwind tokens, local font from @fontsource (check ৳ glyph), layout, 4-button bottom nav per role, ui kit (button, card, input, modal, toast, skeleton, empty, error, disclaimer), <AuthImage/>, API client, CSP header
+- [x] [P0] folder layout exactly as docs/STRUCTURE.md; `node carehub-backend/scripts/local.mjs` works
+- [x] [P0] 14 page stubs; src/i18n/{index,zakaria,sagor}.ts; বাং|EN and A+ toggles; useLiveEvents stub in src/lib/sse
+- [x] [P0] gate.mjs passes and everything saved (then merge both PRs and tell Sagor: sync করো)
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 1: Auth & access (দিন ১)
 - [ ] [P0] register, login, logout, me, change-password; lockout + rate_limits
