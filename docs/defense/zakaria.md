@@ -34,3 +34,10 @@
 - Worker-এর তিনটি জব তৈরি করেছি: `dose-generator` (`pg_try_advisory_xact_lock`, `end_date` অটো-কমপ্লিশন ও `patient.timezone`-ভিত্তিক রোলিং ডোজ), `outage` (>২ ঘণ্টা পর `missed` + রোগীপ্রতি একটি `OUTAGE_SUMMARY`), এবং `cleanup` (মেয়াদোত্তীর্ণ `rate_limits` ডিলিট)।
 - `/patient/today` পেজে আজকের অগ্রগতি, স্ট্রিক, `জরুরি কার্ড` মডাল, `PRN` রেকর্ড, ২০-মিনিট গার্ড মডাল, স্কিপ-কারণ মডাল ও অফলাইন Web Audio অ্যালার্ম (`carehub_ringed_doses`) যুক্ত করেছি।
 - Tests #5, #6, #8b, `gate.mjs` এবং `/patient/today`-এর Desktop/Mobile/Tablet ব্রাউজার QA সবই PASS করেছে।
+
+
+## Phase 5: Vitals, history, summary card
+- `vitals` API (`POST/GET /patients/:id/vitals`) তৈরি করেছি; BP (`>=160/100` বা `<=90`) ও সুগার (`<3.9` বা `>=14.0`) ডেঞ্জার থ্রেশহোল্ডে `isAbnormal = true` ও রোগী + অনুমোদিত কেয়ারগিভারদের কাছে `createAlert` দিয়ে `VITAL_ALERT` পাঠায়; `FAMILY_VIEWER` ও `ADMIN`-কে রাইটে `403` রেখেছি।
+- `summary-card` API (`GET /patients/:id/summary-card?days=30`) বানিয়েছি যেখানে রোগীর তথ্য, অ্যালার্জি, সক্রিয় ওষুধ, Adherence %, `skip_reason` অ্যাগ্রিগেশন ও গত ১৪ দিনের Vitals ট্রেন্ড একসাথে আসে।
+- পুনর্ব্যবহারযোগ্য `<VitalsPanel />` (`src/components/vitals/`), `/patient/history` পেজ (`7d`/`30d` ফিল্টার) ও A4 প্রিন্ট-বান্ধব `/patient/summary-card` পেজ তৈরি করেছি।
+- Test #7a, `gate.mjs`, এবং উভয় পেজের Desktop/Mobile/Tablet ব্রাউজার QA (`0` scroll, `0` console error) PASS করেছে।

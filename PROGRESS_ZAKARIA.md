@@ -77,20 +77,20 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 5: Vitals, history, summary card (দিন ৪)
-- [ ] [P1] vitals API + VITAL_ALERT via createAlert; components in src/components/vitals
-- [ ] [P1] /patient/history
-- [ ] [P1] summary-card API + /patient/summary-card A4 print
-- [ ] [P1] Test #7a
-- [ ] `/patient/history` Desktop
-- [ ] `/patient/history` Mobile
-- [ ] `/patient/history` Tablet
-- [ ] `/patient/summary-card` Desktop
-- [ ] `/patient/summary-card` Mobile
-- [ ] `/patient/summary-card` Tablet
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] [P1] vitals API + VITAL_ALERT via createAlert; components in src/components/vitals
+- [x] [P1] /patient/history
+- [x] [P1] summary-card API + /patient/summary-card A4 print
+- [x] [P1] Test #7a
+- [x] `/patient/history` Desktop
+- [x] `/patient/history` Mobile
+- [x] `/patient/history` Tablet
+- [x] `/patient/summary-card` Desktop
+- [x] `/patient/summary-card` Mobile
+- [x] `/patient/summary-card` Tablet
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 6: Live sync & final polish (দিন ৪–৫)
 - [ ] [P1] patient pages use useLiveEvents (dose_updated)
