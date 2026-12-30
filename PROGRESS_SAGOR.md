@@ -16,16 +16,16 @@ Tick only verified items.
 
 ## Phase 2: First deploy & admin catalog (দিন ২)
 - [ ] [P0] /health (and ?probe=live) + first live backend deploy + Supabase + UptimeRobot
-- [ ] [P1] savings + refill-list API
-- [ ] [P1] admin generics/brands (409 BRAND_IN_USE)/interactions/users API
-- [ ] [P1] /admin/catalog page
-- [ ] `/admin/catalog` Desktop
-- [ ] `/admin/catalog` Mobile
-- [ ] `/admin/catalog` Tablet
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
-- [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
-- [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
+- [x] [P1] savings + refill-list API
+- [x] [P1] admin generics/brands (409 BRAND_IN_USE)/interactions/users API
+- [x] [P1] /admin/catalog page
+- [x] `/admin/catalog` Desktop
+- [x] `/admin/catalog` Mobile
+- [x] `/admin/catalog` Tablet
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
+- [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
+- [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 3: Worker engine & SSE (দিন ৩)
 - [ ] [P0] interaction/duplicate/allergy job (SKIP LOCKED + xact advisory lock)
