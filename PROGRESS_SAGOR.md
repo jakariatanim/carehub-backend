@@ -15,7 +15,7 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 2: First deploy & admin catalog (দিন ২)
-- [ ] [P0] /health (and ?probe=live) + first live backend deploy + Supabase + UptimeRobot
+- [x] [P0] /health (and ?probe=live) + first live backend deploy + Supabase + UptimeRobot
 - [x] [P1] savings + refill-list API
 - [x] [P1] admin generics/brands (409 BRAND_IN_USE)/interactions/users API
 - [x] [P1] /admin/catalog page
