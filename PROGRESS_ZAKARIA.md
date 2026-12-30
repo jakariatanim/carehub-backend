@@ -50,16 +50,16 @@ Tick only verified items.
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
 ## Phase 3: Prescriptions & schedules (দিন ২)
-- [ ] [P0] prescriptions + image API; client compression
-- [ ] [P0] schedules CRUD, version lock, switch-brand, restock; dose generation on save
-- [ ] [P0] Prescription wizard in src/components/prescription (reused by Sagor)
-- [ ] [P0] /patient/prescriptions page
-- [ ] [P0] Test #4
+- [x] [P0] prescriptions + image API; client compression
+- [x] [P0] schedules CRUD, version lock, switch-brand, restock; dose generation on save
+- [x] [P0] Prescription wizard in src/components/prescription (reused by Sagor)
+- [x] [P0] /patient/prescriptions page
+- [x] [P0] Test #4
 - [ ] `/patient/prescriptions` Desktop
 - [ ] `/patient/prescriptions` Mobile
 - [ ] `/patient/prescriptions` Tablet
-- [ ] Gate: gate.mjs PASS
-- [ ] Gate: security checklist (rule 03)
+- [x] Gate: gate.mjs PASS
+- [x] Gate: security checklist (rule 03)
 - [ ] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
 - [ ] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
 
