@@ -40,15 +40,20 @@ if (branch === 'zakaria/phase-0') process.exit(0);
 
 const repo = top.replace(/\\/g, '/').endsWith('carehub-frontend') ? 'frontend' : 'backend';
 const map = JSON.parse(readFileSync(`${BACKEND}/scripts/ownership.json`, 'utf8'))[repo];
-const owner = (f) => {
-  let best = ['shared', 0];
-  for (const who of ['zakaria', 'sagor'])
-    for (const p of map[who]) if ((f === p || (p.endsWith('/') && f.startsWith(p))) && p.length > best[1]) best = [who, p.length];
-  return best[0];
-};
 const mine = merging && ok(top, 'merge-base', '--is-ancestor', 'MERGE_HEAD', 'origin/main') ? list('MERGE_HEAD') : staged;
 for (const f of mine) {
-  const o = owner(f);
-  if (o === me || (o === 'shared' && process.env.CAREHUB_SHARED === '1')) continue;
+  let bestLen = 0;
+  const winners = new Set();
+  for (const who of ['zakaria', 'sagor']) {
+    for (const p of map[who]) {
+      if (f === p || (p.endsWith('/') && f.startsWith(p))) {
+        if (p.length > bestLen) { bestLen = p.length; winners.clear(); winners.add(who); }
+        else if (p.length === bestLen) winners.add(who);
+      }
+    }
+  }
+  if (winners.has(me)) continue;
+  if (winners.size === 0 && process.env.CAREHUB_SHARED === '1') continue;
+  const o = winners.size === 0 ? 'shared' : [...winners][0];
   die(o === 'shared' ? `শেয়ার্ড (locked) ফাইল: ${f}। দুজনে রাজি হলে --shared দিয়ে save করো।` : `এটা ${o}-এর ফাইল: ${f}`);
 }
