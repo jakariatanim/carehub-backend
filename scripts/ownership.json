@@ -41,7 +41,11 @@
   ]
  },
  "frontend": {
-  "zakaria": [],
+  "zakaria": [
+   "src/",
+   "public/",
+   "tests/"
+  ],
   "sagor": [
    "src/",
    "public/",
