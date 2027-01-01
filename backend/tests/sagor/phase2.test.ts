@@ -194,12 +194,12 @@ describe('Phase 2: /health, savings, refill-list, admin catalog & users guards',
     // Unlinked caregiver gets 403
     expect((await request(app).get(`/api/v1/patients/${patientId}/savings-summary`).set('Authorization', `Bearer ${strangerCgToken}`)).status).toBe(403);
 
-    // Linked caregiver gets 200; Napa saves 30 BDT/month, Levothyroxine excluded as NTI
+    // Linked caregiver gets 200; Napa saves 36 BDT/month (1.50 vs Pyrenol 0.90, 14/wk), Levothyroxine excluded as NTI
     const sav = await request(app)
       .get(`/api/v1/patients/${patientId}/savings-summary`)
       .set('Authorization', `Bearer ${primaryCgToken}`);
     expect(sav.status).toBe(200);
-    expect(sav.body.data.total_monthly_savings_bdt).toBe(30);
+    expect(sav.body.data.total_monthly_savings_bdt).toBe(36);
     expect(sav.body.data.excluded_nti.length).toBe(1);
 
     // Refill list includes Napa (2 days) and interval med (4 days), excludes Levothyroxine (30 days)

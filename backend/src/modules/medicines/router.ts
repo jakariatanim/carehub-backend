@@ -19,7 +19,7 @@ medicinesRouter.get('/medicines/search', requireAuth, async (req, res, next) => 
       return sendError(res, 400, 'VALIDATION_ERROR', msg, 'Invalid search query parameters.');
     }
 
-    const data = await searchMedicines(parsed.data.q, parsed.data.limit);
+    const data = await searchMedicines(parsed.data.q, parsed.data.limit, parsed.data.category);
     return res.json({ success: true, data });
   } catch (err) {
     next(err);

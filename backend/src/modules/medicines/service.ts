@@ -74,30 +74,42 @@ export function calculateMonthlySavings(
   return round2((currentUnitPrice - altUnitPrice) * (weeklyUnits / 7) * 30);
 }
 
-export async function searchMedicines(query: string, limit: number) {
-  const where = query
-    ? {
-        isActive: true,
-        OR: [
-          { nameEn: { contains: query, mode: 'insensitive' as const } },
-          { nameBn: { contains: query, mode: 'insensitive' as const } },
-          { medicineCode: { contains: query, mode: 'insensitive' as const } },
-          { company: { contains: query, mode: 'insensitive' as const } },
-          {
-            ingredients: {
-              some: {
-                generic: {
-                  OR: [
-                    { nameEn: { contains: query, mode: 'insensitive' as const } },
-                    { nameBn: { contains: query, mode: 'insensitive' as const } },
-                  ],
-                },
+export async function searchMedicines(query: string, limit: number, category = '') {
+  const filters: Array<Record<string, unknown>> = [{ isActive: true }];
+  if (query) {
+    filters.push({
+      OR: [
+        { nameEn: { contains: query, mode: 'insensitive' as const } },
+        { nameBn: { contains: query, mode: 'insensitive' as const } },
+        { medicineCode: { contains: query, mode: 'insensitive' as const } },
+        { company: { contains: query, mode: 'insensitive' as const } },
+        {
+          ingredients: {
+            some: {
+              generic: {
+                OR: [
+                  { nameEn: { contains: query, mode: 'insensitive' as const } },
+                  { nameBn: { contains: query, mode: 'insensitive' as const } },
+                ],
               },
             },
           },
-        ],
-      }
-    : { isActive: true };
+        },
+      ],
+    });
+  }
+  if (category) {
+    filters.push({
+      ingredients: {
+        some: {
+          generic: {
+            category: { contains: category, mode: 'insensitive' as const },
+          },
+        },
+      },
+    });
+  }
+  const where = filters.length === 1 ? { isActive: true } : { AND: filters };
 
   const brands = await prisma.brand.findMany({
     where,
