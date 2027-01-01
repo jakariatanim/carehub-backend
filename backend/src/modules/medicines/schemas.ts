@@ -7,11 +7,17 @@ export const searchQuerySchema = z.object({
     .max(80, 'সার্চ লেখা সর্বোচ্চ ৮০ অক্ষরের হতে পারে।')
     .optional()
     .default(''),
+  category: z
+    .string()
+    .trim()
+    .max(40, 'ক্যাটাগরি নাম সঠিক নয়।')
+    .optional()
+    .default(''),
   limit: z.coerce
     .number()
     .int()
     .min(1)
-    .max(50)
+    .max(100)
     .optional()
     .default(20),
 });

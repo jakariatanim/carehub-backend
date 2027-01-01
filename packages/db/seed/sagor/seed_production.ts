@@ -2,6 +2,15 @@ import 'dotenv/config';
 import { pathToFileURL } from 'node:url';
 import { computeCompositionHash, prisma as defaultPrisma, type PrismaClient } from '../../src/index.js';
 import { INTERACTION_RULES_27, SAGOR_BRANDS, SAGOR_GENERICS } from './data.js';
+import {
+  EXPANDED_BRANDS,
+  EXPANDED_GENERICS,
+  EXPANDED_INTERACTION_RULES,
+} from './data_expanded.js';
+
+const ALL_GENERICS = [...SAGOR_GENERICS, ...EXPANDED_GENERICS];
+const ALL_BRANDS = [...SAGOR_BRANDS, ...EXPANDED_BRANDS];
+const ALL_RULES = [...INTERACTION_RULES_27, ...EXPANDED_INTERACTION_RULES];
 
 export interface SagorSeedSummary {
   genericsUpserted: number;
@@ -13,7 +22,7 @@ export interface SagorSeedSummary {
 
 export async function seedSagorProduction(client: PrismaClient = defaultPrisma): Promise<SagorSeedSummary> {
   let genericsUpserted = 0;
-  for (const g of SAGOR_GENERICS) {
+  for (const g of ALL_GENERICS) {
     await client.generic.upsert({
       where: { nameEn: g.nameEn },
       update: {
@@ -37,12 +46,16 @@ export async function seedSagorProduction(client: PrismaClient = defaultPrisma):
   });
   const genericByName = new Map(allGenerics.map((g) => [g.nameEn, g.id]));
 
+  const missingSet = new Set<string>();
   let brandsUpserted = 0;
-  for (const b of SAGOR_BRANDS) {
+  for (const b of ALL_BRANDS) {
+    let missingBrandGeneric = false;
     const resolvedIngredients = b.ingredients.map((ing) => {
       const genericId = genericByName.get(ing.genericNameEn);
       if (!genericId) {
-        throw new Error(`Missing Sagor generic for brand ${b.medicineCode}: ${ing.genericNameEn}`);
+        missingBrandGeneric = true;
+        missingSet.add(ing.genericNameEn);
+        return { genericId: '', strengthValue: ing.strengthValue, strengthUnit: ing.strengthUnit };
       }
       return {
         genericId,
@@ -50,6 +63,9 @@ export async function seedSagorProduction(client: PrismaClient = defaultPrisma):
         strengthUnit: ing.strengthUnit,
       };
     });
+    if (missingBrandGeneric) {
+      continue;
+    }
 
     const compositionHash = computeCompositionHash({
       dosageForm: b.dosageForm,
@@ -120,9 +136,8 @@ export async function seedSagorProduction(client: PrismaClient = defaultPrisma):
 
   let rulesUpserted = 0;
   let rulesSkippedMissingGeneric = 0;
-  const missingSet = new Set<string>();
 
-  for (const rule of INTERACTION_RULES_27) {
+  for (const rule of ALL_RULES) {
     const idA = genericByName.get(rule.genericAEn);
     const idB = genericByName.get(rule.genericBEn);
     if (!idA || !idB) {
