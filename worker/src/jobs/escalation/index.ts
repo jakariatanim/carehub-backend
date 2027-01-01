@@ -161,8 +161,8 @@ export async function runEscalation(now = new Date()): Promise<{ l1Sent: number;
         }
       }
 
-      // Level 2 escalation
-      if (now >= l2Time) {
+      // Level 2 escalation (caregivers only — never send "please contact" to the patient themselves)
+      if (now >= l2Time && hasAnyCaregiver) {
         const updated = await tx.doseLog.updateMany({
           where: {
             id: dose.id,
@@ -177,9 +177,7 @@ export async function runEscalation(now = new Date()): Promise<{ l1Sent: number;
 
         if (updated.count === 1) {
           l2Sent++;
-          const l2Targets = hasAnyCaregiver
-            ? [...new Set([...primaries, ...viewers])]
-            : [dose.patientId];
+          const l2Targets = [...new Set([...primaries, ...viewers])];
 
           for (const targetId of l2Targets) {
             await createAlert(tx, {
