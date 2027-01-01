@@ -37,6 +37,13 @@ export function createApp() {
   app.use(express.json({ limit: '1mb' }));
 
   const api = express.Router();
+  api.use((req, res, next) => {
+    if (req.path !== '/health') {
+      res.setHeader('Cache-Control', 'private, no-store');
+      res.setHeader('Pragma', 'no-cache');
+    }
+    next();
+  });
   api.use(healthRouter);
   api.use(authRouter);
   api.use(sseRouter);
