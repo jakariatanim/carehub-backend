@@ -190,6 +190,7 @@ model User {
   vitalsLogs           VitalsLog[]           @relation("PatientVitalsLogs")
   loggedVitals         VitalsLog[]           @relation("LoggedByVitalsLogs")
   auditLogs            AuditLog[]
+  passwordResetOtps    PasswordResetOtp[]
 
   @@map("users")
 }
@@ -538,4 +539,21 @@ model RateLimit {
   updatedAt    DateTime  @updatedAt @map("updated_at") @db.Timestamptz(6)
 
   @@map("rate_limits")
+}
+
+model PasswordResetOtp {
+  id        String    @id @default(uuid()) @db.Uuid
+  userId    String    @map("user_id") @db.Uuid
+  email     String
+  otpHash   String    @map("otp_hash")
+  expiresAt DateTime  @map("expires_at") @db.Timestamptz(6)
+  attempts  Int       @default(0)
+  usedAt    DateTime? @map("used_at") @db.Timestamptz(6)
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(6)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([email, expiresAt])
+  @@map("password_reset_otps")
 }
