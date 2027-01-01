@@ -1,19 +1,44 @@
 import { Router } from 'express';
+import crypto from 'node:crypto';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import { prisma, type UserRole } from '@carehub/db';
 import { requireAuth } from '../../shared/auth.js';
 import { config } from '../../shared/config.js';
 import { sendError } from '../../shared/errors.js';
-import { changePasswordSchema, loginSchema, normalizePhone, registerSchema } from './validation.js';
+import {
+  changePasswordSchema,
+  forgotPasswordRequestSchema,
+  forgotPasswordResetSchema,
+  loginSchema,
+  normalizePhone,
+  registerSchema,
+} from './validation.js';
 import { checkRateLimit, clearRateLimit } from './rate-limit.js';
 import { issueSseToken } from './sse-tokens.js';
+import { isEmailOtpConfigured, sendPasswordResetOtpEmail } from './email-otp.js';
 
 export const authRouter = Router();
 
 const MAX_FAILED_LOGINS = 5;
 const LOCKOUT_MS = 15 * 60 * 1000;
 const BCRYPT_ROUNDS = 10;
+const OTP_TTL_MS = 10 * 60 * 1000;
+const MAX_OTP_ATTEMPTS = 5;
+
+function hashResetOtp(email: string, otp: string): string {
+  return crypto
+    .createHmac('sha256', config.inviteHmacSecret)
+    .update(`reset-otp:${email}:${otp}`)
+    .digest('hex');
+}
+
+function hashesEqual(a: string, b: string): boolean {
+  const bufA = Buffer.from(a, 'utf8');
+  const bufB = Buffer.from(b, 'utf8');
+  if (bufA.length !== bufB.length) return false;
+  return crypto.timingSafeEqual(bufA, bufB);
+}
 
 const safeUserSelect = {
   id: true,
@@ -78,11 +103,11 @@ authRouter.post('/auth/register', async (req, res, next) => {
       );
     }
 
-    const email = parsed.data.email ? parsed.data.email.toLowerCase() : null;
+    const email = parsed.data.email.toLowerCase();
 
     const existing = await prisma.user.findFirst({
       where: {
-        OR: [{ phone }, ...(email ? [{ email }] : [])],
+        OR: [{ phone }, { email }],
       },
       select: { id: true, phone: true, email: true },
     });
@@ -318,4 +343,200 @@ authRouter.patch('/auth/change-password', requireAuth, async (req, res, next) =>
 authRouter.post('/auth/sse-token', requireAuth, (req, res) => {
   const issued = issueSseToken(req.user!.id);
   return res.status(200).json({ success: true, data: issued });
+});
+
+// 8. POST /api/v1/auth/forgot-password (Gmail SMTP 6-digit email OTP)
+authRouter.post('/auth/forgot-password', async (req, res, next) => {
+  try {
+    if (!isEmailOtpConfigured()) {
+      return sendError(
+        res,
+        503,
+        'EMAIL_NOT_CONFIGURED',
+        'ইমেইল সার্ভিস (Gmail OTP) এখনো সেটআপ করা হয়নি। অ্যাডমিনের সাথে যোগাযোগ করুন।',
+        'Email OTP service (Gmail) is not configured yet. Please contact the administrator.',
+      );
+    }
+
+    const parsed = forgotPasswordRequestSchema.safeParse(req.body);
+    if (!parsed.success) {
+      const msg = parsed.error.issues[0]?.message || 'সঠিক ইমেইল ঠিকানা দিন';
+      return sendError(res, 400, 'VALIDATION_ERROR', msg, 'Please provide a valid email address.');
+    }
+
+    const email = parsed.data.email.toLowerCase();
+    const ip = req.ip || 'unknown';
+
+    const rlIp = await checkRateLimit(`forgot-ip:${ip}`, 10);
+    const rlEmail = await checkRateLimit(`forgot-email:${email}`, 5);
+    if (!rlIp.allowed || !rlEmail.allowed) {
+      return sendError(
+        res,
+        429,
+        'RATE_LIMITED',
+        'অনেকবার OTP অনুরোধ করা হয়েছে। কিছুক্ষণ পর আবার চেষ্টা করুন।',
+        'Too many OTP requests. Please try again later.',
+      );
+    }
+
+    const user = await prisma.user.findUnique({
+      where: { email },
+      select: { id: true, name: true, email: true, language: true, isActive: true },
+    });
+
+    if (user && user.isActive && user.email) {
+      const now = new Date();
+      const otp = String(crypto.randomInt(100000, 1000000));
+      const otpHash = hashResetOtp(email, otp);
+
+      await prisma.$transaction(async (tx) => {
+        await tx.passwordResetOtp.updateMany({
+          where: { userId: user.id, usedAt: null },
+          data: { usedAt: now },
+        });
+        await tx.passwordResetOtp.create({
+          data: {
+            userId: user.id,
+            email,
+            otpHash,
+            expiresAt: new Date(now.getTime() + OTP_TTL_MS),
+          },
+        });
+      });
+
+      const sent = await sendPasswordResetOtpEmail({
+        toEmail: user.email,
+        toName: user.name,
+        otp,
+        lang: user.language === 'en' ? 'en' : 'bn',
+      });
+
+      if (!sent.ok) {
+        return sendError(
+          res,
+          502,
+          'EMAIL_SEND_FAILED',
+          'এই মুহূর্তে ইমেইল পাঠানো যায়নি। কিছুক্ষণ পর আবার চেষ্টা করুন।',
+          'Unable to send the OTP email right now. Please try again shortly.',
+        );
+      }
+    }
+
+    return res.status(200).json({
+      success: true,
+      data: {
+        messageBn:
+          'যদি এই ইমেইল দিয়ে অ্যাকাউন্ট থাকে, তাহলে ৬-সংখ্যার OTP পাঠানো হয়েছে (মেয়াদ ১০ মিনিট)।',
+        messageEn:
+          'If an account exists for this email, a 6-digit OTP has been sent (valid for 10 minutes).',
+      },
+    });
+  } catch (err) {
+    next(err);
+  }
+});
+
+// 9. POST /api/v1/auth/reset-password (verify OTP + set new password)
+authRouter.post('/auth/reset-password', async (req, res, next) => {
+  try {
+    const parsed = forgotPasswordResetSchema.safeParse(req.body);
+    if (!parsed.success) {
+      const msg = parsed.error.issues[0]?.message || 'তথ্য সঠিক নয়';
+      return sendError(res, 400, 'VALIDATION_ERROR', msg, 'Invalid reset password input.');
+    }
+
+    const email = parsed.data.email.toLowerCase();
+    const ip = req.ip || 'unknown';
+
+    const rl = await checkRateLimit(`reset:${ip}:${email}`, 10);
+    if (!rl.allowed) {
+      return sendError(
+        res,
+        429,
+        'RATE_LIMITED',
+        'অনেকবার চেষ্টা করা হয়েছে। কিছুক্ষণ পর আবার চেষ্টা করুন।',
+        'Too many attempts. Please try again later.',
+      );
+    }
+
+    const now = new Date();
+    const record = await prisma.passwordResetOtp.findFirst({
+      where: {
+        email,
+        usedAt: null,
+        expiresAt: { gt: now },
+      },
+      orderBy: { createdAt: 'desc' },
+    });
+
+    if (!record) {
+      return sendError(
+        res,
+        400,
+        'OTP_EXPIRED_OR_INVALID',
+        'OTP কোডটি ভুল অথবা মেয়াদ শেষ হয়ে গেছে। নতুন কোড চান।',
+        'The OTP code is invalid or expired. Please request a new code.',
+      );
+    }
+
+    if (record.attempts >= MAX_OTP_ATTEMPTS) {
+      await prisma.passwordResetOtp.update({
+        where: { id: record.id },
+        data: { usedAt: now },
+      });
+      return sendError(
+        res,
+        429,
+        'OTP_MAX_ATTEMPTS',
+        'অনেকবার ভুল OTP দেওয়া হয়েছে। নতুন OTP অনুরোধ করুন।',
+        'Too many invalid OTP attempts. Please request a new code.',
+      );
+    }
+
+    const expectedHash = hashResetOtp(email, parsed.data.otp);
+    if (!hashesEqual(record.otpHash, expectedHash)) {
+      await prisma.passwordResetOtp.update({
+        where: { id: record.id },
+        data: { attempts: { increment: 1 } },
+      });
+      return sendError(
+        res,
+        400,
+        'INVALID_OTP',
+        'OTP কোডটি সঠিক নয়। ইমেইল দেখে আবার দিন।',
+        'The OTP code is incorrect. Please check your email and try again.',
+      );
+    }
+
+    const passwordHash = await bcrypt.hash(parsed.data.newPassword, BCRYPT_ROUNDS);
+    await prisma.$transaction(async (tx) => {
+      await tx.passwordResetOtp.update({
+        where: { id: record.id },
+        data: { usedAt: now },
+      });
+      await tx.user.update({
+        where: { id: record.userId },
+        data: {
+          passwordHash,
+          mustChangePassword: false,
+          failedLoginCount: 0,
+          lockedUntil: null,
+          tokenVersion: { increment: 1 },
+        },
+      });
+    });
+
+    await clearRateLimit(`reset:${ip}:${email}`);
+    await clearRateLimit(`forgot-email:${email}`);
+
+    return res.status(200).json({
+      success: true,
+      data: {
+        messageBn: 'পাসওয়ার্ড সফলভাবে বদলানো হয়েছে। এখন নতুন পাসওয়ার্ড দিয়ে লগইন করুন।',
+        messageEn: 'Your password has been reset. You can now sign in with your new password.',
+      },
+    });
+  } catch (err) {
+    next(err);
+  }
 });
