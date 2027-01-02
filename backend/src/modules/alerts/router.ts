@@ -151,17 +151,27 @@ alertsRouter.get('/alerts', requireAuth, async (req, res, next) => {
       };
     }
 
-    const rows = await prisma.alert.findMany({
-      where: {
-        recipientId: user.id,
-        ...(query.data.unreadOnly ? { isRead: false } : {}),
-        ...revokedFilter,
-      },
-      orderBy: { createdAt: 'desc' },
-      take: 100,
-    });
+    const baseWhere = {
+      recipientId: user.id,
+      ...revokedFilter,
+    };
 
-    const unreadCount = rows.filter((a) => !a.isRead).length;
+    const [rows, unreadCount] = await Promise.all([
+      prisma.alert.findMany({
+        where: {
+          ...baseWhere,
+          ...(query.data.unreadOnly ? { isRead: false } : {}),
+        },
+        orderBy: { createdAt: 'desc' },
+        take: 100,
+      }),
+      prisma.alert.count({
+        where: {
+          ...baseWhere,
+          isRead: false,
+        },
+      }),
+    ]);
 
     return res.json({
       success: true,

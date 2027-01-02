@@ -6,7 +6,9 @@ const endpointSchema = z
   .url('সঠিক Push endpoint URL দিন।')
   .max(2048)
   .refine(
-    (val) => val.startsWith('https://') || val.startsWith('http://localhost'),
+    (val) =>
+      val.startsWith('https://') ||
+      (process.env.NODE_ENV !== 'production' && val.startsWith('http://localhost')),
     'Push endpoint অবশ্যই https হতে হবে।',
   );
 
