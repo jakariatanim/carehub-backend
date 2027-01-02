@@ -240,9 +240,10 @@ describe('Test #3: composition_hash, is_nti, savings formula & medicines API', (
     expect(ir).not.toBe(sr);
   });
 
-  it('requires authentication and validates parameters', async () => {
-    const unauth = await request(app).get('/api/v1/medicines/search?q=Napa');
-    expect(unauth.status).toBe(401);
+  it('allows public access to medicines search and validates parameters', async () => {
+    const pubSearch = await request(app).get('/api/v1/medicines/search?q=Napa');
+    expect(pubSearch.status).toBe(200);
+    expect(pubSearch.body.success).toBe(true);
 
     const badUuid = await request(app)
       .get('/api/v1/medicines/not-a-uuid/alternatives')
