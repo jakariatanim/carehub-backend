@@ -1,5 +1,4 @@
 import { Router } from 'express';
-import { requireAuth } from '../../shared/auth.js';
 import { sendError } from '../../shared/errors.js';
 import {
   alternativesParamsSchema,
@@ -10,8 +9,8 @@ import { getBrandAlternatives, searchMedicines } from './service.js';
 
 export const medicinesRouter = Router();
 
-// 21: GET /api/v1/medicines/search?q=
-medicinesRouter.get('/medicines/search', requireAuth, async (req, res, next) => {
+// 21: GET /api/v1/medicines/search?q= (public)
+medicinesRouter.get('/medicines/search', async (req, res, next) => {
   try {
     const parsed = searchQuerySchema.safeParse(req.query);
     if (!parsed.success) {
@@ -26,8 +25,8 @@ medicinesRouter.get('/medicines/search', requireAuth, async (req, res, next) => 
   }
 });
 
-// 22: GET /api/v1/medicines/:brandId/alternatives?weeklyUnits=
-medicinesRouter.get('/medicines/:brandId/alternatives', requireAuth, async (req, res, next) => {
+// 22: GET /api/v1/medicines/:brandId/alternatives?weeklyUnits= (public)
+medicinesRouter.get('/medicines/:brandId/alternatives', async (req, res, next) => {
   try {
     const params = alternativesParamsSchema.safeParse(req.params);
     if (!params.success) {
