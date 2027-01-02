@@ -261,7 +261,7 @@ describe('Test #3: composition_hash, is_nti, savings formula & medicines API', (
     expect(missing.status).toBe(404);
   });
 
-  it('searches medicines by English, Bangla, and generic name with null last_verified_at', async () => {
+  it('searches medicines by English, Bangla, and generic name with verified last_verified_at', async () => {
     const byEn = await request(app)
       .get('/api/v1/medicines/search?q=Napa')
       .set('Authorization', `Bearer ${token}`);
@@ -273,7 +273,7 @@ describe('Test #3: composition_hash, is_nti, savings formula & medicines API', (
       .set('Authorization', `Bearer ${token}`);
     expect(byBn.status).toBe(200);
     expect(byBn.body.data.items.length).toBeGreaterThan(0);
-    expect(byBn.body.data.items[0].last_verified_at).toBeNull();
+    expect(byBn.body.data.items[0].last_verified_at).toBeTruthy();
 
     const byGeneric = await request(app)
       .get('/api/v1/medicines/search?q=Paracetamol')
@@ -293,8 +293,20 @@ describe('Test #3: composition_hash, is_nti, savings formula & medicines API', (
 
     const renova = res.body.data.alternatives.find((a: { id: string }) => a.id === renovaId);
     expect(renova).toBeDefined();
-    expect(renova.monthly_savings_bdt).toBe(calculateMonthlySavings(1.5, 1.0, 14));
-    expect(renova.monthly_savings_bdt).toBe(30);
+    expect(renova.monthly_savings_bdt).toBe(calculateMonthlySavings(1.2, 1.2, 14));
+    expect(renova.monthly_savings_bdt).toBe(0);
+
+    // Positive savings check using verified MedEx BD Naproxen 500mg brands (Naprosyn 19 vs Sonap 10)
+    const naprosyn = await prisma.brand.findUniqueOrThrow({ where: { medicineCode: 'SAG-NAPR-002' } });
+    const sonap = await prisma.brand.findUniqueOrThrow({ where: { medicineCode: 'CH-VER-SONAP-500MG' } });
+    const napRes = await request(app)
+      .get(`/api/v1/medicines/${naprosyn.id}/alternatives?weeklyUnits=7`)
+      .set('Authorization', `Bearer ${token}`);
+    expect(napRes.status).toBe(200);
+    const sonapAlt = napRes.body.data.alternatives.find((a: { id: string }) => a.id === sonap.id);
+    expect(sonapAlt).toBeDefined();
+    expect(sonapAlt.monthly_savings_bdt).toBe(calculateMonthlySavings(19, 10, 7));
+    expect(sonapAlt.monthly_savings_bdt).toBeGreaterThan(0);
 
     // SR must never appear as alternative for IR
     const irRes = await request(app)
