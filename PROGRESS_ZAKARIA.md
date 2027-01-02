@@ -40,7 +40,7 @@ Tick only verified items.
 - [x] [P0] assisted-create, reset-pin, invites, links, allergies, settings API
 - [x] [P0] /settings page
 - [x] [P1] Test #2 (E.164 + invite rate limit)
-- [~] [P0] First live frontend deploy (DEPLOY_GUIDE step 4)
+- [x] [P0] First live frontend deploy (DEPLOY_GUIDE step 4) — live and verified on Render (`carehub-bd.onrender.com`)
 - [x] `/settings` Desktop
 - [x] `/settings` Mobile
 - [x] `/settings` Tablet
@@ -96,7 +96,7 @@ Tick only verified items.
 - [x] [P1] patient pages use useLiveEvents (dose_updated)
 - [x] [P1] cross-device DB profile avatars (`user_avatars` migration, `PUT/POST/GET/DELETE /api/v1/settings/avatar` + `GET /:userId` RBAC, magic bytes, <=500KB server / <=300KB client, `localStorage` removed)
 - [x] [P1] `/patient/today` unresolved `INTERACTION` / `ALLERGY` / `DUPLICATE_GENERIC` safety banner (RED/YELLOW + medical disclaimer + `/notifications` link; verified API & auth-gate responsive viewports)
-- [ ] [P0] live frontend re-check after all merges
+- [x] [P0] live frontend re-check after all merges — verified public pages (`/`, `/login`, `/register`, `/medicines`, `/faq`), WebP assets, `favicon.ico` 200, live backend API 200, `A+`, `বাং|EN`, AuthGates (0 console/network errors)
 - [ ] [P0] clean-PC local run test (Docker and non-Docker), README, disclaimers
 - [x] Gate: gate.mjs PASS (all 13 backend test files / 59 tests & frontend `audit-smoke.test.ts` 6/6 pass; verified typecheck, lint, build & XSS/LF/secret scan on both repos)
 - [x] Gate: security checklist (rule 03)
