@@ -167,12 +167,32 @@ sseRouter.get('/events', async (req, res) => {
     );
   }
 
-  const user = await prisma.user.findUnique({
-    where: { id: userId },
-    select: { id: true, isActive: true },
-  });
+  let user: { id: string; isActive: boolean; mustChangePassword: boolean } | null = null;
+  try {
+    user = await prisma.user.findUnique({
+      where: { id: userId },
+      select: { id: true, isActive: true, mustChangePassword: true },
+    });
+  } catch {
+    return sendError(
+      res,
+      500,
+      'SSE_AUTH_FAILED',
+      'অনুমোদন যাচাই করতে সমস্যা হয়েছে।',
+      'Failed to verify SSE authentication.',
+    );
+  }
   if (!user || !user.isActive) {
     return sendError(res, 401, 'UNAUTHORIZED', 'অ্যাকাউন্ট সক্রিয় নয়।', 'Account is not active.');
+  }
+  if (user.mustChangePassword) {
+    return sendError(
+      res,
+      403,
+      'MUST_CHANGE_PASSWORD',
+      'কাজ চালিয়ে যেতে আগে পাসওয়ার্ড পরিবর্তন করুন।',
+      'Password change is required before continuing.',
+    );
   }
 
   res.status(200);
