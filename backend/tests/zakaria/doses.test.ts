@@ -58,6 +58,7 @@ describe('Tests #5 & #6: Timezone golden rule, PRN isolation, atomic stockDeduct
     const pt = await request(app).post('/api/v1/auth/register').send({
       name: 'Patient Dhaka',
       phone: patientPhone,
+      email: `dose-pt-${suffix}@test.local`,
       password: 'Password123!',
       role: 'PATIENT',
       timezone: 'Asia/Dhaka',
@@ -70,6 +71,7 @@ describe('Tests #5 & #6: Timezone golden rule, PRN isolation, atomic stockDeduct
     const cg = await request(app).post('/api/v1/auth/register').send({
       name: 'Caregiver NY',
       phone: caregiverPhone,
+      email: `dose-cg-${suffix}@test.local`,
       password: 'Password123!',
       role: 'CAREGIVER',
       timezone: 'America/New_York',

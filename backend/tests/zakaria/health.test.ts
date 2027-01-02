@@ -27,7 +27,7 @@ describe('Phase 0 API foundation', () => {
     expect(res.body.error?.code).toBe('NOT_FOUND');
   });
 
-  it('registers all 68 API contract endpoints', () => {
+  it('registers all 81 API endpoints (68 contract + 13 added: forgot/reset-password, push, admin-team, avatar)', () => {
     const router = (app as unknown as { _router: { stack: Array<{ handle?: { stack?: Array<{ route?: { methods: Record<string, boolean> }; handle?: { stack?: Array<{ route?: { methods: Record<string, boolean> } }> } }> } }> } })._router;
     let count = 0;
     const walk = (stack: unknown[]) => {
@@ -44,6 +44,6 @@ describe('Phase 0 API foundation', () => {
       }
     };
     walk(router.stack);
-    expect(count).toBe(68);
+    expect(count).toBe(81);
   });
 });

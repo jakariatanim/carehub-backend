@@ -60,6 +60,7 @@ describe('Test #2: E.164, assisted-create, reset-pin, invite rate limit & allerg
     const cg = await request(app).post('/api/v1/auth/register').send({
       name: 'Caregiver Two',
       phone: caregiverPhone,
+      email: `cc-cg-${suffix}@test.local`,
       password: 'Password123!',
       role: 'CAREGIVER',
       consentAccepted: true,
@@ -70,6 +71,7 @@ describe('Test #2: E.164, assisted-create, reset-pin, invite rate limit & allerg
     const pt = await request(app).post('/api/v1/auth/register').send({
       name: 'Patient Two',
       phone: patientPhoneLocal,
+      email: `cc-pt-${suffix}@test.local`,
       password: 'Password123!',
       role: 'PATIENT',
       consentAccepted: true,

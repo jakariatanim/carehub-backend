@@ -75,6 +75,7 @@ describe('Test #4: Prescriptions, image upload, safe brand switch & optimistic v
     const pt = await request(app).post('/api/v1/auth/register').send({
       name: 'Patient Four',
       phone: patientPhone,
+      email: `sch-pt-${suffix}@test.local`,
       password: 'Password123!',
       role: 'PATIENT',
       consentAccepted: true,
@@ -86,6 +87,7 @@ describe('Test #4: Prescriptions, image upload, safe brand switch & optimistic v
     const pm = await request(app).post('/api/v1/auth/register').send({
       name: 'Primary Four',
       phone: primaryPhone,
+      email: `sch-pm-${suffix}@test.local`,
       password: 'Password123!',
       role: 'CAREGIVER',
       consentAccepted: true,
@@ -97,6 +99,7 @@ describe('Test #4: Prescriptions, image upload, safe brand switch & optimistic v
     const vw = await request(app).post('/api/v1/auth/register').send({
       name: 'Viewer Four',
       phone: viewerPhone,
+      email: `sch-vw-${suffix}@test.local`,
       password: 'Password123!',
       role: 'CAREGIVER',
       consentAccepted: true,

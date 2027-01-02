@@ -55,6 +55,7 @@ describe('Test #7a: Vitals danger thresholds, VITAL_ALERT & summary-card API', (
     const pt = await request(app).post('/api/v1/auth/register').send({
       name: 'Vital Patient',
       phone: patientPhone,
+      email: `vit-pt-${suffix}@test.local`,
       password: 'Password123!',
       role: 'PATIENT',
       consentAccepted: true,
@@ -66,6 +67,7 @@ describe('Test #7a: Vitals danger thresholds, VITAL_ALERT & summary-card API', (
     const cg = await request(app).post('/api/v1/auth/register').send({
       name: 'Vital Caregiver',
       phone: caregiverPhone,
+      email: `vit-cg-${suffix}@test.local`,
       password: 'Password123!',
       role: 'CAREGIVER',
       consentAccepted: true,
@@ -77,6 +79,7 @@ describe('Test #7a: Vitals danger thresholds, VITAL_ALERT & summary-card API', (
     const vw = await request(app).post('/api/v1/auth/register').send({
       name: 'Vital Viewer',
       phone: viewerPhone,
+      email: `vit-vw-${suffix}@test.local`,
       password: 'Password123!',
       role: 'CAREGIVER',
       consentAccepted: true,

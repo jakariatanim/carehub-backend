@@ -56,6 +56,7 @@ describe('Test #1: Auth, RBAC, token_version, lockout & E.164', () => {
     const res = await request(app).post('/api/v1/auth/register').send({
       name: 'Test Patient',
       phone: patientPhoneLocal,
+      email: `auth-pt-${suffix}@test.local`,
       password: 'Password123!',
       role: 'PATIENT',
       consentAccepted: true,
@@ -139,6 +140,7 @@ describe('Test #1: Auth, RBAC, token_version, lockout & E.164', () => {
     const reg = await request(app).post('/api/v1/auth/register').send({
       name: 'Temp Admin',
       phone: adminPhone,
+      email: `auth-ad-${suffix}@test.local`,
       password: 'Password123!',
       role: 'CAREGIVER',
       consentAccepted: true,

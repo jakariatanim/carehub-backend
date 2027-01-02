@@ -63,7 +63,17 @@ const updateSettingsSchema = z.object({
   name: z.string().trim().min(2).max(120).optional(),
   language: z.enum(['bn', 'en']).optional(),
   timezone: z.string().trim().min(2).max(64).optional(),
-  alarmSound: z.enum(['soft_chime', 'classic_bell', 'voice_bn_reminder', 'voice_bn_water']).optional(),
+  alarmSound: z
+    .enum([
+      'alarm_classic',
+      'alarm_bell',
+      'alarm_urgent',
+      'soft_chime',
+      'classic_bell',
+      'voice_bn_reminder',
+      'voice_bn_water',
+    ])
+    .optional(),
   defaultMealTimes: z
     .object({
       morning_before: timeStr,
@@ -81,7 +91,7 @@ const updateSettingsSchema = z.object({
   defaultRefillThresholdDays: z.number().int().min(1).max(30).optional(),
   reduceMotion: z.boolean().optional(),
   bloodGroup: z.string().trim().max(8).nullable().optional(),
-  birthYear: z.number().int().min(1900).max(2026).nullable().optional(),
+  birthYear: z.number().int().min(1900).max(new Date().getFullYear()).nullable().optional(),
   chronicConditions: z.array(z.string().trim().min(1).max(60)).max(20).optional(),
 });
 
