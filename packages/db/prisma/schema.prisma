@@ -191,6 +191,7 @@ model User {
   loggedVitals         VitalsLog[]           @relation("LoggedByVitalsLogs")
   auditLogs            AuditLog[]
   passwordResetOtps    PasswordResetOtp[]
+  pushSubscriptions    PushSubscription[]
 
   @@map("users")
 }
@@ -556,4 +557,20 @@ model PasswordResetOtp {
   @@index([userId, createdAt])
   @@index([email, expiresAt])
   @@map("password_reset_otps")
+}
+
+model PushSubscription {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @map("user_id") @db.Uuid
+  endpoint  String   @unique
+  p256dh    String
+  auth      String
+  userAgent String?  @map("user_agent")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(6)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("push_subscriptions")
 }
