@@ -39,13 +39,8 @@ if (isDirectRun) {
   seedSagorDev()
     .then((summary) => {
       console.log(
-        `Sagor dev seed done: ${summary.genericsUpserted} generics, ${summary.brandsUpserted} brands, ${summary.rulesUpserted} draft rules upserted (+1 isTestData demo user).`,
+        `Sagor dev seed done (verified catalog): ${summary.genericsUpserted} generics, ${summary.brandsUpserted} brands, ${summary.rulesUpserted} verified rules upserted (+1 isTestData demo user).`,
       );
-      if (summary.rulesSkippedMissingGeneric > 0) {
-        console.warn(
-          `Skipped ${summary.rulesSkippedMissingGeneric} interaction rules waiting for Zakaria generics: ${summary.missingGenerics.join(', ')}`,
-        );
-      }
     })
     .catch((err) => {
       console.error('Sagor dev seed failed:', err);
