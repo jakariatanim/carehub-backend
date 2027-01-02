@@ -1,0 +1,6758 @@
+{
+  "meta": {
+    "exportedAt": "2027-01-02T12:45:04.271Z",
+    "source": "MedEx BD & Drugs.com / BNF / FDA verified local catalog",
+    "counts": {
+      "generics": 55,
+      "brands": 268,
+      "interactions": 56
+    }
+  },
+  "generics": [
+    {
+      "nameEn": "Aceclofenac",
+      "nameBn": "অ্যাসিক্লোফেনাক",
+      "category": "NSAID / Pain",
+      "isNti": false
+    },
+    {
+      "nameEn": "Albendazole",
+      "nameBn": "অ্যালবেনডাজল",
+      "category": "Deworming",
+      "isNti": false
+    },
+    {
+      "nameEn": "Amlodipine",
+      "nameBn": "অ্যামলোডিপিন",
+      "category": "Blood Pressure",
+      "isNti": false
+    },
+    {
+      "nameEn": "Amoxicillin",
+      "nameBn": "অ্যামোক্সিসিলিন",
+      "category": "Antibiotic",
+      "isNti": false
+    },
+    {
+      "nameEn": "Aspirin",
+      "nameBn": "অ্যাসপিরিন",
+      "category": "Cardiac",
+      "isNti": false
+    },
+    {
+      "nameEn": "Atorvastatin",
+      "nameBn": "অ্যাটরভাস্ট্যাটিন",
+      "category": "Cholesterol",
+      "isNti": false
+    },
+    {
+      "nameEn": "Azithromycin",
+      "nameBn": "অ্যাজিথ্রোমাইসিন",
+      "category": "Antibiotic",
+      "isNti": false
+    },
+    {
+      "nameEn": "Bisoprolol",
+      "nameBn": "বিসোপ্রোলল",
+      "category": "Cardiac",
+      "isNti": false
+    },
+    {
+      "nameEn": "Calcium Carbonate",
+      "nameBn": "ক্যালসিয়াম কার্বোনেট",
+      "category": "Supplement",
+      "isNti": false
+    },
+    {
+      "nameEn": "Cefixime",
+      "nameBn": "সেফিক্সিম",
+      "category": "Antibiotic",
+      "isNti": false
+    },
+    {
+      "nameEn": "Cefuroxime",
+      "nameBn": "সেফিউরক্সিম",
+      "category": "Antibiotic",
+      "isNti": false
+    },
+    {
+      "nameEn": "Cetirizine",
+      "nameBn": "সেটিরিজিন",
+      "category": "Allergy",
+      "isNti": false
+    },
+    {
+      "nameEn": "Cholecalciferol",
+      "nameBn": "ভিটামিন ডি৩ (কোলিক্যালসিফেরল)",
+      "category": "Supplement",
+      "isNti": false
+    },
+    {
+      "nameEn": "Ciprofloxacin",
+      "nameBn": "সিপ্রোফ্লক্সাসিন",
+      "category": "Antibiotic",
+      "isNti": false
+    },
+    {
+      "nameEn": "Clopidogrel",
+      "nameBn": "ক্লোপিডোগ্রেল",
+      "category": "Cardiac",
+      "isNti": false
+    },
+    {
+      "nameEn": "Desloratadine",
+      "nameBn": "ডেসলোরাটাডিন",
+      "category": "Allergy",
+      "isNti": false
+    },
+    {
+      "nameEn": "Dexlansoprazole",
+      "nameBn": "ডেক্সল্যানসোপ্রাজল",
+      "category": "Gastric",
+      "isNti": false
+    },
+    {
+      "nameEn": "Diclofenac Sodium",
+      "nameBn": "ডাইক্লোফেনাক সোডিয়াম",
+      "category": "NSAID / Pain",
+      "isNti": false
+    },
+    {
+      "nameEn": "Domperidone",
+      "nameBn": "ডমপেরিডন",
+      "category": "Gastric",
+      "isNti": false
+    },
+    {
+      "nameEn": "Doxofylline",
+      "nameBn": "ডক্সোফাইলিন",
+      "category": "Allergy & Asthma",
+      "isNti": false
+    },
+    {
+      "nameEn": "Empagliflozin",
+      "nameBn": "এমপাগ্লিফ্লোজিন",
+      "category": "Diabetes",
+      "isNti": false
+    },
+    {
+      "nameEn": "Esomeprazole",
+      "nameBn": "ইসোমিপ্রাজল",
+      "category": "Gastric",
+      "isNti": false
+    },
+    {
+      "nameEn": "Etoricoxib",
+      "nameBn": "ইটোরিকক্সিব",
+      "category": "NSAID / Pain",
+      "isNti": false
+    },
+    {
+      "nameEn": "Famotidine",
+      "nameBn": "ফ্যামোটিডিন",
+      "category": "Gastric",
+      "isNti": false
+    },
+    {
+      "nameEn": "Fexofenadine",
+      "nameBn": "ফেক্সোফেনাডিন",
+      "category": "Allergy",
+      "isNti": false
+    },
+    {
+      "nameEn": "Fluconazole",
+      "nameBn": "ফ্লুকোনাজল",
+      "category": "Antifungal",
+      "isNti": false
+    },
+    {
+      "nameEn": "Folic Acid",
+      "nameBn": "ফলিক অ্যাসিড",
+      "category": "Supplement",
+      "isNti": false
+    },
+    {
+      "nameEn": "Furosemide",
+      "nameBn": "ফিউরোসেমাইড",
+      "category": "Diuretic / Cardiac",
+      "isNti": false
+    },
+    {
+      "nameEn": "Gliclazide",
+      "nameBn": "গ্লিক্লাজাইড",
+      "category": "Diabetes",
+      "isNti": false
+    },
+    {
+      "nameEn": "Glimepiride",
+      "nameBn": "গ্লিমেপিরাইড",
+      "category": "Diabetes",
+      "isNti": false
+    },
+    {
+      "nameEn": "Hyoscine Butylbromide",
+      "nameBn": "হায়োসিন বিউটাইলব্রোমাইড",
+      "category": "Stomach Pain",
+      "isNti": false
+    },
+    {
+      "nameEn": "Ibuprofen",
+      "nameBn": "আইবুপ্রোফেন",
+      "category": "NSAID / Pain",
+      "isNti": false
+    },
+    {
+      "nameEn": "Ketorolac",
+      "nameBn": "কিটোরোলাক",
+      "category": "NSAID / Pain",
+      "isNti": false
+    },
+    {
+      "nameEn": "Levofloxacin",
+      "nameBn": "লিভোফ্লক্সাসিন",
+      "category": "Antibiotic",
+      "isNti": false
+    },
+    {
+      "nameEn": "Levothyroxine",
+      "nameBn": "লেভোথাইরক্সিন",
+      "category": "Thyroid",
+      "isNti": true
+    },
+    {
+      "nameEn": "Losartan",
+      "nameBn": "লোসার্টান",
+      "category": "Blood Pressure",
+      "isNti": false
+    },
+    {
+      "nameEn": "Metformin",
+      "nameBn": "মেটফরমিন",
+      "category": "Diabetes",
+      "isNti": false
+    },
+    {
+      "nameEn": "Metoprolol",
+      "nameBn": "মেটোপ্রোলল",
+      "category": "Cardiac",
+      "isNti": false
+    },
+    {
+      "nameEn": "Metronidazole",
+      "nameBn": "মেট্রোনিডাজল",
+      "category": "Antibiotic",
+      "isNti": false
+    },
+    {
+      "nameEn": "Montelukast",
+      "nameBn": "মন্টেলুকাস্ট",
+      "category": "Allergy & Asthma",
+      "isNti": false
+    },
+    {
+      "nameEn": "Naproxen",
+      "nameBn": "ন্যাপ্রক্সেন",
+      "category": "NSAID / Pain",
+      "isNti": false
+    },
+    {
+      "nameEn": "Olmesartan",
+      "nameBn": "ওলমেসার্টান",
+      "category": "Blood Pressure",
+      "isNti": false
+    },
+    {
+      "nameEn": "Omeprazole",
+      "nameBn": "ওমিপ্রাজল",
+      "category": "Gastric",
+      "isNti": false
+    },
+    {
+      "nameEn": "Ondansetron",
+      "nameBn": "অনড্যানসেট্রন",
+      "category": "Gastric & Nausea",
+      "isNti": false
+    },
+    {
+      "nameEn": "Pantoprazole",
+      "nameBn": "প্যান্টোপ্রাজল",
+      "category": "Gastric",
+      "isNti": false
+    },
+    {
+      "nameEn": "Paracetamol",
+      "nameBn": "প্যারাসিটামল",
+      "category": "Pain & Fever",
+      "isNti": false
+    },
+    {
+      "nameEn": "Propranolol",
+      "nameBn": "প্রোপ্রানোলল",
+      "category": "Cardiac",
+      "isNti": false
+    },
+    {
+      "nameEn": "Rabeprazole",
+      "nameBn": "র‍্যাবিপ্রাজল",
+      "category": "Gastric",
+      "isNti": false
+    },
+    {
+      "nameEn": "Rosuvastatin",
+      "nameBn": "রোসুভাস্ট্যাটিন",
+      "category": "Cholesterol",
+      "isNti": false
+    },
+    {
+      "nameEn": "Salbutamol",
+      "nameBn": "সালবিউটামল",
+      "category": "Allergy & Asthma",
+      "isNti": false
+    },
+    {
+      "nameEn": "Sitagliptin",
+      "nameBn": "সিটাগ্লিপটিন",
+      "category": "Diabetes",
+      "isNti": false
+    },
+    {
+      "nameEn": "Telmisartan",
+      "nameBn": "টেলমিসার্টান",
+      "category": "Blood Pressure",
+      "isNti": false
+    },
+    {
+      "nameEn": "Valsartan",
+      "nameBn": "ভালসার্টান",
+      "category": "Blood Pressure",
+      "isNti": false
+    },
+    {
+      "nameEn": "Vildagliptin",
+      "nameBn": "ভিলডাগ্লিপটিন",
+      "category": "Diabetes",
+      "isNti": false
+    },
+    {
+      "nameEn": "Zinc Sulfate",
+      "nameBn": "জিংক সালফেট",
+      "category": "Supplement",
+      "isNti": false
+    }
+  ],
+  "brands": [
+    {
+      "medicineCode": "CH-VER-A-CAL-500MG",
+      "nameEn": "A-Cal 500mg",
+      "nameBn": "এ-ক্যাল ৫০০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Calcium Carbonate",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-DICL-5",
+      "nameEn": "A-Fenac 50mg",
+      "nameBn": "এ-ফেনাক ৫০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Diclofenac Sodium",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-PARA-002",
+      "nameEn": "Ace 500mg",
+      "nameBn": "এইস ৫০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.2,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Paracetamol",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ADLOCK-10MG",
+      "nameEn": "Adlock 10mg",
+      "nameBn": "অ্যাডলক ১০ মি.গ্রা.",
+      "company": "Sonear Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Propranolol",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ADVEL-400MG",
+      "nameEn": "Advel 400mg",
+      "nameBn": "অ্যাডভেল ৪০০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.43,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ibuprofen",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-CETI-1",
+      "nameEn": "Alatrol 10mg",
+      "nameBn": "অ্যালাট্রল ১০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3.01,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cetirizine",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ALBA-400MG",
+      "nameEn": "Alba 400mg",
+      "nameBn": "অ্যালবা ৪০০ মি.গ্রা.",
+      "company": "Navana Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Albendazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ALBAMAX-DS-400MG",
+      "nameEn": "Albamax DS 400mg",
+      "nameBn": "অ্যালবাম্যাক্স ডিএস ৪০০ মি.গ্রা.",
+      "company": "Ziska Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Albendazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ALBAZOL-DS-400MG",
+      "nameEn": "Albazol DS 400mg",
+      "nameBn": "অ্যালবাজল ডিএস ৪০০ মি.গ্রা.",
+      "company": "Central Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Albendazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ALBEN-DS-400MG",
+      "nameEn": "Alben-DS 400mg",
+      "nameBn": "অ্যালবেন-ডিএস ৪০০ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Albendazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ALBE-1",
+      "nameEn": "Almex 400mg",
+      "nameBn": "অ্যালমেক্স ৪০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5.02,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Albendazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-GLIM-001",
+      "nameEn": "Amaryl 2mg",
+      "nameBn": "অ্যামারিল ২ মি.গ্রা.",
+      "company": "Synovia Pharma PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.94,
+      "priceUnit": "piece",
+      "packSize": 30,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Glimepiride",
+          "strengthValue": 2,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0011",
+      "nameEn": "Amdocal 5mg",
+      "nameBn": "অ্যামডোক্যাল ৫ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-AMLO-2",
+      "nameEn": "Amlocard 5mg",
+      "nameBn": "অ্যামলোকার্ড ৫ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-AMLO-1",
+      "nameEn": "Amlopin 5mg",
+      "nameBn": "অ্যামলোপিন ৫ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-AMLO-3",
+      "nameEn": "Amlovas 5mg",
+      "nameBn": "অ্যামলোভাস ৫ মি.গ্রা.",
+      "company": "Popular Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-METR-3",
+      "nameEn": "Amodis 400mg",
+      "nameBn": "অ্যামোডিস ৪০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.7,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metronidazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0024",
+      "nameEn": "Anclog 75mg",
+      "nameBn": "অ্যানক্লগ ৭৫ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.03,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ANCLOG-PLUS-75-75",
+      "nameEn": "Anclog Plus 75/75",
+      "nameBn": "অ্যানক্লগ প্লাস ৭৫/৭৫",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.03,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0014",
+      "nameEn": "Angilock 50mg",
+      "nameBn": "অ্যানজিলক ৫০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Losartan",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ANSET-8MG",
+      "nameEn": "Anset 8mg",
+      "nameBn": "অ্যানসেট ৮ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ondansetron",
+          "strengthValue": 8,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ANZITOR-10MG",
+      "nameEn": "Anzitor 10mg",
+      "nameBn": "অ্যানজিটর ১০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Atorvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-APITAC-100MG",
+      "nameEn": "Apitac 100mg",
+      "nameBn": "অ্যাপিট্যাক ১০০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4.01,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aceclofenac",
+          "strengthValue": 100,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-AROXIA-90MG",
+      "nameEn": "Aroxia 90mg",
+      "nameBn": "অ্যারোক্সিয়া ৯০ মি.গ্রা.",
+      "company": "Ad-din Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 14,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Etoricoxib",
+          "strengthValue": 90,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ASIPAN-10MG",
+      "nameEn": "Asipan 10mg",
+      "nameBn": "অ্যাসিপ্যান ১০ মি.গ্রা.",
+      "company": "Asiatic Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Hyoscine Butylbromide",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ASLOR-5MG",
+      "nameEn": "Aslor 5mg",
+      "nameBn": "অ্যাসলর ৫ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Desloratadine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0026",
+      "nameEn": "Atova 10mg",
+      "nameBn": "অ্যাটোভা ১০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Atorvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-CETI-3",
+      "nameEn": "Atrizin 10mg",
+      "nameBn": "অ্যাট্রিজিন ১০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cetirizine",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-FEXO-2",
+      "nameEn": "Axofen 120mg",
+      "nameBn": "অ্যাক্সোফেন ১২০ মি.গ্রা.",
+      "company": "Aristopharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 9,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Fexofenadine",
+          "strengthValue": 120,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-AZIMEX-500MG",
+      "nameEn": "Azimex 500mg",
+      "nameBn": "অ্যাজিমেক্স ৫০০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 35.15,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Azithromycin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-AZIT-003",
+      "nameEn": "Azin 500mg",
+      "nameBn": "অ্যাজিন ৫০০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 55,
+      "priceUnit": "piece",
+      "packSize": 6,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Azithromycin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-AZIT-002",
+      "nameEn": "Azithrocin 500mg",
+      "nameBn": "অ্যাজিথ্রোসিন ৫০০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 38.5,
+      "priceUnit": "piece",
+      "packSize": 6,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Azithromycin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-BETACARD-50MG",
+      "nameEn": "Betacard 50mg",
+      "nameBn": "বিটাকার্ড ৫০ মি.গ্রা.",
+      "company": "Aristopharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metoprolol",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0017",
+      "nameEn": "Betaloc 50mg",
+      "nameBn": "বিটালক ৫০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2.05,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metoprolol",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-BETAONE-50MG",
+      "nameEn": "Betaone 50mg",
+      "nameBn": "বিটাওয়ান ৫০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metoprolol",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-BETAPRO-5MG",
+      "nameEn": "Betapro 5mg",
+      "nameBn": "বিটাপ্রো ৫ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Bisoprolol",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0030",
+      "nameEn": "Bigmet 500mg",
+      "nameBn": "বিগমেট ৫০০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 6,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metformin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-BISLOL-5MG",
+      "nameEn": "Bislol 5mg",
+      "nameBn": "বিসলল ৫ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Bisoprolol",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-BISO-1",
+      "nameEn": "Bisocor 5mg",
+      "nameBn": "বিসোকর ৫ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Bisoprolol",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-BISO-2",
+      "nameEn": "Bisoloc 5mg",
+      "nameBn": "বিসোলক ৫ মি.গ্রা.",
+      "company": "Orion Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Bisoprolol",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-BISOPRO-5MG",
+      "nameEn": "Bisopro 5mg",
+      "nameBn": "বিসোপ্রো ৫ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Bisoprolol",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-BIZORAN-5-20",
+      "nameEn": "Bizoran 5/20",
+      "nameBn": "বিজোরান ৫/২০",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 13,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Olmesartan",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-BRODIL-4MG",
+      "nameEn": "Brodil 4mg",
+      "nameBn": "ব্রোডিল ৪ মি.গ্রা.",
+      "company": "ACI PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.46,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Salbutamol",
+          "strengthValue": 4,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-HYOS-1",
+      "nameEn": "Butapan 10mg",
+      "nameBn": "বিউটাপ্যান ১০ মি.গ্রা.",
+      "company": "Synovia Pharma PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 6.9,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Hyoscine Butylbromide",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-CALC-002",
+      "nameEn": "Calbo 500mg",
+      "nameBn": "ক্যালবো ৫০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": 30,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Calcium Carbonate",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-CALC-1",
+      "nameEn": "Calcin 500mg",
+      "nameBn": "ক্যালসিন ৫০০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": 30,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Calcium Carbonate",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CALDIL-500MG",
+      "nameEn": "Caldil 500mg",
+      "nameBn": "ক্যালডিল ৫০০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Calcium Carbonate",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CAMLODIN-5MG",
+      "nameEn": "Camlodin 5mg",
+      "nameBn": "ক্যামলোডিন ৫ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CARDIVAL-80MG",
+      "nameEn": "Cardival 80mg",
+      "nameBn": "কার্ডিভাল ৮০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Valsartan",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CARDOPRIN-75MG",
+      "nameEn": "Cardoprin 75mg",
+      "nameBn": "কার্ডোপ্রিন ৭৫ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 0.8,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CARDOVAN-80MG",
+      "nameEn": "Cardovan 80mg",
+      "nameBn": "কার্ডোভান ৮০ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Valsartan",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0022",
+      "nameEn": "Carva 75mg",
+      "nameBn": "কার্ভা ৭৫ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 0.8,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CECLOFEN-100MG",
+      "nameEn": "Ceclofen 100mg",
+      "nameBn": "সেক্লোফেন ১০০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aceclofenac",
+          "strengthValue": 100,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-CEFI-001",
+      "nameEn": "Cef-3 200mg",
+      "nameBn": "সেফ-৩ ২০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 49,
+      "priceUnit": "piece",
+      "packSize": 8,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cefixime",
+          "strengthValue": 200,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CEFIM-3-200MG",
+      "nameEn": "Cefim-3 200mg",
+      "nameBn": "সেফিম-৩ ২০০ মি.গ্রা.",
+      "company": "ACI PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 45,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cefixime",
+          "strengthValue": 200,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-CEFI-1",
+      "nameEn": "Cefix 200mg",
+      "nameBn": "সেফিক্স ২০০ মি.গ্রা.",
+      "company": "Globe Pharmaceuticals Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 38.5,
+      "priceUnit": "piece",
+      "packSize": 8,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cefixime",
+          "strengthValue": 200,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-CEFU-2",
+      "nameEn": "Cefotil 250mg",
+      "nameBn": "সেফোটিল ২৫০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 25.17,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cefuroxime",
+          "strengthValue": 250,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CERZIN-10MG",
+      "nameEn": "Cerzin 10mg",
+      "nameBn": "সারজিন ১০ মি.গ্রা.",
+      "company": "FnF Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cetirizine",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CETIZIN-10MG",
+      "nameEn": "Cetizin 10mg",
+      "nameBn": "সেটিজিন ১০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3.01,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cetirizine",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-CETI-5",
+      "nameEn": "Cezin 10mg",
+      "nameBn": "সেজিন ১০ মি.গ্রা.",
+      "company": "Medicon Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cetirizine",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-CIPR-001",
+      "nameEn": "Ciprocin 500mg",
+      "nameBn": "সিপ্রোসিন ৫০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 15.05,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ciprofloxacin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CIPROZID-DS-500MG",
+      "nameEn": "Ciprozid-DS 500mg",
+      "nameBn": "সিপ্রোজিড-ডিএস ৫০০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 15.05,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ciprofloxacin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-DICL-1",
+      "nameEn": "Clofenac 50mg",
+      "nameBn": "ক্লোফেনাক ৫০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Diclofenac Sodium",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0023",
+      "nameEn": "Clopid 75mg",
+      "nameBn": "ক্লোপিড ৭৫ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.05,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0029",
+      "nameEn": "Comet 500mg",
+      "nameBn": "কমেট ৫০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metformin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0031",
+      "nameEn": "Comet XR 500mg",
+      "nameBn": "কমেট এক্সআর ৫০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "XR",
+      "unitPrice": 6.02,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metformin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-COMPRID-80MG",
+      "nameEn": "Comprid 80mg",
+      "nameBn": "কম্প্রিড ৮০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 8,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Gliclazide",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-CONSUCON-80MG",
+      "nameEn": "Consucon 80mg",
+      "nameBn": "কনসুকন ৮০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 8,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Gliclazide",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ETOR-5",
+      "nameEn": "Coxet 90mg",
+      "nameBn": "কক্সেট ৯০ মি.গ্রা.",
+      "company": "Pacific Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Etoricoxib",
+          "strengthValue": 90,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-D-CAP-20000-IU",
+      "nameEn": "D-Cap 20000 IU",
+      "nameBn": "ডি-ক্যাপ ২০০০০ আইইউ",
+      "company": "Drug International Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 20,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cholecalciferol",
+          "strengthValue": 20000,
+          "strengthUnit": "IU"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-VITD-1",
+      "nameEn": "D-Rise 20000 IU",
+      "nameBn": "ডি-রাইজ ২০০০০ আইইউ",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 20,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cholecalciferol",
+          "strengthValue": 20000,
+          "strengthUnit": "IU"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-D3-20000-IU",
+      "nameEn": "D3 20000 IU",
+      "nameBn": "ডি৩ ২০০০০ আইইউ",
+      "company": "ACI PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 20,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cholecalciferol",
+          "strengthValue": 20000,
+          "strengthUnit": "IU"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DDR-30MG",
+      "nameEn": "DDR 30mg",
+      "nameBn": "ডিডিআর ৩০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "DR",
+      "unitPrice": 11.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Dexlansoprazole",
+          "strengthValue": 30,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DACTUS-2MG",
+      "nameEn": "Dactus 2mg",
+      "nameBn": "ড্যাকটাস ২ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 7.48,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Glimepiride",
+          "strengthValue": 2,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-DOMP-1",
+      "nameEn": "Deflux 10mg",
+      "nameBn": "ডিফ্লাক্স ১০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Domperidone",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DEFROL-20000-IU",
+      "nameEn": "Defrol 20000 IU",
+      "nameBn": "ডিফ্রল ২০০০০ আইইউ",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 20,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cholecalciferol",
+          "strengthValue": 20000,
+          "strengthUnit": "IU"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DELANIX-30MG",
+      "nameEn": "Delanix 30mg",
+      "nameBn": "ডেলানিক্স ৩০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "DR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Dexlansoprazole",
+          "strengthValue": 30,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-CEFI-002",
+      "nameEn": "Denvar 200mg",
+      "nameBn": "ডেনভার ২০০ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 40,
+      "priceUnit": "piece",
+      "packSize": 8,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cefixime",
+          "strengthValue": 200,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-DESL-1",
+      "nameEn": "Deslor 5mg",
+      "nameBn": "ডেসলর ৫ মি.গ্রা.",
+      "company": "Orion Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Desloratadine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-DEXL-2",
+      "nameEn": "Dexlan 30mg",
+      "nameBn": "ডেক্সল্যান ৩০ মি.গ্রা.",
+      "company": "The IBN SINA Pharmaceutical PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "DR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Dexlansoprazole",
+          "strengthValue": 30,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DIALIPTIN-50MG",
+      "nameEn": "Dialiptin 50mg",
+      "nameBn": "ডায়ালিপটিন ৫০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 16,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Vildagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DIAPRO-80MG",
+      "nameEn": "Diapro 80mg",
+      "nameBn": "ডায়াপ্রো ৮০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 7,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Gliclazide",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DIARYL-2MG",
+      "nameEn": "Diaryl 2mg",
+      "nameBn": "ডায়ারিল ২ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 9,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Glimepiride",
+          "strengthValue": 2,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DIMEROL-80MG",
+      "nameEn": "Dimerol 80mg",
+      "nameBn": "ডাইমেরল ৮০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 8,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Gliclazide",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-VALS-2",
+      "nameEn": "Diovan 80mg",
+      "nameBn": "ডিওভান ৮০ মি.গ্রা.",
+      "company": "Nevian Lifescience PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 40,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Valsartan",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-METR-5",
+      "nameEn": "Dirozyl 400mg",
+      "nameBn": "ডাইরোজিল ৪০০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.7,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metronidazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DISYS-80MG",
+      "nameEn": "Disys 80mg",
+      "nameBn": "ডিসিস ৮০ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Valsartan",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DOMIN-10MG",
+      "nameEn": "Domin 10mg",
+      "nameBn": "ডমিন ১০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Domperidone",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DON-A-10MG",
+      "nameEn": "Don-A 10mg",
+      "nameBn": "ডন-এ ১০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3.45,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Domperidone",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-DOXO-1",
+      "nameEn": "Doxiva 400mg",
+      "nameBn": "ডক্সিভা ৪০০ মি.গ্রা.",
+      "company": "NIPRO JMI Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Doxofylline",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-DOXO-3",
+      "nameEn": "Doxofyl 400mg",
+      "nameBn": "ডক্সোফিল ৪০০ মি.গ্রা.",
+      "company": "Popular Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Doxofylline",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-DOXO-2",
+      "nameEn": "Doxoma 400mg",
+      "nameBn": "ডক্সোমা ৪০০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Doxofylline",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-DOXOVEN-400MG",
+      "nameEn": "Doxoven 400mg",
+      "nameBn": "ডক্সোভেন ৪০০ মি.গ্রা.",
+      "company": "Beacon Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Doxofylline",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0021",
+      "nameEn": "Ecosprin 75mg",
+      "nameBn": "ইকোস্প্রিন ৭৫ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 0.8,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ECOSPRIN-PLUS-75-75",
+      "nameEn": "Ecosprin Plus 75/75",
+      "nameBn": "ইকোস্প্রিন প্লাস ৭৫/৭৫",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ONDA-1",
+      "nameEn": "Emistat 8mg",
+      "nameBn": "এমিস্ট্যাট ৮ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ondansetron",
+          "strengthValue": 8,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-EMJARD-10MG",
+      "nameEn": "Emjard 10mg",
+      "nameBn": "এমজার্ড ১০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 25,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Empagliflozin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-EMPATAB-10MG",
+      "nameEn": "Empatab 10mg",
+      "nameBn": "এম্পাট্যাব ১০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 25,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Empagliflozin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ERASPRIN-75MG",
+      "nameEn": "Erasprin 75mg",
+      "nameBn": "ইরাস্প্রিন ৭৫ মি.গ্রা.",
+      "company": "UniMed UniHealth Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 0.8,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ESOM-4",
+      "nameEn": "Eso 20mg",
+      "nameBn": "ইসো ২০ মি.গ্রা.",
+      "company": "Asiatic Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Esomeprazole",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ETOR-4",
+      "nameEn": "Etocox 90mg",
+      "nameBn": "ইটোকক্স ৯০ মি.গ্রা.",
+      "company": "General Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.09,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Etoricoxib",
+          "strengthValue": 90,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-KETO-003",
+      "nameEn": "Etorac 10mg",
+      "nameBn": "ইটোরাক ১০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 18,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ketorolac",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ETOR-1",
+      "nameEn": "Etorix 90mg",
+      "nameBn": "ইটোরিক্স ৯০ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Etoricoxib",
+          "strengthValue": 90,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-EVANIA-10MG",
+      "nameEn": "Evania 10mg",
+      "nameBn": "ইভানিয়া ১০ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 28.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Empagliflozin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-LEVF-4",
+      "nameEn": "Evo 500mg",
+      "nameBn": "ইভো ৫০০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 16,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Levofloxacin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-FAMO-3",
+      "nameEn": "Famodin 20mg",
+      "nameBn": "ফ্যামোডিন ২০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Famotidine",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-FAMOMAX-20MG",
+      "nameEn": "Famomax 20mg",
+      "nameBn": "ফ্যামোম্যাক্স ২০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Famotidine",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-FAMO-1",
+      "nameEn": "Famotack 20mg",
+      "nameBn": "ফ্যামোট্যাক ২০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Famotidine",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-FAMOTID-20MG",
+      "nameEn": "Famotid 20mg",
+      "nameBn": "ফ্যামোটিড ২০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Famotidine",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-PARA-1",
+      "nameEn": "Fast 500mg",
+      "nameBn": "ফাস্ট ৫০০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.2,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Paracetamol",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-FEXO-003",
+      "nameEn": "Fenadin 120mg",
+      "nameBn": "ফেনাডিন ১২০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 9,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Fexofenadine",
+          "strengthValue": 120,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-FEXO-001",
+      "nameEn": "Fexo 120mg",
+      "nameBn": "ফেক্সো ১২০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 9,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Fexofenadine",
+          "strengthValue": 120,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-FEXO-1",
+      "nameEn": "Fexofast 120mg",
+      "nameBn": "ফেক্সোফাস্ট ১২০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 9,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Fexofenadine",
+          "strengthValue": 120,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-METR-1",
+      "nameEn": "Filmet 400mg",
+      "nameBn": "ফিলমেট ৪০০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.7,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metronidazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-AMOX-2",
+      "nameEn": "Fimoxyl 500mg",
+      "nameBn": "ফিমক্সিল ৫০০ মি.গ্রা.",
+      "company": "Synovia Pharma PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 7.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amoxicillin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0007",
+      "nameEn": "Finix 20mg",
+      "nameBn": "ফিনিক্স ২০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 7,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Rabeprazole",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-METR-2",
+      "nameEn": "Flagyl 400mg",
+      "nameBn": "ফ্ল্যাজিল ৪০০ মি.গ্রা.",
+      "company": "Synovia Pharma PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.7,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metronidazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-FLAMEX-400MG",
+      "nameEn": "Flamex 400mg",
+      "nameBn": "ফ্লামেক্স ৪০০ মি.গ্রা.",
+      "company": "ACI PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.43,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ibuprofen",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ACEC-1",
+      "nameEn": "Flexi 100mg",
+      "nameBn": "ফ্লেক্সি ১০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 7,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aceclofenac",
+          "strengthValue": 100,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-CIPR-2",
+      "nameEn": "Flontin 500mg",
+      "nameBn": "ফ্লনটিন ৫০০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 15,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ciprofloxacin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-FLUC-4",
+      "nameEn": "Flucon 150mg",
+      "nameBn": "ফ্লুকন ১৫০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 22.08,
+      "priceUnit": "piece",
+      "packSize": 6,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Fluconazole",
+          "strengthValue": 150,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-FLUC-1",
+      "nameEn": "Flugal 150mg",
+      "nameBn": "ফ্লুগ্যাল ১৫০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 22.14,
+      "priceUnit": "piece",
+      "packSize": 6,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Fluconazole",
+          "strengthValue": 150,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-FOLAC-5MG",
+      "nameEn": "Folac 5mg",
+      "nameBn": "ফোলাক ৫ মি.গ্রা.",
+      "company": "Ambee Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.34,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Folic Acid",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-FOLATE-5MG",
+      "nameEn": "Folate 5mg",
+      "nameBn": "ফোলেট ৫ মি.গ্রা.",
+      "company": "Ad-din Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.34,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Folic Acid",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-FOLIC-ACID-5MG-AMICO",
+      "nameEn": "Folic Acid 5mg (Amico)",
+      "nameBn": "ফলিক অ্যাসিড ৫ মি.গ্রা.",
+      "company": "Amico Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.35,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Folic Acid",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-FOLI-1",
+      "nameEn": "Folison 5mg",
+      "nameBn": "ফলিসন ৫ মি.গ্রা.",
+      "company": "Jayson Pharmaceutical Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.35,
+      "priceUnit": "piece",
+      "packSize": 30,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Folic Acid",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-FRUSIN-40MG",
+      "nameEn": "Frusin 40mg",
+      "nameBn": "ফ্রুসিন ৪০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Furosemide",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-CEFU-3",
+      "nameEn": "Furocef 250mg",
+      "nameBn": "ফিউরোসেফ ২৫০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 25.09,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cefuroxime",
+          "strengthValue": 250,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-FURO-002",
+      "nameEn": "Fusid 40mg",
+      "nameBn": "ফিউসিড ৪০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1,
+      "priceUnit": "piece",
+      "packSize": 20,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Furosemide",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-VILD-001",
+      "nameEn": "Galvus 50mg",
+      "nameBn": "গ্যালভাস ৫০ মি.গ্রা.",
+      "company": "Nevian Lifescience PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 36,
+      "priceUnit": "piece",
+      "packSize": 28,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Vildagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-GLIFO-10MG",
+      "nameEn": "Glifo 10mg",
+      "nameBn": "গ্লিফো ১০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 27.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Empagliflozin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-GLIPITA-50MG",
+      "nameEn": "Glipita 50mg",
+      "nameBn": "গ্লিপিটা ৫০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 13,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Sitagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-GLIC-003",
+      "nameEn": "Glizid 80mg",
+      "nameBn": "গ্লিজিড ৮০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 8,
+      "priceUnit": "piece",
+      "packSize": 30,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Gliclazide",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-GLUCOZID-80MG",
+      "nameEn": "Glucozid 80mg",
+      "nameBn": "গ্লুকোজিড ৮০ মি.গ্রা.",
+      "company": "Aristopharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 8,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Gliclazide",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-GLUVAN-50MG",
+      "nameEn": "Gluvan 50mg",
+      "nameBn": "গ্লুভান ৫০ মি.গ্রা.",
+      "company": "Aristopharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 20,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Vildagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-HYOS-4",
+      "nameEn": "Hysomide 10mg",
+      "nameBn": "হায়োসোমাইড ১০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 6.9,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Hyoscine Butylbromide",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-INDEVER-10MG",
+      "nameEn": "Indever 10mg",
+      "nameBn": "ইন্ডেভার ১০ মি.গ্রা.",
+      "company": "ACI PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.51,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Propranolol",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-IBUP-002",
+      "nameEn": "Inflam 400mg",
+      "nameBn": "ইনফ্লাম ৪০০ মি.গ্রা.",
+      "company": "Synovia Pharma PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.43,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ibuprofen",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-METF-1",
+      "nameEn": "Informet 500mg",
+      "nameBn": "ইনফরমেট ৫০০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metformin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-INTAFLAM-400MG",
+      "nameEn": "Intaflam 400mg",
+      "nameBn": "ইন্টাফ্লাম ৪০০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ibuprofen",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-JANVIA-50MG",
+      "nameEn": "Janvia 50mg",
+      "nameBn": "জ্যানভিয়া ৫০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 15.04,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Sitagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-JARDIAN-10MG",
+      "nameEn": "Jardian 10mg",
+      "nameBn": "জার্ডিয়ান ১০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 25,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Empagliflozin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-EMPA-1",
+      "nameEn": "Jardiance 10mg",
+      "nameBn": "জার্ডিয়ান্স ১০ মি.গ্রা.",
+      "company": "Radiant Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 69,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Empagliflozin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-CEFU-1",
+      "nameEn": "Kilbac 250mg",
+      "nameBn": "কিলব্যাক ২৫০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 25,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cefuroxime",
+          "strengthValue": 250,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-LANSO-D-30MG",
+      "nameEn": "Lanso D 30mg",
+      "nameBn": "ল্যানসো ডি ৩০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "DR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Dexlansoprazole",
+          "strengthValue": 30,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-FURO-001",
+      "nameEn": "Lasix 40mg",
+      "nameBn": "ল্যাসিক্স ৪০ মি.গ্রা.",
+      "company": "Synovia Pharma PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1,
+      "priceUnit": "piece",
+      "packSize": 20,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Furosemide",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-LEVOX-500MG",
+      "nameEn": "Levox 500mg",
+      "nameBn": "লিভক্স ৫০০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 16,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Levofloxacin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-LEVF-1",
+      "nameEn": "Levoxin 500mg",
+      "nameBn": "লিভক্সিন ৫০০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 17,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Levofloxacin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-GLIM-003",
+      "nameEn": "Limpet 2mg",
+      "nameBn": "লিম্পেট ২ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 7,
+      "priceUnit": "piece",
+      "packSize": 30,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Glimepiride",
+          "strengthValue": 2,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0025",
+      "nameEn": "Lipicon 10mg",
+      "nameBn": "লিপিকন ১০ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Atorvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-LOPAN-10MG",
+      "nameEn": "Lopan 10mg",
+      "nameBn": "লোপ্যান ১০ মি.গ্রা.",
+      "company": "Navana Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3.43,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Hyoscine Butylbromide",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-LOPIREL-75MG",
+      "nameEn": "Lopirel 75mg",
+      "nameBn": "লোপিরেল ৭৫ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-LOPIREL-PLUS-75-75",
+      "nameEn": "Lopirel Plus 75/75",
+      "nameBn": "লোপিরেল প্লাস ৭৫/৭৫",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-LOSA-2",
+      "nameEn": "Losart 50mg",
+      "nameBn": "লোসার্ট ৫০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Losartan",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0004",
+      "nameEn": "Losectil 20mg",
+      "nameBn": "লোসেকটিল ২০ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "DR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Omeprazole",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-LOSUCON-2MG",
+      "nameEn": "Losucon 2mg",
+      "nameBn": "লোসুকন ২ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 9,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Glimepiride",
+          "strengthValue": 2,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-FLUC-3",
+      "nameEn": "Lucan-R 150mg",
+      "nameBn": "লুকান-আর ১৫০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 23,
+      "priceUnit": "piece",
+      "packSize": 6,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Fluconazole",
+          "strengthValue": 150,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-LUMONA-10MG",
+      "nameEn": "Lumona 10mg",
+      "nameBn": "লুমোনা ১০ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 13.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Montelukast",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-M-KAST-10MG",
+      "nameEn": "M-Kast 10mg",
+      "nameBn": "এম-কাস্ট ১০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 16,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Montelukast",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0002",
+      "nameEn": "Maxpro 20mg",
+      "nameBn": "ম্যাক্সপ্রো ২০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "DR",
+      "unitPrice": 8,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Esomeprazole",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-METALOC-50MG",
+      "nameEn": "Metaloc 50mg",
+      "nameBn": "মেটালক ৫০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.31,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metoprolol",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-METR-4",
+      "nameEn": "Metryl 400mg",
+      "nameBn": "মেট্রিল ৪০০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.7,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metronidazole",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-MOMENTO-5MG",
+      "nameEn": "Momento 5mg",
+      "nameBn": "মোমেন্টো ৫ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Desloratadine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-MONT-001",
+      "nameEn": "Monas 10mg",
+      "nameBn": "মোনাস ১০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 17.5,
+      "priceUnit": "piece",
+      "packSize": 15,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Montelukast",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-MONT-002",
+      "nameEn": "Montair 10mg",
+      "nameBn": "মন্টেয়ার ১০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 17.5,
+      "priceUnit": "piece",
+      "packSize": 15,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Montelukast",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-MONT-1",
+      "nameEn": "Montene 10mg",
+      "nameBn": "মন্টেন ১০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 17.5,
+      "priceUnit": "piece",
+      "packSize": 15,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Montelukast",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0009",
+      "nameEn": "Motigut 10mg",
+      "nameBn": "মোটিগাট ১০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Domperidone",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-AMOX-1",
+      "nameEn": "Moxacil 500mg",
+      "nameBn": "মক্সাসিল ৫০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 7.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amoxicillin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-AMOX-4",
+      "nameEn": "Moxin 500mg",
+      "nameBn": "মক্সিন ৫০০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 7.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amoxicillin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-PARA-001",
+      "nameEn": "Napa 500mg",
+      "nameBn": "নাপা ৫০০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.2,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Paracetamol",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-PARA-SYR-001",
+      "nameEn": "Napa Syrup 120mg/5ml",
+      "nameBn": "নাপা সিরাপ ১২০ মি.গ্রা./৫ মি.লি.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "syrup",
+      "releaseType": "IR",
+      "unitPrice": 35,
+      "priceUnit": "bottle",
+      "packSize": 1,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Paracetamol",
+          "strengthValue": 120,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-NAPR-1",
+      "nameEn": "Napro-A 500mg",
+      "nameBn": "ন্যাপ্রো-এ ৫০০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Naproxen",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-NAPR-002",
+      "nameEn": "Naprosyn 500mg",
+      "nameBn": "ন্যাপ্রোসিন ৫০০ মি.গ্রা.",
+      "company": "Radiant Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 19,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Naproxen",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-NAPROX-500MG",
+      "nameEn": "Naprox 500mg",
+      "nameBn": "ন্যাপ্রক্স ৫০০ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Naproxen",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-NAPRYN-500MG",
+      "nameEn": "Napryn 500mg",
+      "nameBn": "ন্যাপ্রিন ৫০০ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Naproxen",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-NEOCILOR-5MG",
+      "nameEn": "Neocilor 5mg",
+      "nameBn": "নিওসিলর ৫ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Desloratadine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-CIPR-002",
+      "nameEn": "Neofloxin 500mg",
+      "nameBn": "নিওফ্লক্সিন ৫০০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 15,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ciprofloxacin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-NOBESIT-500MG",
+      "nameEn": "Nobesit 500mg",
+      "nameBn": "নোবেসিট ৫০০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metformin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ODREL-75MG",
+      "nameEn": "Odrel 75mg",
+      "nameBn": "ওড্রেল ৭৫ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ODREL-PLUS-75-75",
+      "nameEn": "Odrel Plus 75/75",
+      "nameBn": "ওড্রেল প্লাস ৭৫/৭৫",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-OFRAN-8MG",
+      "nameEn": "Ofran 8mg",
+      "nameBn": "ওফ্রান ৮ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ondansetron",
+          "strengthValue": 8,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-OLME-2",
+      "nameEn": "Olmecar 20mg",
+      "nameBn": "ওলমেকার ২০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Olmesartan",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-OLME-1",
+      "nameEn": "Olmesan 20mg",
+      "nameBn": "ওলমেসান ২০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Olmesartan",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-FLUC-2",
+      "nameEn": "Omastin 150mg",
+      "nameBn": "ওমাস্টিন ১৫০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 22,
+      "priceUnit": "piece",
+      "packSize": 6,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Fluconazole",
+          "strengthValue": 150,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0010",
+      "nameEn": "Omidon 10mg",
+      "nameBn": "অমিডন ১০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 4,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Domperidone",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ONDA-2",
+      "nameEn": "Onaseron 8mg",
+      "nameBn": "ওনাসেরন ৮ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ondansetron",
+          "strengthValue": 8,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ORBAS-20MG",
+      "nameEn": "Orbas 20mg",
+      "nameBn": "ওরবাস ২০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Olmesartan",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-CEFI-003",
+      "nameEn": "Orcef 200mg",
+      "nameBn": "ওরসেফ ২০০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 40,
+      "priceUnit": "piece",
+      "packSize": 8,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cefixime",
+          "strengthValue": 200,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0013",
+      "nameEn": "Osartil 50mg",
+      "nameBn": "ওসার্টিল ৫০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Losartan",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-OSTAN-50MG",
+      "nameEn": "Ostan 50mg",
+      "nameBn": "ওস্টান ৫০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Losartan",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-VITD-2",
+      "nameEn": "Osteo-D 20000 IU",
+      "nameBn": "অস্টিও-ডি ২০০০০ আইইউ",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 20,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Cholecalciferol",
+          "strengthValue": 20000,
+          "strengthUnit": "IU"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-CALC-003",
+      "nameEn": "Ostocal 500mg",
+      "nameBn": "অস্টোক্যাল ৫০০ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 5,
+      "priceUnit": "piece",
+      "packSize": 30,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Calcium Carbonate",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0005",
+      "nameEn": "Pantid 40mg",
+      "nameBn": "প্যান্টিড ৪০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 9,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Pantoprazole",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-PANT-1",
+      "nameEn": "Pantobex 40mg",
+      "nameBn": "প্যান্টোবেক্স ৪০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Pantoprazole",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-PANT-3",
+      "nameEn": "Pantodac 40mg",
+      "nameBn": "প্যান্টোড্যাক ৪০ মি.গ্রা.",
+      "company": "Ziska Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 6,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Pantoprazole",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0006",
+      "nameEn": "Pantonix 40mg",
+      "nameBn": "প্যান্টোনিক্স ৪০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Pantoprazole",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-PEPTID-20MG",
+      "nameEn": "Peptid 20mg",
+      "nameBn": "পেপটিড ২০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.92,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Famotidine",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-PLAGRIN-75MG",
+      "nameEn": "Plagrin 75mg",
+      "nameBn": "প্লাগ্রিন ৭৫ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-PLAGRIN-PLUS-75-75",
+      "nameEn": "Plagrin Plus 75/75",
+      "nameBn": "প্লাগ্রিন প্লাস ৭৫/৭৫",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 13.75,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Clopidogrel",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-PRESONIL-50MG",
+      "nameEn": "Presonil 50mg",
+      "nameBn": "প্রেসোনিল ৫০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.3,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Metoprolol",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-IBUP-001",
+      "nameEn": "Profen 400mg",
+      "nameBn": "প্রোফেন ৪০০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.43,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ibuprofen",
+          "strengthValue": 400,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-PROP-2",
+      "nameEn": "Propranol 10mg",
+      "nameBn": "প্রোপ্রানল ১০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.51,
+      "priceUnit": "piece",
+      "packSize": 20,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Propranolol",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-PROSAN-50MG",
+      "nameEn": "Prosan 50mg",
+      "nameBn": "প্রোসান ৫০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 8,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Losartan",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-PULMOLIN-4MG",
+      "nameEn": "Pulmolin 4mg",
+      "nameBn": "পালমোলিন ৪ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.46,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Salbutamol",
+          "strengthValue": 4,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-PYRALGIN-500MG",
+      "nameEn": "Pyralgin 500mg",
+      "nameBn": "পাইরালজিন ৫০০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.2,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Paracetamol",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0008",
+      "nameEn": "Rabe 20mg",
+      "nameBn": "র‍্যাবি ২০ মি.গ্রা.",
+      "company": "Aristopharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 7,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Rabeprazole",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-RABE-1",
+      "nameEn": "Rabeca 20mg",
+      "nameBn": "র‍্যাবিকা ২০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 7,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Rabeprazole",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-REGLER-30MG",
+      "nameEn": "Regler 30mg",
+      "nameBn": "রেগলার ৩০ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "DR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Dexlansoprazole",
+          "strengthValue": 30,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-PARA-003",
+      "nameEn": "Renova 500mg",
+      "nameBn": "রেনোভা ৫০০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.2,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Paracetamol",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-RESERVIX-100MG",
+      "nameEn": "Reservix 100mg",
+      "nameBn": "রিজার্ভিক্স ১০০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 7,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aceclofenac",
+          "strengthValue": 100,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-PARA-2",
+      "nameEn": "Reset 500mg",
+      "nameBn": "রিসেট ৫০০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.2,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Paracetamol",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-REZOR-20MG",
+      "nameEn": "Rezor 20mg",
+      "nameBn": "রেজর ২০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Olmesartan",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ROCOVAS-10MG",
+      "nameEn": "Rocovas 10mg",
+      "nameBn": "রোকোভাস ১০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 20,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Rosuvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-KETO-002",
+      "nameEn": "Rolac 10mg",
+      "nameBn": "রোলাক ১০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 18,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ketorolac",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ROLIP-10MG",
+      "nameEn": "Rolip 10mg",
+      "nameBn": "রোলিপ ১০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 26,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Rosuvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ROSU-3",
+      "nameEn": "Rosulip 10mg",
+      "nameBn": "রোসুলিপ ১০ মি.গ্রা.",
+      "company": "Globe Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 18,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Rosuvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ROSU-1",
+      "nameEn": "Rosutin 10mg",
+      "nameBn": "রোসুটিন ১০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 25,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Rosuvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0027",
+      "nameEn": "Rosuva 10mg",
+      "nameBn": "রোসুভা ১০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 24,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Rosuvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0028",
+      "nameEn": "Rovast 10mg",
+      "nameBn": "রোভাস্ট ১০ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 20,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Rosuvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-SMC-ZINC-20MG",
+      "nameEn": "SMC Zinc 20mg",
+      "nameBn": "এসএমসি জিংক ২০ মি.গ্রা.",
+      "company": "SMC Enterprise Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.75,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Zinc Sulfate",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-SALBUTAL-4MG",
+      "nameEn": "Salbutal 4mg",
+      "nameBn": "স্যালবিউটাল ৪ মি.গ্রা.",
+      "company": "Synovia Pharma PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.46,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Salbutamol",
+          "strengthValue": 4,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-SALOMAX-4MG",
+      "nameEn": "Salomax 4mg",
+      "nameBn": "স্যালোম্যাক্স ৪ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.46,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Salbutamol",
+          "strengthValue": 4,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0003",
+      "nameEn": "Seclo 20mg",
+      "nameBn": "সেকলো ২০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "DR",
+      "unitPrice": 6,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Omeprazole",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-GLIM-002",
+      "nameEn": "Secrin 2mg",
+      "nameBn": "সেক্রিন ২ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 30,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Glimepiride",
+          "strengthValue": 2,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-DESL-4",
+      "nameEn": "Sedno 5mg",
+      "nameBn": "সেডনো ৫ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2.52,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Desloratadine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0001",
+      "nameEn": "Sergel 20mg",
+      "nameBn": "সার্জেল ২০ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "capsule",
+      "releaseType": "DR",
+      "unitPrice": 8,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Esomeprazole",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-SITADUS-50MG",
+      "nameEn": "Sitadus 50mg",
+      "nameBn": "সিটাডাস ৫০ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 15.05,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Sitagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-SITAGIL-50MG",
+      "nameEn": "Sitagil 50mg",
+      "nameBn": "সিটাগিল ৫০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 15,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Sitagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-SLIPTIN-50MG",
+      "nameEn": "Sliptin 50mg",
+      "nameBn": "স্লিপটিন ৫০ মি.গ্রা.",
+      "company": "Drug International Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 15,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Sitagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-SOLRIN-75MG",
+      "nameEn": "Solrin 75mg",
+      "nameBn": "সলরিন ৭৫ মি.গ্রা.",
+      "company": "Opsonin Pharma Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 0.8,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aspirin",
+          "strengthValue": 75,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-SONAP-500MG",
+      "nameEn": "Sonap 500mg",
+      "nameBn": "সোনাপ ৫০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Naproxen",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-SPANIL-10MG",
+      "nameEn": "Spanil 10mg",
+      "nameBn": "স্প্যানিল ১০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 6.9,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Hyoscine Butylbromide",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TAVEN-10MG",
+      "nameEn": "Taven 10mg",
+      "nameBn": "ট্যাভেন ১০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 13,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Atorvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TELISA-40MG",
+      "nameEn": "Telisa 40mg",
+      "nameBn": "টেলিসা ৪০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TELISA-A-5-40",
+      "nameEn": "Telisa-A 5/40",
+      "nameBn": "টেলিসা-এ ৫/৪০",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-0015",
+      "nameEn": "Telma 40mg",
+      "nameBn": "টেলমা ৪০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TELMACAL-5-40",
+      "nameEn": "Telmacal 5/40",
+      "nameBn": "টেলমাক্যাল ৫/৪০",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TELMIDIP-5-40",
+      "nameEn": "Telmidip 5/40",
+      "nameBn": "টেলমিডিপ ৫/৪০",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TELMILOCK-40MG",
+      "nameEn": "Telmilock 40mg",
+      "nameBn": "টেলমিলক ৪০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TELMILOCK-AM-5-40",
+      "nameEn": "Telmilock AM 5/40",
+      "nameBn": "টেলমিলক এএম ৫/৪০",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-TELM-2",
+      "nameEn": "Telmipres 40mg",
+      "nameBn": "টেলমিপ্রেস ৪০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 9,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TELPRO-40MG",
+      "nameEn": "Telpro 40mg",
+      "nameBn": "টেলপ্রো ৪০ মি.গ্রা.",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 13,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TELPRO-MAX-5-40",
+      "nameEn": "Telpro Max 5/40",
+      "nameBn": "টেলপ্রো ম্যাক্স ৫/৪০",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amlodipine",
+          "strengthValue": 5,
+          "strengthUnit": "mg"
+        },
+        {
+          "genericNameEn": "Telmisartan",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-THYRONOR-50MCG",
+      "nameEn": "Thyronor 50mcg",
+      "nameBn": "থাইরোনর ৫০ মাইক্রোগ্রাম",
+      "company": "Nuvista Pharma PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2.28,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Levothyroxine",
+          "strengthValue": 50,
+          "strengthUnit": "mcg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-LEVO-001",
+      "nameEn": "Thyrox 50mcg",
+      "nameBn": "থাইরক্স ৫০ মাইক্রোগ্রাম",
+      "company": "Renata PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 2.5,
+      "priceUnit": "piece",
+      "packSize": 90,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Levothyroxine",
+          "strengthValue": 50,
+          "strengthUnit": "mcg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-TIGINOR-10MG",
+      "nameEn": "Tiginor 10mg",
+      "nameBn": "টিজিনর ১০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Atorvastatin",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-KETO-001",
+      "nameEn": "Toradolin 10mg",
+      "nameBn": "টোরাডলিন ১০ মি.গ্রা.",
+      "company": "Radiant Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 32,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ketorolac",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-KETO-2",
+      "nameEn": "Torax 10mg",
+      "nameBn": "টোরাক্স ১০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 20,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ketorolac",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ETOR-2",
+      "nameEn": "Tory 90mg",
+      "nameBn": "টোরি ৯০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 12.09,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Etoricoxib",
+          "strengthValue": 90,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-LEVF-2",
+      "nameEn": "Trevox 500mg",
+      "nameBn": "ট্রেভক্স ৫০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 17,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Levofloxacin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-PANT-2",
+      "nameEn": "Trupan 40mg",
+      "nameBn": "ট্রুপ্যান ৪০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "DR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Pantoprazole",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-AMOX-3",
+      "nameEn": "Tycil 500mg",
+      "nameBn": "টাইসিল ৫০০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "capsule",
+      "releaseType": "IR",
+      "unitPrice": 7.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Amoxicillin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-VALSARTIL-80MG",
+      "nameEn": "Valsartil 80mg",
+      "nameBn": "ভালসার্টিল ৮০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 6,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Valsartan",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-VALTIN-80MG",
+      "nameEn": "Valtin 80mg",
+      "nameBn": "ভালটিন ৮০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 9.03,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Valsartan",
+          "strengthValue": 80,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-VIGLITA-50MG",
+      "nameEn": "Viglita 50mg",
+      "nameBn": "ভিগ্লিটা ৫০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 16,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Vildagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-VILD-002",
+      "nameEn": "Vildapin 50mg",
+      "nameBn": "ভিলডাপিন ৫০ মি.গ্রা.",
+      "company": "ACME Laboratories Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 15.04,
+      "priceUnit": "piece",
+      "packSize": 30,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Vildagliptin",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-VOLTALIN-FORTE-50MG",
+      "nameEn": "Voltalin Forte 50mg",
+      "nameBn": "ভোল্টালিন ফোর্ট ৫০ মি.গ্রা.",
+      "company": "Nevian Lifescience PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 10,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Diclofenac Sodium",
+          "strengthValue": 50,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-WATARIS-40MG",
+      "nameEn": "Wataris 40mg",
+      "nameBn": "ওয়াটারিস ৪০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Furosemide",
+          "strengthValue": 40,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-WELZINC-20MG",
+      "nameEn": "Welzinc 20mg",
+      "nameBn": "ওয়েলজিংক ২০ মি.গ্রা.",
+      "company": "Healthcare Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Zinc Sulfate",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-WINDEL-4MG",
+      "nameEn": "Windel 4mg",
+      "nameBn": "উইন্ডেল ৪ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 0.46,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Salbutamol",
+          "strengthValue": 4,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-EXP-ZINC-1",
+      "nameEn": "Xinc 20mg",
+      "nameBn": "জিংক ২০ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3.5,
+      "priceUnit": "piece",
+      "packSize": 10,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Zinc Sulfate",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-XYFLO-10MG",
+      "nameEn": "Xyflo 10mg",
+      "nameBn": "জাইফ্লো ১০ মি.গ্রা.",
+      "company": "Radiant Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 19.2,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Montelukast",
+          "strengthValue": 10,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-XYOTIL-20MG",
+      "nameEn": "Xyotil 20mg",
+      "nameBn": "জায়োটিল ২০ মি.গ্রা.",
+      "company": "Incepta Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 8,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Olmesartan",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ZEDEX-20MG",
+      "nameEn": "Zedex 20mg",
+      "nameBn": "জেডেক্স ২০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 1.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Zinc Sulfate",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ZESUP-20MG",
+      "nameEn": "Zesup 20mg",
+      "nameBn": "জেসাপ ২০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 3.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Zinc Sulfate",
+          "strengthValue": 20,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "SAG-AZIT-001",
+      "nameEn": "Zimax 500mg",
+      "nameBn": "জিম্যাক্স ৫০০ মি.গ্রা.",
+      "company": "Square Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 44,
+      "priceUnit": "piece",
+      "packSize": 6,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Azithromycin",
+          "strengthValue": 500,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ZOFRA-ODT-8MG",
+      "nameEn": "Zofra ODT 8mg",
+      "nameBn": "জোফ্রা ওডিটি ৮ মি.গ্রা.",
+      "company": "Eskayef Pharmaceuticals Ltd.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 11.5,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Ondansetron",
+          "strengthValue": 8,
+          "strengthUnit": "mg"
+        }
+      ]
+    },
+    {
+      "medicineCode": "CH-VER-ZOLFIN-100MG",
+      "nameEn": "Zolfin 100mg",
+      "nameBn": "জলফিন ১০০ মি.গ্রা.",
+      "company": "Beximco Pharmaceuticals PLC.",
+      "dosageForm": "tablet",
+      "releaseType": "IR",
+      "unitPrice": 7,
+      "priceUnit": "piece",
+      "packSize": null,
+      "dataSource": "MedEx BD",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true,
+      "ingredients": [
+        {
+          "genericNameEn": "Aceclofenac",
+          "strengthValue": 100,
+          "strengthUnit": "mg"
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "genericANameEn": "Aspirin",
+      "genericBNameEn": "Clopidogrel",
+      "severity": "YELLOW",
+      "warningEn": "Dual antiplatelet therapy raises bleeding risk; continue only if prescribed by a cardiologist.",
+      "warningBn": "রক্ত পাতলা করার দুটি ওষুধ একসাথে খেলে রক্তক্ষরণের ঝুঁকি বাড়ে (হার্টের রিং বা স্টেন্টের রোগীদের ক্ষেত্রে ডাক্তার এটি দিতে পারেন)।",
+      "recommendationBn": "ডাক্তারের পরামর্শ ছাড়া বন্ধ করবেন না; কালো পায়খানা বা অস্বাভাবিক রক্তপাত হলে দ্রুত ডাক্তার দেখান।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Aspirin",
+      "genericBNameEn": "Etoricoxib",
+      "severity": "YELLOW",
+      "warningEn": "Combined use may increase risk of GI irritation and bleeding.",
+      "warningBn": "একসাথে খেলে পাকস্থলীতে জ্বালাপোড়া ও রক্তক্ষরণের ঝুঁকি বাড়তে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ নিয়ে ব্যবহার করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Bisoprolol",
+      "genericBNameEn": "Gliclazide",
+      "severity": "YELLOW",
+      "warningEn": "Bisoprolol may mask hypoglycemia warning signs.",
+      "warningBn": "সুগার কমে গেলে বুক ধড়ফড় করার সতর্ক সংকেত ঢেকে যেতে পারে।",
+      "recommendationBn": "নিয়মিত সুগার মাপুন ও চিকিৎসকের সাথে আলোচনা করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Bisoprolol",
+      "genericBNameEn": "Glimepiride",
+      "severity": "YELLOW",
+      "warningEn": "Bisoprolol may mask signs of low blood sugar.",
+      "warningBn": "রক্তে সুগার কমে যাওয়ার কিছু লক্ষণ বোঝা কঠিন হতে পারে।",
+      "recommendationBn": "নিয়মিত ব্লাড সুগার মাপুন ও চিকিৎসকের নির্দেশ মানুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Calcium Carbonate",
+      "genericBNameEn": "Levothyroxine",
+      "severity": "YELLOW",
+      "warningEn": "Calcium impairs Levothyroxine absorption.",
+      "warningBn": "ক্যালসিয়াম Levothyroxine-এর শোষণ কমিয়ে দিতে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ অনুযায়ী কমপক্ষে ৪ ঘণ্টার ব্যবধানে খান।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ciprofloxacin",
+      "genericBNameEn": "Calcium Carbonate",
+      "severity": "YELLOW",
+      "warningEn": "Calcium reduces Ciprofloxacin absorption.",
+      "warningBn": "ক্যালসিয়াম একসাথে খেলে অ্যান্টিবায়োটিক ঠিকমতো শোষিত হয় না।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ অনুযায়ী ওষুধ দুটির মাঝে কমপক্ষে ২–৪ ঘণ্টার ব্যবধান রাখুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ciprofloxacin",
+      "genericBNameEn": "Gliclazide",
+      "severity": "YELLOW",
+      "warningEn": "Ciprofloxacin can destabilize blood glucose with sulfonylureas.",
+      "warningBn": "রক্তে সুগার হঠাৎ কমে বা বেড়ে যেতে পারে।",
+      "recommendationBn": "নিয়মিত সুগার মাপুন এবং অস্বাভাবিক হলে চিকিৎসকের সাথে যোগাযোগ করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ciprofloxacin",
+      "genericBNameEn": "Glimepiride",
+      "severity": "YELLOW",
+      "warningEn": "Ciprofloxacin may cause low or unstable blood sugar with Glimepiride.",
+      "warningBn": "রক্তে সুগার হঠাৎ খুব কমে যাওয়ার ঝুঁকি থাকতে পারে।",
+      "recommendationBn": "সুগার ঘন ঘন পরীক্ষা করুন ও চিকিৎসককে জানান।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Diclofenac Sodium",
+      "genericBNameEn": "Furosemide",
+      "severity": "YELLOW",
+      "warningEn": "Diclofenac may blunt Furosemide diuretic effect and affect kidney function.",
+      "warningBn": "পানি কমানোর ওষুধের কাজ কমতে পারে ও কিডনির ঝুঁকি বাড়তে পারে।",
+      "recommendationBn": "দীর্ঘদিন একসাথে নেওয়ার আগে চিকিৎসকের পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Diclofenac Sodium",
+      "genericBNameEn": "Losartan",
+      "severity": "YELLOW",
+      "warningEn": "Diclofenac may reduce Losartan effectiveness and strain the kidneys.",
+      "warningBn": "রক্তচাপ কমানোর কাজ কমে যেতে পারে এবং কিডনির ওপর চাপ বাড়তে পারে।",
+      "recommendationBn": "নিয়মিত রক্তচাপ মাপুন ও চিকিৎসকের সাথে পরামর্শ করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ibuprofen",
+      "genericBNameEn": "Clopidogrel",
+      "severity": "YELLOW",
+      "warningEn": "Combined use may increase risk of GI bleeding.",
+      "warningBn": "একসাথে খেলে পাকস্থলীতে রক্তক্ষরণের ঝুঁকি বাড়তে পারে।",
+      "recommendationBn": "প্রয়োজন হলে চিকিৎসকের সাথে নিরাপদ ব্যথানাশক নিয়ে কথা বলুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ibuprofen",
+      "genericBNameEn": "Furosemide",
+      "severity": "YELLOW",
+      "warningEn": "Ibuprofen may reduce Furosemide effectiveness and strain kidney function.",
+      "warningBn": "পানি কমানোর ওষুধের কাজ কমতে পারে ও কিডনির ঝুঁকি বাড়তে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া দীর্ঘদিন একসাথে খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ibuprofen",
+      "genericBNameEn": "Losartan",
+      "severity": "YELLOW",
+      "warningEn": "NSAIDs may blunt Losartan BP control and strain the kidneys.",
+      "warningBn": "রক্তচাপ কমানোর কাজ কমে যেতে পারে ও কিডনির ওপর চাপ বাড়তে পারে।",
+      "recommendationBn": "নিয়মিত রক্তচাপ মাপুন ও চিকিৎসকের সাথে পরামর্শ করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Levofloxacin",
+      "genericBNameEn": "Calcium Carbonate",
+      "severity": "YELLOW",
+      "warningEn": "Calcium impairs Levofloxacin absorption.",
+      "warningBn": "ক্যালসিয়াম একসাথে খেলে Levofloxacin অ্যান্টিবায়োটিক ঠিকমতো কাজ নাও করতে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ অনুযায়ী ২–৪ ঘণ্টার ব্যবধানে খান।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Metoprolol",
+      "genericBNameEn": "Gliclazide",
+      "severity": "YELLOW",
+      "warningEn": "Beta-blockers may mask hypoglycemia symptoms.",
+      "warningBn": "সুগার কমে যাওয়ার লক্ষণ (যেমন বুক ধড়ফড়) আড়াল হতে পারে।",
+      "recommendationBn": "সুগার নিয়মিত পর্যবেক্ষণ করুন এবং চিকিৎসকের পরামর্শ মেনে চলুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Metoprolol",
+      "genericBNameEn": "Glimepiride",
+      "severity": "YELLOW",
+      "warningEn": "Metoprolol can mask symptoms of low blood sugar.",
+      "warningBn": "হাইপোগ্লাইসেমিয়ার (লো সুগার) লক্ষণ স্পষ্ট নাও হতে পারে।",
+      "recommendationBn": "ঘাম বা মাথা ঘোরা হলে সাথে সাথে সুগার পরীক্ষা করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Naproxen",
+      "genericBNameEn": "Clopidogrel",
+      "severity": "YELLOW",
+      "warningEn": "Combining Clopidogrel and Naproxen raises bleeding risk.",
+      "warningBn": "একসাথে খেলে রক্তক্ষরণের সম্ভাবনা বৃদ্ধি পেতে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Naproxen",
+      "genericBNameEn": "Furosemide",
+      "severity": "YELLOW",
+      "warningEn": "Naproxen may decrease Furosemide effect and increase renal strain.",
+      "warningBn": "Furosemide-এর কার্যকারিতা কমতে পারে এবং কিডনির ওপর বাড়তি চাপ পড়তে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ অনুযায়ী সতর্কতার সাথে ব্যবহার করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Naproxen",
+      "genericBNameEn": "Losartan",
+      "severity": "YELLOW",
+      "warningEn": "Naproxen may reduce antihypertensive effect and stress kidneys.",
+      "warningBn": "Losartan-এর কার্যকারিতা কমতে পারে এবং কিডনির ঝুঁকি বাড়তে পারে।",
+      "recommendationBn": "ব্যবহারের আগে চিকিৎসকের পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Olmesartan",
+      "genericBNameEn": "Naproxen",
+      "severity": "YELLOW",
+      "warningEn": "NSAIDs may reduce Olmesartan effectiveness and increase renal risk.",
+      "warningBn": "Naproxen রক্তচাপ নিয়ন্ত্রণ দুর্বল করতে পারে এবং কিডনির ঝুঁকি বাড়াতে পারে।",
+      "recommendationBn": "ব্যবহারের আগে চিকিৎসকের পরামর্শ নিন ও রক্তচাপ পর্যবেক্ষণ করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Propranolol",
+      "genericBNameEn": "Gliclazide",
+      "severity": "YELLOW",
+      "warningEn": "Propranolol may mask symptoms of hypoglycemia.",
+      "warningBn": "সুগার হঠাৎ কমে যাওয়ার লক্ষণ (বুক ধড়ফড়) আড়াল হতে পারে।",
+      "recommendationBn": "নিয়মিত সুগার পরীক্ষা করুন ও চিকিৎসকের পরামর্শ মানুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Propranolol",
+      "genericBNameEn": "Glimepiride",
+      "severity": "YELLOW",
+      "warningEn": "Propranolol can mask warning signs of low blood sugar.",
+      "warningBn": "রক্তে সুগার কমে যাওয়ার সতর্ক সংকেত বোঝা কঠিন হতে পারে।",
+      "recommendationBn": "মাথা ঘোরা বা ঘাম হলে সাথে সাথে সুগার মাপুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Telmisartan",
+      "genericBNameEn": "Ibuprofen",
+      "severity": "YELLOW",
+      "warningEn": "Ibuprofen may reduce Telmisartan efficacy and increase renal risk.",
+      "warningBn": "রক্তচাপ নিয়ন্ত্রণ দুর্বল হতে পারে এবং কিডনির ওপর চাপ পড়তে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ নিয়ে ব্যবহার করুন ও রক্তচাপ দেখুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Telmisartan",
+      "genericBNameEn": "Naproxen",
+      "severity": "YELLOW",
+      "warningEn": "Naproxen may blunt Telmisartan BP control and affect kidneys.",
+      "warningBn": "রক্তচাপ কমানোর প্রভাব কমতে পারে ও কিডনির চাপ বাড়তে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ নিন ও রক্তচাপ পর্যবেক্ষণ করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Valsartan",
+      "genericBNameEn": "Ibuprofen",
+      "severity": "YELLOW",
+      "warningEn": "NSAIDs may blunt Valsartan blood pressure control and strain kidney function.",
+      "warningBn": "Ibuprofen রক্তচাপ কমানোর কাজ কমিয়ে দিতে পারে এবং কিডনির ওপর চাপ বাড়ায়।",
+      "recommendationBn": "নিয়মিত রক্তচাপ মাপুন ও দীর্ঘদিন একসাথে খাওয়ার আগে চিকিৎসকের পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Zinc Sulfate",
+      "genericBNameEn": "Ciprofloxacin",
+      "severity": "YELLOW",
+      "warningEn": "Zinc binds Ciprofloxacin in the gut and markedly reduces antibiotic absorption.",
+      "warningBn": "জিংক একসাথে খেলে Ciprofloxacin অ্যান্টিবায়োটিক ঠিকমতো শোষিত হয় না এবং কাজ কমে যায়।",
+      "recommendationBn": "জিংক খাওয়ার কমপক্ষে ২ ঘণ্টা আগে বা ৬ ঘণ্টা পরে অ্যান্টিবায়োটিক খান।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Zinc Sulfate",
+      "genericBNameEn": "Levofloxacin",
+      "severity": "YELLOW",
+      "warningEn": "Zinc binds Levofloxacin in the gut and reduces antibiotic absorption.",
+      "warningBn": "জিংক একসাথে খেলে Levofloxacin ঠিকমতো কাজ নাও করতে পারে।",
+      "recommendationBn": "জিংক ও অ্যান্টিবায়োটিকের মাঝে কমপক্ষে ২–৬ ঘণ্টার ব্যবধান রাখুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Aspirin",
+      "genericBNameEn": "Aceclofenac",
+      "severity": "RED",
+      "warningEn": "Combined use significantly raises GI bleeding and ulceration risk.",
+      "warningBn": "একসাথে খেলে পাকস্থলীতে রক্তক্ষরণ ও আলসারের ঝুঁকি অনেক বেড়ে যায়।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Aspirin",
+      "genericBNameEn": "Diclofenac Sodium",
+      "severity": "RED",
+      "warningEn": "Combined use sharply increases risk of GI bleeding and ulceration.",
+      "warningBn": "একসাথে খেলে পাকস্থলীতে রক্তক্ষরণ ও আলসারের ঝুঁকি অনেক বেড়ে যায়।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Aspirin",
+      "genericBNameEn": "Ibuprofen",
+      "severity": "RED",
+      "warningEn": "Taking Aspirin with Ibuprofen may increase GI bleeding risk and reduce Aspirin cardioprotection.",
+      "warningBn": "একসাথে খেলে পাকস্থলীতে রক্তক্ষরণের ঝুঁকি বাড়তে পারে এবং Aspirin-এর হৃদরোগ সুরক্ষা কমে যেতে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Aspirin",
+      "genericBNameEn": "Ketorolac",
+      "severity": "RED",
+      "warningEn": "Major risk of severe gastrointestinal bleeding.",
+      "warningBn": "গুরুতর পাকস্থলী ও অন্ত্রের রক্তক্ষরণের ঝুঁকি থাকে।",
+      "recommendationBn": "জরুরিভাবে চিকিৎসকের সাথে কথা বলুন; একসাথে নেবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Aspirin",
+      "genericBNameEn": "Naproxen",
+      "severity": "RED",
+      "warningEn": "Combined use significantly raises the risk of stomach ulceration and bleeding.",
+      "warningBn": "পাকস্থলীতে ক্ষত ও রক্তক্ষরণের ঝুঁকি অনেক বেড়ে যেতে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ নিয়ে নিরাপদ ব্যথানাশক বেছে নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Azithromycin",
+      "genericBNameEn": "Ciprofloxacin",
+      "severity": "RED",
+      "warningEn": "Additive risk of QT interval prolongation and serious cardiac arrhythmias.",
+      "warningBn": "দুটি অ্যান্টিবায়োটিক একসাথে হৃদস্পন্দনে বিপজ্জনক পরিবর্তন (QT prolongation) ঘটাতে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে ব্যবহার করবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Azithromycin",
+      "genericBNameEn": "Domperidone",
+      "severity": "RED",
+      "warningEn": "Combined use may increase risk of QT prolongation and arrhythmia.",
+      "warningBn": "হৃদস্পন্দনে বিপজ্জনক পরিবর্তন (QT prolongation) হতে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Bisoprolol",
+      "genericBNameEn": "Propranolol",
+      "severity": "RED",
+      "warningEn": "Duplicate beta-blocker therapy increases risk of severe bradycardia, hypotension, and heart block.",
+      "warningBn": "একই শ্রেণির দুটি হার্টের ওষুধ একসাথে খেলে হৃদস্পন্দন ও রক্তচাপ বিপজ্জনকভাবে কমে যেতে পারে।",
+      "recommendationBn": "বিশেষজ্ঞ চিকিৎসকের নির্দেশ ছাড়া একসাথে খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ciprofloxacin",
+      "genericBNameEn": "Domperidone",
+      "severity": "RED",
+      "warningEn": "Combined use increases risk of dangerous heart rhythm changes (QT prolongation).",
+      "warningBn": "হৃদস্পন্দনের ছন্দ নষ্ট হওয়ার (QT prolongation) ঝুঁকি বাড়তে পারে।",
+      "recommendationBn": "চিকিৎসকের সাথে পরামর্শ করে নিরাপদ বিকল্প নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Clopidogrel",
+      "genericBNameEn": "Omeprazole",
+      "severity": "RED",
+      "warningEn": "Omeprazole can significantly reduce the antiplatelet effect of Clopidogrel.",
+      "warningBn": "Omeprazole-এর কারণে Clopidogrel-এর কার্যকারিতা কমে যেতে পারে।",
+      "recommendationBn": "চিকিৎসককে জানিয়ে বিকল্প গ্যাস্ট্রিকের ওষুধ ব্যবহারের বিষয়ে পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Diclofenac Sodium",
+      "genericBNameEn": "Aceclofenac",
+      "severity": "RED",
+      "warningEn": "Duplicate NSAID therapy increases risk of stomach ulcers, bleeding, and kidney harm.",
+      "warningBn": "একই শ্রেণির দুটি ব্যথানাশক একসাথে নিলে আলসার ও কিডনির ক্ষতি হতে পারে।",
+      "recommendationBn": "চিকিৎসকের নির্দেশ ছাড়া একসাথে দুটি ব্যথানাশক খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Diclofenac Sodium",
+      "genericBNameEn": "Clopidogrel",
+      "severity": "RED",
+      "warningEn": "NSAID plus antiplatelet therapy sharply increases serious GI bleeding risk.",
+      "warningBn": "রক্ত পাতলা করার ওষুধের সাথে ব্যথানাশক খেলে রক্তক্ষরণের ঝুঁকি মারাত্মকভাবে বাড়ে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে নেবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Domperidone",
+      "genericBNameEn": "Fluconazole",
+      "severity": "RED",
+      "warningEn": "Fluconazole inhibits CYP3A4 metabolism of Domperidone and both prolong QT interval, risking fatal arrhythmias (Torsades de Pointes).",
+      "warningBn": "Fluconazole ও Domperidone একসাথে খেলে হৃদস্পন্দনে মারাত্মক ছন্দপতন (QT prolongation) হতে পারে।",
+      "recommendationBn": "একসাথে ব্যবহার করবেন না; অবিলম্বে চিকিৎসকের পরামর্শে বিকল্প নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Esomeprazole",
+      "genericBNameEn": "Clopidogrel",
+      "severity": "RED",
+      "warningEn": "Esomeprazole may reduce the active antiplatelet effect of Clopidogrel.",
+      "warningBn": "Esomeprazole-এর কারণে Clopidogrel-এর কার্যকারিতা কমে যেতে পারে।",
+      "recommendationBn": "চিকিৎসকের সাথে আলোচনা করে বিকল্প গ্যাস্ট্রিকের ওষুধ বেছে নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Fluconazole",
+      "genericBNameEn": "Atorvastatin",
+      "severity": "RED",
+      "warningEn": "Fluconazole raises Atorvastatin blood levels via CYP3A4 inhibition, increasing myopathy and rhabdomyolysis risk.",
+      "warningBn": "Fluconazole-এর কারণে Atorvastatin-এর মাত্রা বেড়ে গিয়ে পেশির মারাত্মক ক্ষতি (myopathy/rhabdomyolysis) হতে পারে।",
+      "recommendationBn": "অস্বাভাবিক পেশি ব্যথা বা গাঢ় প্রস্রাব হলে চিকিৎসককে জানান; একসাথে নেওয়ার আগে পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Fluconazole",
+      "genericBNameEn": "Gliclazide",
+      "severity": "RED",
+      "warningEn": "Fluconazole inhibits CYP2C9, increasing Gliclazide exposure and risking severe hypoglycemia.",
+      "warningBn": "রক্তে সুগার হঠাৎ অতিরিক্ত কমে যাওয়ার ঝুঁকি থাকে।",
+      "recommendationBn": "ঘন ঘন সুগার পরীক্ষা করুন ও চিকিৎসকের পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Fluconazole",
+      "genericBNameEn": "Glimepiride",
+      "severity": "RED",
+      "warningEn": "Fluconazole inhibits CYP2C9, markedly increasing Glimepiride levels and risking severe prolonged hypoglycemia.",
+      "warningBn": "রক্তে সুগার হঠাৎ বিপজ্জনকভাবে কমে যেতে পারে (তীব্র হাইপোগ্লাইসেমিয়া)।",
+      "recommendationBn": "ঘন ঘন সুগার মাপুন এবং চিকিৎসকের সাথে পরামর্শ করুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Glimepiride",
+      "genericBNameEn": "Gliclazide",
+      "severity": "RED",
+      "warningEn": "Duplicate sulfonylurea therapy sharply increases risk of severe hypoglycemia.",
+      "warningBn": "একই শ্রেণির দুটি ডায়াবেটিসের ওষুধ একসাথে খেলে সুগার মারাত্মকভাবে কমে যেতে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে নেবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ibuprofen",
+      "genericBNameEn": "Aceclofenac",
+      "severity": "RED",
+      "warningEn": "Duplicate NSAID therapy increases GI bleeding and renal toxicity risk.",
+      "warningBn": "দুটি একই শ্রেণির ব্যথানাশক একসাথে নিলে কিডনি ও পাকস্থলীর ক্ষতি হতে পারে।",
+      "recommendationBn": "একসাথে দুটি ব্যথানাশক খাবেন না; চিকিৎসকের পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ketorolac",
+      "genericBNameEn": "Aceclofenac",
+      "severity": "RED",
+      "warningEn": "Contraindicated duplicate NSAID therapy; severe GI bleeding and renal toxicity risk.",
+      "warningBn": "দুটি একই শ্রেণির ব্যথানাশক একসাথে খেলে গুরুতর পাকস্থলী রক্তক্ষরণ ও কিডনির ক্ষতি হতে পারে।",
+      "recommendationBn": "একসাথে ব্যবহার করবেন না; চিকিৎসকের সাথে কথা বলুন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ketorolac",
+      "genericBNameEn": "Clopidogrel",
+      "severity": "RED",
+      "warningEn": "Antiplatelet plus Ketorolac sharply increases serious bleeding risk.",
+      "warningBn": "রক্ত পাতলা করার ওষুধের সাথে শক্তিশালী ব্যথানাশক রক্তক্ষরণের ঝুঁকি মারাত্মকভাবে বাড়ায়।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে নেবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ketorolac",
+      "genericBNameEn": "Diclofenac Sodium",
+      "severity": "RED",
+      "warningEn": "Contraindicated duplicate NSAID therapy; sharply raises risk of severe GI bleeding and acute kidney injury.",
+      "warningBn": "দুটি শক্তিশালী ব্যথানাশক একসাথে খেলে পাকস্থলীতে রক্তক্ষরণ ও কিডনি বিকল হওয়ার ঝুঁকি অনেক বেড়ে যায়।",
+      "recommendationBn": "একসাথে দুটি NSAID কখনোই খাবেন না; চিকিৎসকের পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Ketorolac",
+      "genericBNameEn": "Ibuprofen",
+      "severity": "RED",
+      "warningEn": "Duplicate NSAID therapy increases GI bleeding and kidney injury risk.",
+      "warningBn": "দুটি NSAID একসাথে খেলে পাকস্থলী রক্তক্ষরণ ও কিডনির ক্ষতির ঝুঁকি বাড়ে।",
+      "recommendationBn": "একসাথে দুটি ব্যথানাশক খাবেন না; চিকিৎসকের পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Levofloxacin",
+      "genericBNameEn": "Azithromycin",
+      "severity": "RED",
+      "warningEn": "Additive risk of QT interval prolongation and cardiac arrhythmias.",
+      "warningBn": "একসাথে খেলে হৃদস্পন্দনে ছন্দপতন (QT prolongation)-এর ঝুঁকি বেড়ে যায়।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে ব্যবহার করবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Levofloxacin",
+      "genericBNameEn": "Domperidone",
+      "severity": "RED",
+      "warningEn": "Combined use increases the risk of dangerous QT interval prolongation and ventricular arrhythmias.",
+      "warningBn": "Levofloxacin ও Domperidone একসাথে খেলে হৃদস্পন্দনে বিপজ্জনক পরিবর্তন (QT prolongation) হতে পারে।",
+      "recommendationBn": "চিকিৎসকের পরামর্শ ছাড়া একসাথে খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Naproxen",
+      "genericBNameEn": "Aceclofenac",
+      "severity": "RED",
+      "warningEn": "Duplicate NSAID therapy raises ulcer, bleeding, and kidney toxicity risk.",
+      "warningBn": "দুটি একই শ্রেণির ব্যথানাশক একসাথে খেলে পাকস্থলী ও কিডনির ক্ষতি হতে পারে।",
+      "recommendationBn": "একসাথে খাবেন না; চিকিৎসকের পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Naproxen",
+      "genericBNameEn": "Diclofenac Sodium",
+      "severity": "RED",
+      "warningEn": "Duplicate NSAID therapy increases GI ulceration, bleeding, and renal injury risk.",
+      "warningBn": "দুটি ব্যথানাশক একসাথে খেলে পাকস্থলীতে ক্ষত ও কিডনির ক্ষতির ঝুঁকি বাড়ে।",
+      "recommendationBn": "একসাথে ব্যবহার করবেন না; চিকিৎসকের পরামর্শ নিন।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Naproxen",
+      "genericBNameEn": "Ibuprofen",
+      "severity": "RED",
+      "warningEn": "Combining two NSAIDs increases ulcer and renal toxicity risk.",
+      "warningBn": "দুটি একই শ্রেণির ব্যথানাশক একসাথে নিলে আলসার ও কিডনির ক্ষতি হতে পারে।",
+      "recommendationBn": "চিকিৎসকের নির্দেশ ছাড়া একসাথে খাবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    },
+    {
+      "genericANameEn": "Naproxen",
+      "genericBNameEn": "Ketorolac",
+      "severity": "RED",
+      "warningEn": "High risk of severe GI bleeding and kidney harm.",
+      "warningBn": "গুরুতর পাকস্থলী রক্তক্ষরণ ও কিডনির সমস্যার ঝুঁকি থাকে।",
+      "recommendationBn": "অবিলম্বে চিকিৎসকের পরামর্শ নিন; একসাথে ব্যবহার করবেন না।",
+      "ruleVersion": 1,
+      "reviewStatus": "verified",
+      "dataSource": "Drugs.com / BNF / FDA",
+      "lastVerifiedAt": "2027-01-02T09:30:54.746Z",
+      "isActive": true
+    }
+  ]
+}
