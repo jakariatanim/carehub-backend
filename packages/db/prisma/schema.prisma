@@ -152,6 +152,8 @@ model User {
   email                      String?  @unique
   passwordHash               String   @map("password_hash")
   role                       UserRole @default(PATIENT)
+  adminSubRole               String?  @map("admin_sub_role")
+  adminPermissions           String[] @default([]) @map("admin_permissions")
   timezone                   String   @default("Asia/Dhaka")
   language                   Language @default(bn)
   isActive                   Boolean  @default(true) @map("is_active")

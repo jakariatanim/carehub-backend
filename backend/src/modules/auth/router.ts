@@ -46,6 +46,8 @@ const safeUserSelect = {
   phone: true,
   email: true,
   role: true,
+  adminSubRole: true,
+  adminPermissions: true,
   timezone: true,
   language: true,
   isActive: true,
