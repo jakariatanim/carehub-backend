@@ -196,12 +196,16 @@ linksRouter.get('/links', requireAuth, async (req, res, next) => {
 // 16. PATCH /api/v1/links/:id (PATIENT owns & approves/rejects/changes permission)
 linksRouter.patch('/links/:id', requireAuth, requireRole('PATIENT'), async (req, res, next) => {
   try {
+    const idCheck = z.string().uuid().safeParse(req.params.id);
+    if (!idCheck.success) {
+      return sendError(res, 400, 'INVALID_ID', 'সঠিক লিংক আইডি দিন।', 'Invalid link ID.');
+    }
     const parsed = updateLinkSchema.safeParse(req.body);
     if (!parsed.success) {
       return sendError(res, 400, 'VALIDATION_ERROR', 'সঠিক তথ্য দিন।', 'Invalid link update payload.');
     }
 
-    const link = await prisma.caregiverLink.findUnique({ where: { id: String(req.params.id) } });
+    const link = await prisma.caregiverLink.findUnique({ where: { id: idCheck.data } });
     if (!link) {
       return sendError(res, 404, 'LINK_NOT_FOUND', 'লিংক পাওয়া যায়নি।', 'Link not found.');
     }
@@ -227,7 +231,11 @@ linksRouter.patch('/links/:id', requireAuth, requireRole('PATIENT'), async (req,
 // 17. DELETE /api/v1/links/:id (revoke by patient or linked caregiver)
 linksRouter.delete('/links/:id', requireAuth, requireRole('PATIENT', 'CAREGIVER'), async (req, res, next) => {
   try {
-    const link = await prisma.caregiverLink.findUnique({ where: { id: String(req.params.id) } });
+    const idCheck = z.string().uuid().safeParse(req.params.id);
+    if (!idCheck.success) {
+      return sendError(res, 400, 'INVALID_ID', 'সঠিক লিংক আইডি দিন।', 'Invalid link ID.');
+    }
+    const link = await prisma.caregiverLink.findUnique({ where: { id: idCheck.data } });
     if (!link) {
       return sendError(res, 404, 'LINK_NOT_FOUND', 'লিংক পাওয়া যায়নি।', 'Link not found.');
     }

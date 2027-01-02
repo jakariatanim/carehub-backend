@@ -156,4 +156,28 @@ describe('Test #2: E.164, assisted-create, reset-pin, invite rate limit & allerg
     expect(sixth.status).toBe(429);
     expect(sixth.body.error.code).toBe('RATE_LIMITED');
   });
+
+  it('rejects malformed UUIDs cleanly with 400 instead of 500 across patients, links, and allergies', async () => {
+    const r1 = await request(app)
+      .patch('/api/v1/patients/not-a-uuid/reset-pin')
+      .set('Authorization', `Bearer ${caregiverToken}`)
+      .send({});
+    expect(r1.status).toBe(400);
+
+    const r2 = await request(app)
+      .patch('/api/v1/links/not-a-uuid')
+      .set('Authorization', `Bearer ${patientToken}`)
+      .send({ status: 'approved' });
+    expect(r2.status).toBe(400);
+
+    const r3 = await request(app)
+      .delete('/api/v1/links/not-a-uuid')
+      .set('Authorization', `Bearer ${patientToken}`);
+    expect(r3.status).toBe(400);
+
+    const r4 = await request(app)
+      .get('/api/v1/patients/not-a-uuid/allergies')
+      .set('Authorization', `Bearer ${patientToken}`);
+    expect(r4.status).toBe(400);
+  });
 });
