@@ -47,3 +47,5 @@
 - `/patient/today`, `/patient/history` ও `/patient/prescriptions` পেজে শেয়ার্ড `useLiveEvents` হুক (`dose_updated`, `vitals_updated`) যুক্ত করেছি; ফলে কেয়ারগিভার কোনো ডোজ বা Vitals আপডেট করলে রোগীর স্ক্রিন সাথে সাথেই রিফ্রেশ হবে।
 - দুই repo-তেই `gate.mjs` (typecheck, lint, test, build ও XSS/LF/secret scan) পুনরায় **PASS** করেছে।
 - বাকি দুটি ম্যানুয়াল আইটেম (`live frontend re-check after all merges` ও `clean-PC local run test`) সাগরের সব মার্জ ও লাইভ ডিপ্লয়ের পর করার জন্য `[ ]` অবস্থায় রাখা হয়েছে।
+- **ডাটাবেস-ভিত্তিক প্রোফাইল ছবি (`user_avatars`):** সব ডিভাইসে ছবি দেখাতে `localStorage` বাদ দিয়ে `user_avatars` টেবিল ও `PUT/POST/GET/DELETE /api/v1/settings/avatar` (+ অনুমোদিত লিংকড ইউজারের জন্য `GET /:userId`) বানিয়েছি; ক্লায়েন্টে `<=300KB` কম্প্রেশন, সার্ভারে `<=500KB` সীমা, PNG/JPEG/WebP magic-bytes যাচাই ও `Cache-Control: private, no-store` চালু আছে।
+- **ইন্টারঅ্যাকশন সতর্কতা ব্যানার (`/patient/today`):** `/api/v1/alerts` থেকে রোগীর অসমাধানকৃত `INTERACTION`, `ALLERGY` ও `DUPLICATE_GENERIC` অ্যালার্ট পড়ে পেজের উপরে লাল/হলুদ সতর্কতা ব্যানার (মেডিকেল ডিসক্লেমার ও `/notifications` লিংকসহ) দেখানো হচ্ছে।
