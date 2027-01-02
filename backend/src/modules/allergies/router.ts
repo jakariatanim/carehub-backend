@@ -1,6 +1,6 @@
 import { Router } from 'express';
 import { z } from 'zod';
-import { prisma } from '@carehub/db';
+import { enqueueInteractionCheck, prisma } from '@carehub/db';
 import { requireAuth, requireRole } from '../../shared/auth.js';
 import { sendError } from '../../shared/errors.js';
 
@@ -30,7 +30,11 @@ async function canAccessAllergies(userId: string, role: string, patientId: strin
 // 18. GET /api/v1/patients/:id/allergies
 allergiesRouter.get('/patients/:id/allergies', requireAuth, requireRole('PATIENT', 'CAREGIVER'), async (req, res, next) => {
   try {
-    const patientId = String(req.params.id);
+    const idCheck = z.string().uuid().safeParse(req.params.id);
+    if (!idCheck.success) {
+      return sendError(res, 400, 'INVALID_ID', 'সঠিক রোগীর আইডি দিন।', 'Invalid patient ID.');
+    }
+    const patientId = idCheck.data;
     if (!(await canAccessAllergies(req.user!.id, req.user!.role, patientId, false))) {
       return sendError(res, 403, 'FORBIDDEN', 'এই রোগীর অ্যালার্জি দেখার অনুমতি নেই।', 'Forbidden.');
     }
@@ -50,7 +54,11 @@ allergiesRouter.get('/patients/:id/allergies', requireAuth, requireRole('PATIENT
 // 19. POST /api/v1/patients/:id/allergies
 allergiesRouter.post('/patients/:id/allergies', requireAuth, requireRole('PATIENT', 'CAREGIVER'), async (req, res, next) => {
   try {
-    const patientId = String(req.params.id);
+    const idCheck = z.string().uuid().safeParse(req.params.id);
+    if (!idCheck.success) {
+      return sendError(res, 400, 'INVALID_ID', 'সঠিক রোগীর আইডি দিন।', 'Invalid patient ID.');
+    }
+    const patientId = idCheck.data;
     if (!(await canAccessAllergies(req.user!.id, req.user!.role, patientId, true))) {
       return sendError(res, 403, 'FORBIDDEN', 'অ্যালার্জি যোগ করার অনুমতি নেই।', 'Forbidden.');
     }
@@ -60,22 +68,27 @@ allergiesRouter.post('/patients/:id/allergies', requireAuth, requireRole('PATIEN
       return sendError(res, 400, 'VALIDATION_ERROR', parsed.error.issues[0]?.message || 'তথ্য সঠিক নয়।', 'Invalid allergy payload.');
     }
 
-    const allergy = await prisma.patientAllergy.upsert({
-      where: {
-        patientId_genericId: {
+    const allergy = await prisma.$transaction(async (tx) => {
+      const saved = await tx.patientAllergy.upsert({
+        where: {
+          patientId_genericId: {
+            patientId,
+            genericId: parsed.data.genericId,
+          },
+        },
+        create: {
           patientId,
           genericId: parsed.data.genericId,
+          reactionNote: parsed.data.reactionNote ?? null,
         },
-      },
-      create: {
-        patientId,
-        genericId: parsed.data.genericId,
-        reactionNote: parsed.data.reactionNote ?? null,
-      },
-      update: {
-        reactionNote: parsed.data.reactionNote ?? null,
-      },
-      include: { generic: { select: { id: true, nameEn: true, nameBn: true, category: true } } },
+        update: {
+          reactionNote: parsed.data.reactionNote ?? null,
+        },
+        include: { generic: { select: { id: true, nameEn: true, nameBn: true, category: true } } },
+      });
+
+      await enqueueInteractionCheck(tx, { patientId, trigger: 'edit' });
+      return saved;
     });
 
     return res.status(201).json({ success: true, data: { allergy } });
@@ -91,8 +104,13 @@ allergiesRouter.delete(
   requireRole('PATIENT', 'CAREGIVER'),
   async (req, res, next) => {
     try {
-      const patientId = String(req.params.id);
-      const allergyId = String(req.params.allergyId);
+      const pCheck = z.string().uuid().safeParse(req.params.id);
+      const aCheck = z.string().uuid().safeParse(req.params.allergyId);
+      if (!pCheck.success || !aCheck.success) {
+        return sendError(res, 400, 'INVALID_ID', 'সঠিক রোগী ও অ্যালার্জি আইডি দিন।', 'Invalid patient or allergy ID.');
+      }
+      const patientId = pCheck.data;
+      const allergyId = aCheck.data;
 
       const existing = await prisma.patientAllergy.findUnique({ where: { id: allergyId } });
       if (!existing) {
@@ -102,7 +120,10 @@ allergiesRouter.delete(
         return sendError(res, 403, 'FORBIDDEN', 'অ্যালার্জি মুছে ফেলার অনুমতি নেই।', 'Forbidden.');
       }
 
-      await prisma.patientAllergy.delete({ where: { id: allergyId } });
+      await prisma.$transaction(async (tx) => {
+        await tx.patientAllergy.delete({ where: { id: allergyId } });
+        await enqueueInteractionCheck(tx, { patientId, trigger: 'edit' });
+      });
       return res.status(200).json({ success: true });
     } catch (err) {
       next(err);

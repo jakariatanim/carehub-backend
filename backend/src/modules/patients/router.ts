@@ -14,7 +14,7 @@ const assistedCreateSchema = z.object({
   phone: z.string().trim().min(8).max(24),
   relation: z.string().trim().min(1).max(60).default('Family'),
   timezone: z.string().trim().min(2).max(64).default('Asia/Dhaka'),
-  birthYear: z.number().int().min(1900).max(2026).optional(),
+  birthYear: z.number().int().min(1900).max(new Date().getFullYear()).optional(),
   bloodGroup: z.string().trim().max(8).optional(),
 });
 
@@ -135,7 +135,11 @@ patientsRouter.patch(
   requireRole('CAREGIVER'),
   async (req, res, next) => {
     try {
-      const patientId = String(req.params.id);
+      const idCheck = z.string().uuid().safeParse(req.params.id);
+      if (!idCheck.success) {
+        return sendError(res, 400, 'INVALID_ID', 'সঠিক রোগীর আইডি দিন।', 'Invalid patient ID.');
+      }
+      const patientId = idCheck.data;
       const parsed = resetPinSchema.safeParse(req.body ?? {});
       if (!parsed.success) {
         return sendError(
