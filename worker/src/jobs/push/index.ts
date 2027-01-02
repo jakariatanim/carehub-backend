@@ -1,4 +1,4 @@
-import webpush from 'web-push';
+import { sendNotification, setVapidDetails } from 'web-push';
 import { prisma } from '@carehub/db';
 
 const LOCK_KEY_PUSH = 41004;
@@ -54,7 +54,7 @@ export async function runPushReminders(now = new Date()): Promise<PushRunResult>
     return { sent: 0, deletedStale: 0, claimedDoses: 0, skipped: true };
   }
 
-  webpush.setVapidDetails(vapid.subject, vapid.publicKey, vapid.privateKey);
+  setVapidDetails(vapid.subject, vapid.publicKey, vapid.privateKey);
 
   // Claim due doses atomically inside a short advisory-locked transaction (no network I/O inside lock)
   const claimedTargets: Array<{ patientId: string; lang: 'bn' | 'en' }> = [];
@@ -137,7 +137,7 @@ export async function runPushReminders(now = new Date()): Promise<PushRunResult>
 
     for (const sub of subs) {
       try {
-        await webpush.sendNotification(
+        await sendNotification(
           {
             endpoint: sub.endpoint,
             keys: {
