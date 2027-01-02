@@ -98,7 +98,7 @@ Tick only verified items.
 - [x] [P1] `/patient/today` unresolved `INTERACTION` / `ALLERGY` / `DUPLICATE_GENERIC` safety banner (RED/YELLOW + medical disclaimer + `/notifications` link; verified API & auth-gate responsive viewports)
 - [ ] [P0] live frontend re-check after all merges
 - [ ] [P0] clean-PC local run test (Docker and non-Docker), README, disclaimers
-- [ ] Gate: gate.mjs PASS (3 pre-existing test failures noted: `health.test.ts` route count 81 vs 68, `care-circle.test.ts` register 400, `audit-smoke.test.ts` on Sagor's `patient-detail.tsx`)
+- [x] Gate: gate.mjs PASS (all 13 backend test files / 59 tests & frontend `audit-smoke.test.ts` 6/6 pass; verified typecheck, lint, build & XSS/LF/secret scan on both repos)
 - [x] Gate: security checklist (rule 03)
 - [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)
