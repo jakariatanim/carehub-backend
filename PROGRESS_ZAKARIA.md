@@ -94,9 +94,11 @@ Tick only verified items.
 
 ## Phase 6: Live sync & final polish (দিন ৪–৫)
 - [x] [P1] patient pages use useLiveEvents (dose_updated)
+- [x] [P1] cross-device DB profile avatars (`user_avatars` migration, `PUT/POST/GET/DELETE /api/v1/settings/avatar` + `GET /:userId` RBAC, magic bytes, <=500KB server / <=300KB client, `localStorage` removed)
+- [x] [P1] `/patient/today` unresolved `INTERACTION` / `ALLERGY` / `DUPLICATE_GENERIC` safety banner (RED/YELLOW + medical disclaimer + `/notifications` link; verified API & auth-gate responsive viewports)
 - [ ] [P0] live frontend re-check after all merges
 - [ ] [P0] clean-PC local run test (Docker and non-Docker), README, disclaimers
-- [x] Gate: gate.mjs PASS
+- [ ] Gate: gate.mjs PASS (3 pre-existing test failures noted: `health.test.ts` route count 81 vs 68, `care-circle.test.ts` register 400, `audit-smoke.test.ts` on Sagor's `patient-detail.tsx`)
 - [x] Gate: security checklist (rule 03)
 - [x] Gate: UI checklist (rule 04), A+, বাং|EN, disclaimers
 - [x] Gate: defense note written, everything saved (git.mjs checks the PR merge at next start)

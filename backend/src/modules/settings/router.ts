@@ -1,4 +1,4 @@
-import { Router } from 'express';
+import { Router, raw, type Request, type Response, type NextFunction } from 'express';
 import bcrypt from 'bcryptjs';
 import { z } from 'zod';
 import { prisma } from '@carehub/db';
@@ -7,6 +7,55 @@ import { sendError } from '../../shared/errors.js';
 import { normalizePhone } from '../auth/validation.js';
 
 export const settingsRouter = Router();
+
+const MAX_AVATAR_BYTES = 500 * 1024; // 500KB strict server limit
+
+const avatarBase64Schema = z.object({
+  dataBase64: z.string().min(1, 'ছবির ডেটা দিন।'),
+});
+
+function detectImageMimeFromMagicBytes(buf: Buffer): 'image/jpeg' | 'image/png' | 'image/webp' | null {
+  if (buf.length >= 3 && buf[0] === 0xff && buf[1] === 0xd8 && buf[2] === 0xff) {
+    return 'image/jpeg';
+  }
+  if (
+    buf.length >= 8 &&
+    buf[0] === 0x89 &&
+    buf[1] === 0x50 &&
+    buf[2] === 0x4e &&
+    buf[3] === 0x47 &&
+    buf[4] === 0x0d &&
+    buf[5] === 0x0a &&
+    buf[6] === 0x1a &&
+    buf[7] === 0x0a
+  ) {
+    return 'image/png';
+  }
+  if (
+    buf.length >= 12 &&
+    buf.subarray(0, 4).toString('ascii') === 'RIFF' &&
+    buf.subarray(8, 12).toString('ascii') === 'WEBP'
+  ) {
+    return 'image/webp';
+  }
+  return null;
+}
+
+async function canViewUserAvatar(viewerId: string, viewerRole: string, targetUserId: string): Promise<boolean> {
+  if (viewerId === targetUserId) return true;
+  if (viewerRole === 'ADMIN') return false;
+  const link = await prisma.caregiverLink.findFirst({
+    where: {
+      status: 'approved',
+      OR: [
+        { patientId: viewerId, caregiverId: targetUserId },
+        { caregiverId: viewerId, patientId: targetUserId },
+      ],
+    },
+    select: { id: true },
+  });
+  return Boolean(link);
+}
 
 const timeStr = z.string().regex(/^\d{2}:\d{2}$/, 'সময় HH:MM ফরম্যাটে দিন');
 
@@ -61,11 +110,26 @@ const settingsSelect = {
 // 9. GET /api/v1/settings
 settingsRouter.get('/settings', requireAuth, async (req, res, next) => {
   try {
-    const settings = await prisma.user.findUniqueOrThrow({
-      where: { id: req.user!.id },
-      select: settingsSelect,
+    const [settings, avatarMeta] = await Promise.all([
+      prisma.user.findUniqueOrThrow({
+        where: { id: req.user!.id },
+        select: settingsSelect,
+      }),
+      prisma.userAvatar.findUnique({
+        where: { userId: req.user!.id },
+        select: { updatedAt: true },
+      }),
+    ]);
+    return res.status(200).json({
+      success: true,
+      data: {
+        settings: {
+          ...settings,
+          hasAvatar: Boolean(avatarMeta),
+          avatarUpdatedAt: avatarMeta ? avatarMeta.updatedAt.toISOString() : null,
+        },
+      },
     });
-    return res.status(200).json({ success: true, data: { settings } });
   } catch (err) {
     next(err);
   }
@@ -385,6 +449,138 @@ settingsRouter.patch('/settings/admin-team/:id', requireAuth, requireRole('ADMIN
     });
 
     return res.status(200).json({ success: true, data: { member: updated } });
+  } catch (err) {
+    next(err);
+  }
+});
+
+// ---- Profile Avatar Endpoints (database-backed, <=500KB, magic bytes verified) ----
+const handleUploadAvatar = async (req: Request, res: Response, next: NextFunction) => {
+  try {
+    let imageBuffer: Buffer | null = null;
+    if (Buffer.isBuffer(req.body)) {
+      imageBuffer = req.body;
+    } else {
+      const parsed = avatarBase64Schema.safeParse(req.body);
+      if (!parsed.success) {
+        return sendError(
+          res,
+          400,
+          'VALIDATION_ERROR',
+          parsed.error.issues[0]?.message || 'ছবির ডেটা পাওয়া যায়নি।',
+          'Image payload is required (raw image/* or base64 JSON).',
+        );
+      }
+      const stripped = parsed.data.dataBase64.replace(/^data:image\/[a-z+]+;base64,/i, '');
+      imageBuffer = Buffer.from(stripped, 'base64');
+    }
+
+    if (!imageBuffer || imageBuffer.length === 0) {
+      return sendError(res, 400, 'INVALID_IMAGE', 'ছবির ফাইল খালি।', 'Image file is empty.');
+    }
+    if (imageBuffer.length > MAX_AVATAR_BYTES) {
+      return sendError(
+        res,
+        413,
+        'FILE_TOO_LARGE',
+        'ছবির আকার ৫০০KB-এর বেশি হতে পারবে না।',
+        'Image size must not exceed 500KB.',
+      );
+    }
+
+    const detectedMime = detectImageMimeFromMagicBytes(imageBuffer);
+    if (!detectedMime) {
+      return sendError(
+        res,
+        400,
+        'INVALID_IMAGE',
+        'কেবল আসল JPEG, PNG বা WebP ছবি আপলোড করা যাবে।',
+        'Only valid JPEG, PNG, or WebP images are allowed.',
+      );
+    }
+
+    const saved = await prisma.userAvatar.upsert({
+      where: { userId: req.user!.id },
+      create: {
+        userId: req.user!.id,
+        mimeType: detectedMime,
+        sizeBytes: imageBuffer.length,
+        data: new Uint8Array(imageBuffer),
+      },
+      update: {
+        mimeType: detectedMime,
+        sizeBytes: imageBuffer.length,
+        data: new Uint8Array(imageBuffer),
+      },
+      select: { mimeType: true, sizeBytes: true, updatedAt: true },
+    });
+
+    return res.status(200).json({
+      success: true,
+      data: {
+        avatar: {
+          mimeType: saved.mimeType,
+          sizeBytes: saved.sizeBytes,
+          updatedAt: saved.updatedAt.toISOString(),
+        },
+      },
+    });
+  } catch (err) {
+    next(err);
+  }
+};
+
+const avatarRawMiddleware = raw({
+  type: ['image/jpeg', 'image/png', 'image/webp', 'application/octet-stream'],
+  limit: MAX_AVATAR_BYTES + 1024,
+});
+
+settingsRouter.put('/settings/avatar', requireAuth, avatarRawMiddleware, handleUploadAvatar);
+settingsRouter.post('/settings/avatar', requireAuth, avatarRawMiddleware, handleUploadAvatar);
+
+const sendUserAvatar = async (userId: string, res: Response) => {
+  const avatar = await prisma.userAvatar.findUnique({
+    where: { userId },
+    select: { mimeType: true, data: true },
+  });
+  if (!avatar) {
+    return sendError(res, 404, 'AVATAR_NOT_FOUND', 'প্রোফাইল ছবি পাওয়া যায়নি।', 'Avatar not found.');
+  }
+  res.setHeader('Content-Type', avatar.mimeType);
+  res.setHeader('Cache-Control', 'private, no-store');
+  res.setHeader('Pragma', 'no-cache');
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  return res.status(200).send(Buffer.from(avatar.data));
+};
+
+settingsRouter.get('/settings/avatar', requireAuth, async (req, res, next) => {
+  try {
+    return await sendUserAvatar(req.user!.id, res);
+  } catch (err) {
+    next(err);
+  }
+});
+
+settingsRouter.get('/settings/avatar/:userId', requireAuth, async (req, res, next) => {
+  try {
+    const idCheck = z.string().uuid().safeParse(req.params.userId);
+    if (!idCheck.success) {
+      return sendError(res, 400, 'INVALID_ID', 'সঠিক ইউজার আইডি দিন।', 'Invalid user ID.');
+    }
+    const allowed = await canViewUserAvatar(req.user!.id, req.user!.role, idCheck.data);
+    if (!allowed) {
+      return sendError(res, 403, 'FORBIDDEN', 'এই ছবি দেখার অনুমতি নেই।', 'Forbidden.');
+    }
+    return await sendUserAvatar(idCheck.data, res);
+  } catch (err) {
+    next(err);
+  }
+});
+
+settingsRouter.delete('/settings/avatar', requireAuth, async (req, res, next) => {
+  try {
+    await prisma.userAvatar.deleteMany({ where: { userId: req.user!.id } });
+    return res.status(200).json({ success: true, data: { removed: true } });
   } catch (err) {
     next(err);
   }
