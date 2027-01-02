@@ -4,6 +4,11 @@ import { prisma } from '@carehub/db';
 import { requireAuth, requireRole } from '../../shared/auth.js';
 import { sendError } from '../../shared/errors.js';
 import { assertPatientReadAccess } from '../savings/access.js';
+import {
+  getPublicPushConfig,
+  pushSubscribeSchema,
+  pushUnsubscribeSchema,
+} from './push.js';
 
 export const alertsRouter = Router();
 
@@ -238,6 +243,101 @@ alertsRouter.patch('/alerts/:id/resolve', requireAuth, async (req, res, next) =>
     });
 
     return res.json({ success: true, data: serializeAlert(updated) });
+  } catch (err) {
+    next(err);
+  }
+});
+
+// Push notifications: GET /api/v1/push/public-key
+alertsRouter.get('/push/public-key', requireAuth, (_req, res) => {
+  return res.json({
+    success: true,
+    data: getPublicPushConfig(),
+  });
+});
+
+// Push notifications: POST /api/v1/push/subscribe
+alertsRouter.post('/push/subscribe', requireAuth, async (req, res, next) => {
+  try {
+    const parsed = pushSubscribeSchema.safeParse(req.body ?? {});
+    if (!parsed.success) {
+      return sendError(
+        res,
+        400,
+        'VALIDATION_ERROR',
+        'সঠিক নোটিফিকেশন সাবস্ক্রিপশন তথ্য দিন।',
+        'Invalid push subscription payload.',
+      );
+    }
+
+    const userId = req.user!.id;
+    const { endpoint, keys, userAgent } = parsed.data;
+    const resolvedUa = userAgent ?? (typeof req.headers['user-agent'] === 'string' ? req.headers['user-agent'].slice(0, 512) : null);
+
+    const subscription = await prisma.pushSubscription.upsert({
+      where: { endpoint },
+      update: {
+        userId,
+        p256dh: keys.p256dh,
+        auth: keys.auth,
+        userAgent: resolvedUa,
+      },
+      create: {
+        userId,
+        endpoint,
+        p256dh: keys.p256dh,
+        auth: keys.auth,
+        userAgent: resolvedUa,
+      },
+      select: {
+        id: true,
+        endpoint: true,
+        createdAt: true,
+        updatedAt: true,
+      },
+    });
+
+    return res.status(201).json({
+      success: true,
+      data: {
+        id: subscription.id,
+        endpoint: subscription.endpoint,
+        created_at: subscription.createdAt.toISOString(),
+        updated_at: subscription.updatedAt.toISOString(),
+      },
+    });
+  } catch (err) {
+    next(err);
+  }
+});
+
+// Push notifications: DELETE /api/v1/push/unsubscribe
+alertsRouter.delete('/push/unsubscribe', requireAuth, async (req, res, next) => {
+  try {
+    const parsed = pushUnsubscribeSchema.safeParse(req.body ?? {});
+    if (!parsed.success) {
+      return sendError(
+        res,
+        400,
+        'VALIDATION_ERROR',
+        'সঠিক endpoint দিন।',
+        'Invalid push unsubscribe payload.',
+      );
+    }
+
+    const result = await prisma.pushSubscription.deleteMany({
+      where: {
+        endpoint: parsed.data.endpoint,
+        userId: req.user!.id,
+      },
+    });
+
+    return res.json({
+      success: true,
+      data: {
+        removed: result.count,
+      },
+    });
   } catch (err) {
     next(err);
   }

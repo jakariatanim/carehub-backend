@@ -74,32 +74,85 @@ export function calculateMonthlySavings(
   return round2((currentUnitPrice - altUnitPrice) * (weeklyUnits / 7) * 30);
 }
 
-export async function searchMedicines(query: string, limit: number, category = '') {
-  const filters: Array<Record<string, unknown>> = [{ isActive: true }];
-  if (query) {
-    filters.push({
-      OR: [
-        { nameEn: { contains: query, mode: 'insensitive' as const } },
-        { nameBn: { contains: query, mode: 'insensitive' as const } },
-        { medicineCode: { contains: query, mode: 'insensitive' as const } },
-        { company: { contains: query, mode: 'insensitive' as const } },
-        {
-          ingredients: {
-            some: {
-              generic: {
-                OR: [
-                  { nameEn: { contains: query, mode: 'insensitive' as const } },
-                  { nameBn: { contains: query, mode: 'insensitive' as const } },
-                ],
-              },
-            },
-          },
-        },
-      ],
-    });
+function normalizeSearchText(input: string): string {
+  return input
+    .toLowerCase()
+    .replace(/[\u09BC]/g, '') // Bangla nukta variation
+    .replace(/[০-৯]/g, (d) => String('০১২৩৪৫৬৭৮৯'.indexOf(d)))
+    .replace(/[-_.,()/]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function levenshteinDistance(a: string, b: string): number {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  if (Math.abs(a.length - b.length) > 4) return 99;
+  const prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+  const curr = new Array<number>(b.length + 1);
+  for (let i = 1; i <= a.length; i++) {
+    curr[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      curr[j] = Math.min(curr[j - 1] + 1, prev[j] + 1, prev[j - 1] + cost);
+    }
+    for (let j = 0; j <= b.length; j++) prev[j] = curr[j];
   }
+  return prev[b.length];
+}
+
+function fuzzyMatchScore(rawQuery: string, brand: BrandWithIngredients): number {
+  const q = normalizeSearchText(rawQuery);
+  if (!q) return 1;
+
+  const qCompact = q.replace(/\s+/g, '');
+  const fields = [
+    brand.nameEn,
+    brand.nameBn,
+    brand.medicineCode,
+    brand.company,
+    ...brand.ingredients.flatMap((ing) => [ing.generic.nameEn, ing.generic.nameBn]),
+  ].map(normalizeSearchText);
+
+  let best = 0;
+  for (const field of fields) {
+    if (!field) continue;
+    const fCompact = field.replace(/\s+/g, '');
+    if (field === q || fCompact === qCompact) return 100;
+    if (field.startsWith(q) || fCompact.startsWith(qCompact)) {
+      best = Math.max(best, 90);
+      continue;
+    }
+    if (field.includes(q) || fCompact.includes(qCompact)) {
+      best = Math.max(best, 80);
+      continue;
+    }
+    // Check token-level & full-word typo tolerance (Bangla + English)
+    const tokens = field.split(' ').filter(Boolean);
+    const maxAllowed = qCompact.length <= 3 ? 1 : qCompact.length <= 6 ? 2 : 3;
+    for (const token of tokens) {
+      const d = levenshteinDistance(qCompact, token);
+      if (d <= maxAllowed) {
+        best = Math.max(best, 70 - d * 12);
+      }
+      // Also compare against same-length prefix of longer word (helps partial typed typos)
+      if (token.length > qCompact.length && qCompact.length >= 3) {
+        const dp = levenshteinDistance(qCompact, token.slice(0, qCompact.length));
+        if (dp <= 1) {
+          best = Math.max(best, 60 - dp * 10);
+        }
+      }
+    }
+  }
+  return best;
+}
+
+export async function searchMedicines(query: string, limit: number, category = '') {
+  const trimmedQuery = query.trim();
+  const baseWhere: Array<Record<string, unknown>> = [{ isActive: true }];
   if (category) {
-    filters.push({
+    baseWhere.push({
       ingredients: {
         some: {
           generic: {
@@ -109,14 +162,61 @@ export async function searchMedicines(query: string, limit: number, category = '
       },
     });
   }
-  const where = filters.length === 1 ? { isActive: true } : { AND: filters };
 
-  const brands = await prisma.brand.findMany({
+  const exactFilters = [...baseWhere];
+  if (trimmedQuery) {
+    exactFilters.push({
+      OR: [
+        { nameEn: { contains: trimmedQuery, mode: 'insensitive' as const } },
+        { nameBn: { contains: trimmedQuery, mode: 'insensitive' as const } },
+        { medicineCode: { contains: trimmedQuery, mode: 'insensitive' as const } },
+        { company: { contains: trimmedQuery, mode: 'insensitive' as const } },
+        {
+          ingredients: {
+            some: {
+              generic: {
+                OR: [
+                  { nameEn: { contains: trimmedQuery, mode: 'insensitive' as const } },
+                  { nameBn: { contains: trimmedQuery, mode: 'insensitive' as const } },
+                ],
+              },
+            },
+          },
+        },
+      ],
+    });
+  }
+
+  const where = exactFilters.length === 1 ? { isActive: true } : { AND: exactFilters };
+
+  let brands = await prisma.brand.findMany({
     where,
     include: brandInclude,
     orderBy: [{ nameEn: 'asc' }, { unitPrice: 'asc' }],
     take: limit,
   });
+
+  // Smart fuzzy fallback for English/Bangla typos or near-matches
+  if (trimmedQuery && brands.length < 5) {
+    const candidateWhere = baseWhere.length === 1 ? { isActive: true } : { AND: baseWhere };
+    const candidates = await prisma.brand.findMany({
+      where: candidateWhere,
+      include: brandInclude,
+      orderBy: [{ nameEn: 'asc' }, { unitPrice: 'asc' }],
+    });
+
+    const scored = candidates
+      .map((brand) => ({ brand, score: fuzzyMatchScore(trimmedQuery, brand) }))
+      .filter((entry) => entry.score >= 34)
+      .sort((a, b) => {
+        if (b.score !== a.score) return b.score - a.score;
+        return a.brand.nameEn.localeCompare(b.brand.nameEn);
+      });
+
+    if (scored.length > 0) {
+      brands = scored.slice(0, limit).map((entry) => entry.brand);
+    }
+  }
 
   return {
     items: brands.map(serializeBrand),

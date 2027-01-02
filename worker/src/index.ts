@@ -8,6 +8,7 @@ import { runCleanup } from './jobs/cleanup/index.js';
 import { runInteractionCheck } from './jobs/interaction/index.js';
 import { runEscalation } from './jobs/escalation/index.js';
 import { runRefillCheck } from './jobs/refill/index.js';
+import { runPushReminders } from './jobs/push/index.js';
 
 const CRON_INTERVAL_MS = 30_000;
 const RECONNECT_DELAY_MS = 5_000;
@@ -21,6 +22,7 @@ async function runCycle() {
   try {
     await runHeartbeat();
     await runDoseGenerator();
+    await runPushReminders();
     await runEscalation();
     await runInteractionCheck();
     await runRefillCheck();
